@@ -1,0 +1,190 @@
+task_label;cost_label;task_uri;cost_uri;similarity;llm_score;confidence;decision;status;explanation;evidence_id;task_text;cost_text
+1.1.1.2.2 Armatura (fondazioni);Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(FONDAZIONI)_E49450C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-;0.495;1.0;0.6465;DECISION: YES;validated;"Reason: Task activity is ""Armatura"" (reinforcing) and Cost Item activity derived from OPERA + LAVORO is also ""Armatura"" (reinforcing). Activities are compatible and consistent with the element ""fondazioni"" (foundations) mentioned in both TaskLabel and description.  
+Missing Information: None";jsonl_chunks=[5 4 8];"TaskLabel: 1.1.1.2.2 Armatura (fondazioni)
+SuperTask: 1.1.1.2 Platea di fondazione
+SuperSuperTask: 1.1.1 Fondazioni";"Code: OC.EEA.Pa02.E9700.Sb017.0250.-
+Description: OPERA: Armatura, rete elettrosaldata di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+LAVORO: Posa. Incluso: sfrido; tagli; sormonti; legature.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).
+------------------------------------------------------------"
+1.1.5.1.1 Armatura (pareti, pilastri);Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0025.-;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_3245170D-BF0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0025.-;0.5566;1.0;0.6896;DECISION: YES;validated;"Reason: Task activity is ""armatura"" (reinforcement), while Cost Item activity derived from OPERA + LAVORO is ""assemblaggio"" (assembly) + ""smontaggio"" (disassembly) but the main activity from OPERA + LAVORO is ""assemblaggio"" (assembly) that is compatible with the task activity; both also involve the same building element (pilastri).  
+Missing Information: None";jsonl_chunks=[120 123 121];"TaskLabel: 1.1.5.1.1 Armatura (pareti, pilastri)
+SuperTask: 1.1.5.1 Elevazioni verticali
+SuperSuperTask: 1.1.5 03_Copertura";"Code: LP.EEA.Pa03.A1015.Sb001.0025.-
+Description: OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: pilastri a sezione rettangolare/quadrata; altezza [m] ≤ 3,5; pressione [kN/m²] ≤ 120. Incluso: puntelli di stabilizzazione, disarmande, chiodi, componenti a perdere.
+LAVORO: Assemblaggio. Incluso: smontaggio.
+------------------------------------------------------------"
+1.1.2.1.1 Armatura (pareti, pilastri);Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-;0.5946;1.0;0.7162;DECISION: YES;validated;"Reason: Task activity is ""armatura"" (reinforcement), while Cost Item activity derived from OPERA + LAVORO is also ""armatura"" (reinforcement). Building element is also consistent as both refer to ""pareti"" (walls) and ""pilastri"" (columns/pilasters).  
+Missing Information: None";jsonl_chunks=[5 4 8];"TaskLabel: 1.1.2.1.1 Armatura (pareti, pilastri)
+SuperTask: 1.1.2.1 Elevazioni verticali
+SuperSuperTask: 1.1.2 00_Piano terra";"Code: OC.EEA.Pa02.E9700.Sb017.0250.-
+Description: OPERA: Armatura, rete elettrosaldata di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+LAVORO: Posa. Incluso: sfrido; tagli; sormonti; legature.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).
+------------------------------------------------------------"
+1.1.3.1.1 Armatura (pareti, pilastri);Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.i;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.i;0.5482;1.0;0.6837;DECISION: YES;validated;"Reason: Task activity is ""armatura"" (reinforcement) while Cost Item activity derived from OPERA + LAVORO is ""getto"" (casting) + ""vibratura"" (vibration). The activities are related but not identical. However, considering the TaskLabel involves ""pareti"" (walls) and ""pilastri"" (pilasters) which are consistent with the Cost Item's ""impiego"" (application context). Given the conservative approach, a strict interpretation would yield a negative result. However, taking into account the context, the deci";jsonl_chunks=[17 18 27];"TaskLabel: 1.1.3.1.1 Armatura (pareti, pilastri)
+SuperTask: 1.1.3.1 Elevazioni verticali
+SuperSuperTask: 1.1.3 01_Piano primo";"Code: OC.EEA.Pa10.E0000.J0001.0265.i
+Description: OPERA: Struttura di conglomerato cementizio; funzione: portante; impiego: pilastri | travi | corree | solette | murature vani scala-ascensori; spessore [cm] ≥ 17 | diametro aggregati (Ø) [mm] ≤ 32; resistenza a compressione [classe] = C30/37 | esposizione [classe] =  XC1/XC2 | consistenza [classe] = S4.
+LAVORO: Getto con pompa. Incluso: vibratura. Escluso: casseri; ferro; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianto di betonaggio con contenuto di materiale riciclato pari ad almeno [%] ≥ 5 sul peso del prodotto. Quantità di calcestruzzo gettato [m³] > 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.
+------------------------------------------------------------"
+1.1.4.1.1 Armatura (pareti, pilastri);Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-;0.4693;1.0;0.6285;DECISION: YES;validated;"Reason: Task activity is ""armatura (pareti, pilastri)"" and Cost Item activity is ""posa (placement) of armatura"" which are compatible. Both also relate to ""armatura"" (reinforcement) on ""strutture in conglomerato cementizio armato"" (reinforced concrete structures), specifically walls and pillars.  
+Missing Information: None";jsonl_chunks=[5 4 8];"TaskLabel: 1.1.4.1.1 Armatura (pareti, pilastri)
+SuperTask: 1.1.4.1 Elevazioni verticali
+SuperSuperTask: 1.1.4 01_Piano secondo";"Code: OC.EEA.Pa02.E9700.Sb017.0250.-
+Description: OPERA: Armatura, rete elettrosaldata di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+LAVORO: Posa. Incluso: sfrido; tagli; sormonti; legature.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).
+------------------------------------------------------------"
+1.1.4.2.2 Armatura (solette);Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_019550C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-;0.4737;1.0;0.6316;DECISION: YES;validated;"Reason: The construction activity is compatible (both are ""posa"" or ""placement"" of armature), and the building element/component is consistent (armature on soffits).  
+Missing Information: None";jsonl_chunks=[5 4 8];"TaskLabel: 1.1.4.2.2 Armatura (solette)
+SuperTask: 1.1.4.2 Elevazioni orizzontali
+SuperSuperTask: 1.1.4 01_Piano secondo";"Code: OC.EEA.Pa02.E9700.Sb017.0250.-
+Description: OPERA: Armatura, rete elettrosaldata di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+LAVORO: Posa. Incluso: sfrido; tagli; sormonti; legature.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).
+------------------------------------------------------------"
+1.1.5.2.2 Armatura (solette);Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_E910231D-BF0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-;0.5224;1.0;0.6656;DECISION: YES;validated;"Reason: Task activity is ""Armatura (solette)"" and Cost Item activity derived from OPERA + LAVORO is ""Armatura"" with the same purpose ""strutture in conglomerato cementizio armato"". Although the TaskLabel includes a building element (""solette""), the OPERA section already describes the object/component as ""strutture in conglomerato cementizio armato"" which is a generic element not necessarily related to the specific task element. The execution context is coherent as well.  
+Missing Information: Non";jsonl_chunks=[5 8 4];"TaskLabel: 1.1.5.2.2 Armatura (solette)
+SuperTask: 1.1.5.2 Elevazioni orizzontali
+SuperSuperTask: 1.1.5 03_Copertura";"Code: OC.EEA.Pa02.E9700.Sb017.0250.-
+Description: OPERA: Armatura, rete elettrosaldata di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+LAVORO: Posa. Incluso: sfrido; tagli; sormonti; legature.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).
+------------------------------------------------------------"
+1.1.3.2.2 Armatura (solette);Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_F79450C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-;0.5476;1.0;0.6833;DECISION: YES;validated;"Reason: Task activity is ""Armatura (solette)"" (reinforcement, soffit) and Cost Item activity derived from OPERA + LAVORO is ""Posa"" (placement) of ""Armatura"" (reinforcement) on a building element. Activities are compatible. Impiego indicates that the reinforcement is for building structures, not a different element.  
+Missing Information: None";jsonl_chunks=[5 8 4];"TaskLabel: 1.1.3.2.2 Armatura (solette)
+SuperTask: 1.1.3.2 Elevazioni orizzontali
+SuperSuperTask: 1.1.3 01_Piano primo";"Code: OC.EEA.Pa02.E9700.Sb017.0250.-
+Description: OPERA: Armatura, rete elettrosaldata di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+LAVORO: Posa. Incluso: sfrido; tagli; sormonti; legature.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).
+------------------------------------------------------------"
+1.1.2.2.2 Armatura (solette, travi);Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE,TRAVI)_EE9450C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-;0.6033;1.0;0.7223;DECISION: YES;validated;"Reason: Task activity is ""armatura"" (reinforcing) while Cost Item activity derived from OPERA + LAVORO is also ""armatura"" (reinforcing). Both activities are compatible. The building element is also consistent as both refer to ""solette, travi"" (slabs, beams).  
+Missing Information: None";jsonl_chunks=[5 8 4];"TaskLabel: 1.1.2.2.2 Armatura (solette, travi)
+SuperTask: 1.1.2.2 Elevazioni orizzontali
+SuperSuperTask: 1.1.2 00_Piano terra";"Code: OC.EEA.Pa02.E9700.Sb017.0250.-
+Description: OPERA: Armatura, rete elettrosaldata di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+LAVORO: Posa. Incluso: sfrido; tagli; sormonti; legature.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).
+------------------------------------------------------------"
+1.1.1.2.1 Casseratura (fondazioni);Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(FONDAZIONI)_E59450C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-;0.4292;1.0;0.6004;DECISION: YES;validated;"Reason: Task activity is ""casseratura"" (formwork), while Cost Item activity derived from OPERA + LAVORO is ""posa"" (placement) but related to the same ""fondazioni"" (foundations) building element and considering the TaskLabel ""casseratura (fondazioni)"" the activities can be considered as compatible for the specific building element.  
+Missing Information: None";jsonl_chunks=[5 4 8];"TaskLabel: 1.1.1.2.1 Casseratura (fondazioni)
+SuperTask: 1.1.1.2 Platea di fondazione
+SuperSuperTask: 1.1.1 Fondazioni";"Code: OC.EEA.Pa02.E9700.Sb017.0250.-
+Description: OPERA: Armatura, rete elettrosaldata di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+LAVORO: Posa. Incluso: sfrido; tagli; sormonti; legature.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).
+------------------------------------------------------------"
+1.1.5.1.2 Casseratura (pareti, pilastri);Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0050.-;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_3445170D-BF0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0050.-;0.5479;1.0;0.6835;DECISION: YES;validated;"Reason: Task activity and Cost Item activity are compatible, both involving casseratura/formwork. Building element (walls, pillars) is consistent. 
+Missing Information: None";jsonl_chunks=[120 128 121];"TaskLabel: 1.1.5.1.2 Casseratura (pareti, pilastri)
+SuperTask: 1.1.5.1 Elevazioni verticali
+SuperSuperTask: 1.1.5 03_Copertura";"Code: LP.EEA.Pa03.A1015.Sb001.0050.-
+Description: OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: solai e solette piene in c.a. con travi a spessore; spessore paramento [mm] = 27; classe di carico [kN/m²] ≤ 8,4. Incluso: puntelli e treppiedi di stabilizzazione, controventi, disarmante, chiodi, componenti a perdere.
+LAVORO: Assemblaggio. Incluso: smontaggio.
+------------------------------------------------------------"
+1.1.2.1.2 Casseratura (pareti, pilastri);Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0025.-;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0025.-;0.5586;1.0;0.691;DECISION: YES;validated;"Reason: Task activity is ""casseratura"" (formwork), while Cost Item activity derived from OPERA + LAVORO is ""casseratura"" (formwork). Activities are compatible. The building element/component is consistent (""pilastri"" in TaskLabel matches ""pilastri"" in OPERA).  
+Missing Information: None";jsonl_chunks=[120 123 121];"TaskLabel: 1.1.2.1.2 Casseratura (pareti, pilastri)
+SuperTask: 1.1.2.1 Elevazioni verticali
+SuperSuperTask: 1.1.2 00_Piano terra";"Code: LP.EEA.Pa03.A1015.Sb001.0025.-
+Description: OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: pilastri a sezione rettangolare/quadrata; altezza [m] ≤ 3,5; pressione [kN/m²] ≤ 120. Incluso: puntelli di stabilizzazione, disarmande, chiodi, componenti a perdere.
+LAVORO: Assemblaggio. Incluso: smontaggio.
+------------------------------------------------------------"
+1.1.4.2.1 Casseratura (solette);Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_009550C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-;0.4395;1.0;0.6077;DECISION: YES;validated;"Reason: Task activity is ""casseratura"" (formwork), while Cost Item activity derived from OPERA + LAVORO is also ""casseratura"" (formwork), both referring to the same ""solette"" (slab). The task activity is compatible with the Cost Item activity.  
+Missing Information: None";jsonl_chunks=[5 4 8];"TaskLabel: 1.1.4.2.1 Casseratura (solette)
+SuperTask: 1.1.4.2 Elevazioni orizzontali
+SuperSuperTask: 1.1.4 01_Piano secondo";"Code: OC.EEA.Pa02.E9700.Sb017.0000.-
+Description: OPERA: Armatura, barre nervate di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+LAVORO: Posa. Incluso: sfrido; tagli; sormonti; legature.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).
+------------------------------------------------------------"
+1.1.5.2.1 Casseratura (solette);Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0025.-;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_E710231D-BF0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0025.-;0.5171;1.0;0.662;DECISION: YES;validated;"Reason: Task activity is ""casseratura"" (formwork), which is compatible with Cost Item activity derived from OPERA + LAVORO (""cassaforma"" (formwork) + ""assemblaggio""). The task also mentions ""solette"" (slabs) as involved building element, which is consistent with ""impiego: pilastri a sezione rettangolare/quadrata"" in OPERA.  
+Missing Information: None";jsonl_chunks=[120 121 123];"TaskLabel: 1.1.5.2.1 Casseratura (solette)
+SuperTask: 1.1.5.2 Elevazioni orizzontali
+SuperSuperTask: 1.1.5 03_Copertura";"Code: LP.EEA.Pa03.A1015.Sb001.0025.-
+Description: OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: pilastri a sezione rettangolare/quadrata; altezza [m] ≤ 3,5; pressione [kN/m²] ≤ 120. Incluso: puntelli di stabilizzazione, disarmande, chiodi, componenti a perdere.
+LAVORO: Assemblaggio. Incluso: smontaggio.
+------------------------------------------------------------"
+1.1.3.2.1 Casseratura (solette);Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0050.-;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_F69450C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0050.-;0.553;1.0;0.6871;DECISION: YES;validated;"Reason: Task activity is ""casseratura"" (formwork) and Cost Item activity derived from OPERA + LAVORO is ""casseratura/formwork assembly"". Although the TaskLabel activity is ""casseratura"" (formwork) applied to ""solette"" (slabs), the Cost Item OPERA mentions it's applied to ""solai e solette piene"" (full slabs and solid floors), which is coherent with the TaskLabel context. Moreover, TaskLabel does not mention a specific activity on pilastri (pilasters), which are excluded in Cost Item.  
+Missing In";jsonl_chunks=[128 120 129];"TaskLabel: 1.1.3.2.1 Casseratura (solette)
+SuperTask: 1.1.3.2 Elevazioni orizzontali
+SuperSuperTask: 1.1.3 01_Piano primo";"Code: LP.EEA.Pa03.A1015.Sb001.0050.-
+Description: OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: solai e solette piene in c.a. con travi a spessore; spessore paramento [mm] = 27; classe di carico [kN/m²] ≤ 8,4. Incluso: puntelli e treppiedi di stabilizzazione, controventi, disarmante, chiodi, componenti a perdere.
+LAVORO: Assemblaggio. Incluso: smontaggio.
+------------------------------------------------------------"
+1.1.2.2.1 Casseratura (solette, travi);Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE,TRAVI)_EF9450C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-;0.5852;1.0;0.7097;DECISION: YES;validated;"Reason: Task activity is ""casseratura"" (formwork), while Cost Item activity derived from OPERA + LAVORO is also ""casseratura"" (formwork assembly). Although the TaskLabel mentions ""solette"" (slabs) and ""travi"" (beams), the Cost Item IMPIEGO/USAGE does not explicitly mention these elements. However, since the OPERA section of the Cost Item mentions ""strutture in conglomerato cementizio armato"" which typically includes slabs and beams, we can assume that the building element is consistent. The exec";jsonl_chunks=[5 8 4];"TaskLabel: 1.1.2.2.1 Casseratura (solette, travi)
+SuperTask: 1.1.2.2 Elevazioni orizzontali
+SuperSuperTask: 1.1.2 00_Piano terra";"Code: OC.EEA.Pa02.E9700.Sb017.0250.-
+Description: OPERA: Armatura, rete elettrosaldata di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+LAVORO: Posa. Incluso: sfrido; tagli; sormonti; legature.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).
+------------------------------------------------------------"
+1.1.1.2.3 Getto (fondazioni);Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.f;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(FONDAZIONI)_EB9450C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.f;0.4568;1.0;0.6198;DECISION: YES;validated;"Reason: Task activity is ""getto"" (casting) and is compatible with the activity derived from OPERA + LAVORO (""Getto con pompa"" - Pump casting, including vibration). Furthermore, the building element/component is consistent, being foundations (fondazioni) for both Task and Cost Item.  
+Missing Information: None";jsonl_chunks=[21 20 27];"TaskLabel: 1.1.1.2.3 Getto (fondazioni)
+SuperTask: 1.1.1.2 Platea di fondazione
+SuperSuperTask: 1.1.1 Fondazioni";"Code: OC.EEA.Pa10.E0000.J0001.0265.f
+Description: OPERA: Struttura di conglomerato cementizio; funzione: portante; impiego: pilastri | travi | corree | solette | murature vani scala-ascensori; spessore [cm] ≥ 17 | diametro aggregati (Ø) [mm] ≤ 32; resistenza a compressione [classe] = C28/35 | esposizione [classe] =  XC1/XC2 | consistenza [classe] = S4.
+LAVORO: Getto con pompa. Incluso: vibratura. Escluso: casseri; ferro; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianto di betonaggio con contenuto di materiale riciclato pari ad almeno [%] ≥ 5 sul peso del prodotto. Quantità di calcestruzzo gettato [m³] > 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.
+------------------------------------------------------------"
+1.1.1.1.1 Getto (magrone);Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.i;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(MAGRONE)_DC9450C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.i;0.4122;1.0;0.5886;DECISION: YES;validated;"Reason: Task activity is ""getto"" (casting), which is compatible with the Cost Item activity derived from OPERA + LAVORO (""getto con pompa"" - casting with pump). Both activities are related to pouring concrete. Moreover, both refer to the same building element (pilastri) and execution context (fondazioni - foundations).  
+Missing Information: None";jsonl_chunks=[23 27 26];"TaskLabel: 1.1.1.1.1 Getto (magrone)
+SuperTask: 1.1.1.1 Magrone
+SuperSuperTask: 1.1.1 Fondazioni";"Code: OC.EEA.Pa10.E0000.J0001.0265.i
+Description: OPERA: Struttura di conglomerato cementizio; funzione: portante; impiego: pilastri | travi | corree | solette | murature vani scala-ascensori; spessore [cm] ≥ 17 | diametro aggregati (Ø) [mm] ≤ 32; resistenza a compressione [classe] = C30/37 | esposizione [classe] =  XC1/XC2 | consistenza [classe] = S4.
+LAVORO: Getto con pompa. Incluso: vibratura. Escluso: casseri; ferro; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianto di betonaggio con contenuto di materiale riciclato pari ad almeno [%] ≥ 5 sul peso del prodotto. Quantità di calcestruzzo gettato [m³] > 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.
+------------------------------------------------------------"
+1.1.4.2.3 Getto (solette);Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.i;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_029550C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.i;0.5132;1.0;0.6592;DECISION: YES;validated;"Reason: Task activity is ""Getto (solette)"" and Cost Item activity derived from OPERA + LAVORO is ""Getto con pompa (casting with pump)"". Activities are compatible (both ""Getto""), and the building element is consistent (""solette"").  
+Missing Information: None";jsonl_chunks=[23 24 26];"TaskLabel: 1.1.4.2.3 Getto (solette)
+SuperTask: 1.1.4.2 Elevazioni orizzontali
+SuperSuperTask: 1.1.4 01_Piano secondo";"Code: OC.EEA.Pa10.E0000.J0001.0265.i
+Description: OPERA: Struttura di conglomerato cementizio; funzione: portante; impiego: pilastri | travi | corree | solette | murature vani scala-ascensori; spessore [cm] ≥ 17 | diametro aggregati (Ø) [mm] ≤ 32; resistenza a compressione [classe] = C30/37 | esposizione [classe] =  XC1/XC2 | consistenza [classe] = S4.
+LAVORO: Getto con pompa. Incluso: vibratura. Escluso: casseri; ferro; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianto di betonaggio con contenuto di materiale riciclato pari ad almeno [%] ≥ 5 sul peso del prodotto. Quantità di calcestruzzo gettato [m³] > 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.
+------------------------------------------------------------"
+1.1.5.2.3 Getto (solette);Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.f;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_EB10231D-BF0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.f;0.5555;1.0;0.6889;DECISION: YES;validated;"Reason: Task activity is ""getto"" (casting) and Cost Item activity is also ""getto"" (casting) derived from OPERA and LAVORO. Both activities are compatible. The building element/component is consistent as both task and cost item refer to ""solette"" (slab) and ""pilastri"" (pilasters).  
+Missing Information: None";jsonl_chunks=[20 21 26];"TaskLabel: 1.1.5.2.3 Getto (solette)
+SuperTask: 1.1.5.2 Elevazioni orizzontali
+SuperSuperTask: 1.1.5 03_Copertura";"Code: OC.EEA.Pa10.E0000.J0001.0265.f
+Description: OPERA: Struttura di conglomerato cementizio; funzione: portante; impiego: pilastri | travi | corree | solette | murature vani scala-ascensori; spessore [cm] ≥ 17 | diametro aggregati (Ø) [mm] ≤ 32; resistenza a compressione [classe] = C28/35 | esposizione [classe] =  XC1/XC2 | consistenza [classe] = S4.
+LAVORO: Getto con pompa. Incluso: vibratura. Escluso: casseri; ferro; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianto di betonaggio con contenuto di materiale riciclato pari ad almeno [%] ≥ 5 sul peso del prodotto. Quantità di calcestruzzo gettato [m³] > 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.
+------------------------------------------------------------"
+1.1.3.2.3 Getto (solette);Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.f;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_F89450C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.f;0.571;1.0;0.6997;DECISION: YES;validated;"Reason: Task activity is ""getto"" (casting), which is compatible with the activity derived from OPERA + LAVORO in Cost Item (""Getto con pompa"" - ""Casting with pump"" including ""vibratura"" - ""vibration""). The building element ""solette"" (slabs) is consistent across TaskLabel and OPERA in Cost Item. The execution context is also coherent.  
+Missing Information: None";jsonl_chunks=[21 20 26];"TaskLabel: 1.1.3.2.3 Getto (solette)
+SuperTask: 1.1.3.2 Elevazioni orizzontali
+SuperSuperTask: 1.1.3 01_Piano primo";"Code: OC.EEA.Pa10.E0000.J0001.0265.f
+Description: OPERA: Struttura di conglomerato cementizio; funzione: portante; impiego: pilastri | travi | corree | solette | murature vani scala-ascensori; spessore [cm] ≥ 17 | diametro aggregati (Ø) [mm] ≤ 32; resistenza a compressione [classe] = C28/35 | esposizione [classe] =  XC1/XC2 | consistenza [classe] = S4.
+LAVORO: Getto con pompa. Incluso: vibratura. Escluso: casseri; ferro; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianto di betonaggio con contenuto di materiale riciclato pari ad almeno [%] ≥ 5 sul peso del prodotto. Quantità di calcestruzzo gettato [m³] > 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.
+------------------------------------------------------------"
+1.1.2.2.3 Getto (solette, travi);Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.f;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE,TRAVI)_ED9450C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.f;0.6242;1.0;0.7369;DECISION: YES;validated;"Reason: Task activity is ""getto"" (casting), and Cost Item activity derived from OPERA + LAVORO is ""getto con pompa"" (pumping casting), which are compatible. The involved building elements are also consistent between TaskLabel (""solette"" (slabs), ""travi"" (beams)) and OPERA (""pilastri"" (pilasters), ""travi"" (beams), ""solette"" (slabs)).  
+Missing Information: None";jsonl_chunks=[20 21 17];"TaskLabel: 1.1.2.2.3 Getto (solette, travi)
+SuperTask: 1.1.2.2 Elevazioni orizzontali
+SuperSuperTask: 1.1.2 00_Piano terra";"Code: OC.EEA.Pa10.E0000.J0001.0265.f
+Description: OPERA: Struttura di conglomerato cementizio; funzione: portante; impiego: pilastri | travi | corree | solette | murature vani scala-ascensori; spessore [cm] ≥ 17 | diametro aggregati (Ø) [mm] ≤ 32; resistenza a compressione [classe] = C28/35 | esposizione [classe] =  XC1/XC2 | consistenza [classe] = S4.
+LAVORO: Getto con pompa. Incluso: vibratura. Escluso: casseri; ferro; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianto di betonaggio con contenuto di materiale riciclato pari ad almeno [%] ≥ 5 sul peso del prodotto. Quantità di calcestruzzo gettato [m³] > 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.
+------------------------------------------------------------"
+1.1.5.1.4 Rimozione dei casseri (pareti, pilastri);Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0015.-;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_3845170D-BF0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0015.-;0.5251;1.0;0.6675;DECISION: YES;validated;"Reason: Task activity is ""Rimozione dei casseri"" (removal of formwork), while Cost Item activity derived from OPERA + LAVORO is ""assemblaggio"" but then also includes ""smontaggio"" which implies the removal of components, hence ""Rimozione dei casseri"" is the main activity and it is compatible with the activities inferred from the cost item. Moreover, both activities are performed on the same elements (pareti, pilastri) and the context is consistent.  
+Missing Information: None";jsonl_chunks=[121 120 122];"TaskLabel: 1.1.5.1.4 Rimozione dei casseri (pareti, pilastri)
+SuperTask: 1.1.5.1 Elevazioni verticali
+SuperSuperTask: 1.1.5 03_Copertura";"Code: LP.EEA.Pa03.A1015.Sb001.0015.-
+Description: OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: pareti in elevazione; altezza [m] ≤ 3,5; pressione [kN/m²] ≤ 80. Incluso: puntelli di stabilizzazione, disarmande, chiodi, componenti a perdere.
+LAVORO: Assemblaggio. Incluso: smontaggio.
+------------------------------------------------------------"
+1.1.2.1.4 Rimozione dei casseri (pareti, pilastri);Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0000.-;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0000.-;0.5018;1.0;0.6512;DECISION: YES;validated;"Reason: Task activity is ""Rimozione dei casseri"" (removal of formwork), while Cost Item activity derived from OPERA + LAVORO is ""Assemblaggio/Disassemblaggio"" (assembly/disassembly). Although ""Assemblaggio"" is present, ""smontaggio"" is also included in the LAVORO section which means disassembly is also present, hence the Task and Cost Item are compatible. The building element/component is consistent as ""pareti, pilastri"" is mentioned in TaskLabel and element/context is coherent as it refers to fo";jsonl_chunks=[119 118 120];"TaskLabel: 1.1.2.1.4 Rimozione dei casseri (pareti, pilastri)
+SuperTask: 1.1.2.1 Elevazioni verticali
+SuperSuperTask: 1.1.2 00_Piano terra";"Code: LP.EEA.Pa03.A1015.Sb001.0000.-
+Description: OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: fondazioni continue. Incluso: disarmande, chiodi, componenti a perdere.
+LAVORO: Assemblaggio. Incluso: smontaggio.
+------------------------------------------------------------"
+1.1.2.2.4 Rimozione dei casseri (solette, travi);Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0015.-;https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(SOLETTE,TRAVI)_EC9450C1-BE0C-F111-A345-A059508B7099;http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0015.-;0.5242;1.0;0.6669;DECISION: YES;validated;"Reason: Task activity is ""rimozione dei casseri"" (casser removal), which is compatible with the Cost Item activity derived from OPERA + LAVORO as ""casser removal and assembly"". Building element is consistent as both refer to ""pareti in elevazione"" (elevation walls).  
+Missing Information: None";jsonl_chunks=[121 120 122];"TaskLabel: 1.1.2.2.4 Rimozione dei casseri (solette, travi)
+SuperTask: 1.1.2.2 Elevazioni orizzontali
+SuperSuperTask: 1.1.2 00_Piano terra";"Code: LP.EEA.Pa03.A1015.Sb001.0015.-
+Description: OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: pareti in elevazione; altezza [m] ≤ 3,5; pressione [kN/m²] ≤ 80. Incluso: puntelli di stabilizzazione, disarmande, chiodi, componenti a perdere.
+LAVORO: Assemblaggio. Incluso: smontaggio.
+------------------------------------------------------------"

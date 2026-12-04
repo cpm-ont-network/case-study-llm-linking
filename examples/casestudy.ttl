@@ -1,0 +1,904 @@
+# baseURI: http://example.org/casestudy
+# imports: http://w3id.org/ci
+# imports: http://w3id.org/cr
+# imports: http://w3id.org/cterm
+# imports: https://icdd.vm.rub.de/convert/ifc/22acca53-1a47-48f0-bb11-a41965eaed7e#
+# imports: https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/GvK25Y_OaE69wVK2wwElXQ/cto/inst
+# prefix: casestudy
+
+@prefix casestudy: <http://example.org/casestudy#> .
+@prefix ci: <https://w3id.org/ci#> .
+@prefix cr: <https://w3id.org/cr#> .
+@prefix cterm: <https://w3id.org/cterm#> .
+@prefix dtc: <https://dtc-ontology.cms.ed.tum.de/ontology#> .
+@prefix geometry: <https://icdd.vm.rub.de/convert/ifc/22acca53-1a47-48f0-bb11-a41965eaed7e#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/casestudy>
+  rdf:type owl:Ontology ;
+  owl:imports <http://w3id.org/ci> ;
+  owl:imports <http://w3id.org/cr> ;
+  owl:imports <http://w3id.org/cterm> ;
+  owl:imports geometry: ;
+  owl:imports <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/GvK25Y_OaE69wVK2wwElXQ/cto/inst> ;
+  owl:versionInfo "Created with TopBraid Composer" ;
+.
+<http://example.org/casestudy#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.->
+  rdf:type ci:CostItem ;
+  rdf:type ci:ProductionResult ;
+  ci:code "OC.EEA.Pa02.E9700.Sb017.0000.-" ;
+  ci:descriptionDetail """OP1 Armatura, barre nervate di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).
+RM2 Barra nervata di lega ferrosa acciaio B450C; funzione: strutturale; impiego: strutture in conglomerato cementizio armato
+SPECIFICHE TECNICHE: prodotto con sistemi di controllo di produzione in stabilimento
+RM2 Ferramenta filo di metallo ferro; funzione: fissaggio
+SPECIFICHE TECNICHE: cotto
+LV1 Posa. Incluso: sfrido; tagli; sormonti; legature.""" ;
+  ci:descriptionGeneral """OPERA: Armatura, barre nervate di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+LAVORO: Posa. Incluso: sfrido; tagli; sormonti; legature.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).""" ;
+  ci:hasPart <http://example.org/casestudy#Armatura_OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/KiloGM> ;
+  ci:prefix "LOM252." ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:unitPrice 2.18 ;
+.
+<http://example.org/casestudy#Armatura_OC.EEA.Pa02.E9700.Sb017.0000.->
+  rdf:type ci:ConstructionComponent ;
+  rdfs:label "Armatura_OC.EEA.Pa02.E9700.Sb017.0000.-" ;
+  ci:code "OC.EEA.Pa02.E9700.Sb017.0000.-" ;
+  <https://w3id.org/ci#descriptionDetail:> """OP1 Armatura, barre nervate di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).
+RM2 Barra nervata di lega ferrosa acciaio B450C; funzione: strutturale; impiego: strutture in conglomerato cementizio armato
+SPECIFICHE TECNICHE: prodotto con sistemi di controllo di produzione in stabilimento
+RM2 Ferramenta filo di metallo ferro; funzione: fissaggio
+SPECIFICHE TECNICHE: cotto
+LV1 Posa. Incluso: sfrido; tagli; sormonti; legature.""" ;
+  ci:descriptionGeneral """OPERA: Armatura, barre nervate di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+LAVORO: Posa. Incluso: sfrido; tagli; sormonti; legature.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).""" ;
+  ci:hasActivity <http://example.org/casestudy#Posa_LV.Pa02.E9700.0510.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/KiloGM> ;
+  ci:hasWork <http://example.org/casestudy#Armatura_OP.E9700.Sb017.0000.-> ;
+  ci:partOf <http://example.org/casestudy#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+  cterm:hasCategory cterm:Edifici ;
+  cterm:hasFamily cterm:Edilizia ;
+  cterm:hasMaterial cterm:LegaFerrosaAcciaioB450C ;
+  cterm:hasObject cterm:Residenze ;
+.
+<http://example.org/casestudy#Armatura_OP.E9700.Sb017.0000.->
+  rdf:type ci:WorkOfConstructionComponent ;
+  rdfs:label "Armatura_OP.E9700.Sb017.0000.-" ;
+  ci:code "OP.E9700.Sb017.0000.-" ;
+  ci:descriptionDetail """RM1 Barra nervata di lega ferrosa acciaio B450C; funzione: strutturale; impiego: strutture in conglomerato cementizio armato
+SPECIFICHE TECNICHE: prodotto con sistemi di controllo di produzione in stabilimento
+RM1 Ferramenta filo di metallo ferro; funzione: fissaggio
+SPECIFICHE TECNICHE: cotto""" ;
+  ci:descriptionGeneral """Armatura, barre nervate di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).""" ;
+  ci:hasSubComponent <http://example.org/casestudy#Barra_RM.30.10.00.Sb017.0000.-_CAM> ;
+  ci:hasSubComponent <http://example.org/casestudy#Ferramenta_RM.38.15.95.R0001.0500.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/KiloGM> ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:workOf <http://example.org/casestudy#Armatura_OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+  cterm:hasCategory cterm:SistemiComplementari ;
+  cterm:hasFamily cterm:IngegneriaStrutturale ;
+  cterm:hasMaterial cterm:LegaFerrosaAcciaioB450C ;
+  cterm:hasObject cterm:Armatura ;
+  cterm:hasType cterm:BarreNervate ;
+  cterm:hasUse cterm:StruttureInConglomeratoCementizioArmato ;
+.
+<http://example.org/casestudy#Assemblaggio_LV.Pa03.A1020.0000.->
+  rdf:type ci:Activity ;
+  rdfs:label "Assemblaggio_LV.Pa03.A1020.0000.-" ;
+  ci:code "LV.Pa03.A1020.0000.-" ;
+  ci:descriptionGeneral "Assemblaggio. Incluso: smontaggio." ;
+  ci:hasSubComponent <http://example.org/casestudy#Operaio_RU.00.00.00.0005.-> ;
+  ci:hasSubComponent <http://example.org/casestudy#Operaio_RU.00.00.00.0010.-> ;
+  cterm:hasCategory cterm:Realizzazione ;
+  cterm:hasFamily cterm:Produzione ;
+  cterm:hasObject cterm:Assemblaggio ;
+.
+casestudy:AssignmentSet_Cost-Geo1
+  rdf:type cr:AssignmentSet ;
+  rdfs:label "Assignment set Cost-Geo Getto Fondazione" ;
+  cr:hasAssignment casestudy:CostItemToGeometryAssignment_1 ;
+  cr:hasAssignment casestudy:CostItemToGeometryAssignment_4 ;
+.
+casestudy:AssignmentSet_Cost-Geo2
+  rdf:type cr:AssignmentSet ;
+  rdfs:label "Assignment set Cost-Geo Cassaforma Fondazione" ;
+  cr:hasAssignment casestudy:CostItemToGeometryAssignment_2 ;
+  cr:hasAssignment casestudy:CostItemToGeometryAssignment_5 ;
+.
+casestudy:AssignmentSet_Cost-Geo3
+  rdf:type cr:AssignmentSet ;
+  rdfs:label "Assignment set Cost-Geo Armatura Fondazione" ;
+  cr:hasAssignment casestudy:CostItemToGeometryAssignment_3 ;
+  cr:hasAssignment casestudy:CostItemToGeometryAssignment_6 ;
+.
+casestudy:AssignmentSet_Cost-Geo4
+  rdf:type cr:AssignmentSet ;
+  rdfs:label "Assignment set Cost-Geo Getto Sottofondazione" ;
+  cr:hasAssignment casestudy:CostItemToGeometryAssignment_7 ;
+  cr:hasAssignment casestudy:CostItemToGeometryAssignment_9 ;
+.
+casestudy:AssignmentSet_Cost-Res1
+  rdf:type cr:AssignmentSet ;
+  rdfs:label "Assignment set Cost-Res1" ;
+  cr:hasAssignment casestudy:ResourceToCostItemAssignment_1 ;
+  cr:hasAssignment casestudy:ResourceToCostItemAssignment_2 ;
+  cr:hasAssignment casestudy:ResourceToCostItemAssignment_3 ;
+  cr:hasAssignment casestudy:ResourceToCostItemAssignment_4 ;
+  cr:hasAssignment casestudy:ResourceToCostItemAssignment_5 ;
+  cr:hasAssignment casestudy:ResourceToCostItemAssignment_6 ;
+  cr:hasAssignment casestudy:ResourceToCostItemAssignment_7 ;
+.
+casestudy:AssignmentSet_Cost-Res2
+  rdf:type cr:AssignmentSet ;
+  rdfs:label "Assignment set Cost-Res2" ;
+.
+casestudy:AssignmentSet_Cost-Res3
+  rdf:type cr:AssignmentSet ;
+  rdfs:label "Assignment set Cost-Res3" ;
+.
+casestudy:AssignmentSet_Cost-Res4
+  rdf:type cr:AssignmentSet ;
+  rdfs:label "Assignment set Cost-Res4" ;
+  cr:hasAssignment casestudy:ResourceToCostItemAssignment_17 ;
+  cr:hasAssignment casestudy:ResourceToCostItemAssignment_18 ;
+  cr:hasAssignment casestudy:ResourceToCostItemAssignment_19 ;
+  cr:hasAssignment casestudy:ResourceToCostItemAssignment_20 ;
+  cr:hasAssignment casestudy:ResourceToCostItemAssignment_21 ;
+  cr:hasAssignment casestudy:ResourceToCostItemAssignment_22 ;
+.
+casestudy:AssignmentSet_Task-Cost1
+  rdf:type cr:AssignmentSet ;
+  rdfs:label "Assignment set Task-Cost1" ;
+  cr:hasAssignment casestudy:TaskToCostItemAssignment_1 ;
+.
+casestudy:AssignmentSet_Task-Cost2
+  rdf:type cr:AssignmentSet ;
+  rdfs:label "Assignment set Task-Cost2" ;
+  cr:hasAssignment casestudy:TaskToCostItemAssignment_2 ;
+  cr:hasAssignment casestudy:TaskToCostItemAssignment_3 ;
+  cr:hasAssignment casestudy:TaskToCostItemAssignment_4 ;
+  cr:hasAssignment casestudy:TaskToCostItemAssignment_5 ;
+.
+casestudy:AssignmentSet_Task-Geo1
+  rdf:type cr:AssignmentSet ;
+  rdfs:label "Assignment set Task-Geo1" ;
+  cr:hasAssignment casestudy:TaskToGeometryAssignment_1 ;
+.
+casestudy:AssignmentSet_Task-Geo2
+  rdf:type cr:AssignmentSet ;
+  rdfs:label "Assignment set Task-Geo2" ;
+  cr:hasAssignment casestudy:TaskToGeometryAssignment_2 ;
+  cr:hasAssignment casestudy:TaskToGeometryAssignment_3 ;
+  cr:hasAssignment casestudy:TaskToGeometryAssignment_4 ;
+  cr:hasAssignment casestudy:TaskToGeometryAssignment_5 ;
+.
+casestudy:AssignmentSet_Task-Geo3
+  rdf:type cr:AssignmentSet ;
+  rdfs:label "Assignment set Task-Geo3" ;
+  cr:hasAssignment casestudy:TaskToGeometryAssignment_6 ;
+.
+casestudy:AssignmentSet_Task-Geo4
+  rdf:type cr:AssignmentSet ;
+  rdfs:label "Assignment set Task-Geo4" ;
+  cr:hasAssignment casestudy:TaskToGeometryAssignment_10 ;
+  cr:hasAssignment casestudy:TaskToGeometryAssignment_7 ;
+  cr:hasAssignment casestudy:TaskToGeometryAssignment_8 ;
+  cr:hasAssignment casestudy:TaskToGeometryAssignment_9 ;
+.
+<http://example.org/casestudy#Barra_RM.30.10.00.Sb017.0000.-_CAM>
+  rdf:type cr:MaterialResource ;
+  rdfs:label "Barra_RM.30.10.00.Sb017.0000.-_CAM" ;
+  cr:cam "true"^^xsd:boolean ;
+  cr:code "RM.30.10.00.Sb017.0000.-_CAM" ;
+  cr:descriptionGeneral """Barra nervata di lega ferrosa acciaio B450C; funzione: strutturale; impiego: strutture in conglomerato cementizio armato
+SPECIFICHE TECNICHE: prodotto con sistemi di controllo di produzione in stabilimento""" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/KiloGM> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cr:techSpecs "prodotto con sistemi di controllo di produzione in stabilimento" ;
+  cr:unitPrice 164.32 ;
+  cterm:hasCategory cterm:Prodotti ;
+  cterm:hasFamily cterm:ArmatureERinforzi ;
+  cterm:hasFunction cterm:Strutturale ;
+  cterm:hasMaterial cterm:LegaFerrosaAcciaioB450C ;
+  cterm:hasObject cterm:Barra ;
+  cterm:hasType cterm:Nervata ;
+  cterm:hasUse cterm:StruttureInConglomeratoCementizioArmato ;
+.
+<http://example.org/casestudy#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0000.->
+  rdf:type ci:CostItem ;
+  rdf:type ci:ProductionResult ;
+  ci:code "LP.EEA.Pa03.A1015.Sb001.0000.-" ;
+  ci:descriptionDetail """OS1 OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: fondazioni continue. Incluso: disarmande, chiodi, componenti a perdere.
+RT2 Cassaforma componibile di lega ferrosa acciaio generico; impiego: fondazioni continue. Incluso: ogni elemento necessario al suo completamento (es.: accessori di collegamento, di sollevamento, disarmande, chiodi), componenti a perdere 
+SPECIFICHE TECNICHE: criteri di misurazione valutato a superficie effettiva bagnata dal getto.
+LV1 LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:descriptionGeneral """OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: fondazioni continue. Incluso: disarmande, chiodi, componenti a perdere.
+LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:hasPart <http://example.org/casestudy#Cassaforma_LP.EEA.Pa03.A1015.Sb001.0000.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M2> ;
+  ci:prefix "LOM252." ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:unitPrice 18.60 ;
+.
+<http://example.org/casestudy#Cassaforma_LP.EEA.Pa03.A1015.Sb001.0000.->
+  rdf:type ci:TemporaryComponent ;
+  rdfs:label "Cassaforma_LP.EEA.Pa03.A1015.Sb001.0000.-" ;
+  ci:code "LP.EEA.Pa03.A1015.Sb001.0000.-" ;
+  <https://w3id.org/ci#descriptionDetail:> """OS1 OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: fondazioni continue. Incluso: disarmande, chiodi, componenti a perdere.
+RT2 Cassaforma componibile di lega ferrosa acciaio generico; impiego: fondazioni continue. Incluso: ogni elemento necessario al suo completamento (es.: accessori di collegamento, di sollevamento, disarmande, chiodi), componenti a perdere
+SPECIFICHE TECNICHE: criteri di misurazione valutato a superficie effettiva bagnata dal getto.
+LV1 LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:descriptionGeneral """OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: fondazioni continue.
+LAVORO: Assemblaggio. Incluso: smontaggio.
+SPECIFICHE TECNICHE: criteri di misurazione valutato a superficie effettiva bagnata dal getto; accessori di collegamento e disarmande inclusi come componenti a perdere.""" ;
+  ci:hasActivity <http://example.org/casestudy#Assemblaggio_LV.Pa03.A1020.0000.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/SquareM> ;
+  ci:hasWork <http://example.org/casestudy#Cassaforma_OS.A1015.Sb001.0000.-> ;
+  ci:partOf <http://example.org/casestudy#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0000.-> ;
+  cterm:hasCategory cterm:Edifici ;
+  cterm:hasFamily cterm:Edilizia ;
+  cterm:hasMaterial cterm:LegaFerrosaAcciaioGenerico ;
+  cterm:hasObject cterm:Residenze ;
+.
+<http://example.org/casestudy#Cassaforma_OS.A1015.Sb001.0000.->
+  rdf:type ci:WorkOfTemporaryComponent ;
+  rdfs:label "Cassaforma_OS.A1015.Sb001.0000.-" ;
+  ci:code "OS.A1015.Sb001.0000.-" ;
+  ci:descriptionDetail """RT1 Cassaforma componibile per fondazioni continue; ogni elemento necessario al suo completamento incluso come componente a perdere.
+SPECIFICHE TECNICHE: criteri di misurazione valutato a superficie effettiva bagnata dal getto.""" ;
+  ci:descriptionGeneral """Cassaforma componibile di lega ferrosa acciaio generico; impiego: fondazioni continue.
+LAVORO: Assemblaggio. Incluso: disarmande, chiodi, componenti a perdere.""" ;
+  ci:hasSubComponent <http://example.org/casestudy#Cassaforma_RT.00.00.30.0020.b> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/SquareM> ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:workOf <http://example.org/casestudy#Cassaforma_LP.EEA.Pa03.A1015.Sb001.0000.-> ;
+  cterm:hasCategory cterm:SistemiDiApprestamentoDiCantiere ;
+  cterm:hasFamily cterm:Ergotecnica ;
+  cterm:hasObject cterm:Cassaforma ;
+.
+<http://example.org/casestudy#Cassaforma_RT.00.00.30.0020.b>
+  rdf:type cr:EquipmentResource ;
+  cr:code "RT.00.00.30.0020.b" ;
+  cr:descriptionGeneral """Cassaforma componibile di lega ferrosa acciaio generico; impiego: fondazioni continue. Incluso: ogni elemento necessario al suo completamento (es.: accessori di collegamento, di sollevamento, disarmande, chiodi), componenti a perdere
+SPECIFICHE TECNICHE: criteri di misurazione valutato a superficie effettiva bagnata dal getto.""" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/M2> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cr:techSpecs "criteri di misurazione valutato a superficie effettiva bagnata dal getto." ;
+  cterm:hasCategory cterm:ElementiProvvisionali ;
+  cterm:hasFamily cterm:Apprestamenti ;
+  cterm:hasObject cterm:Cassaforma ;
+.
+casestudy:CostItemToGeometryAssignment_1
+  rdf:type cr:CostItemToGeometryAssignment ;
+  rdfs:label "Cost item to geometry assignment 1" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Geo1 ;
+  cr:refCostItem <http://example.org/casestudy#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cr:refGeometry geometry:IfcSlab_905 ;
+  cr:refParamFormula "Volume*1.1" ;
+  cr:refParamQuantity 130.6624 ;
+.
+casestudy:CostItemToGeometryAssignment_2
+  rdf:type cr:CostItemToGeometryAssignment ;
+  rdfs:label "Cost item to geometry assignment 2" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Geo2 ;
+  cr:refCostItem <http://example.org/casestudy#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0000.-> ;
+  cr:refGeometry geometry:IfcSlab_905 ;
+  cr:refParamFormula "Perimeter*Thickness" ;
+  cr:refParamQuantity 38.5128 ;
+.
+casestudy:CostItemToGeometryAssignment_3
+  rdf:type cr:CostItemToGeometryAssignment ;
+  rdfs:label "Cost item to geometry assignment 3" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Geo3 ;
+  cr:refCostItem <http://example.org/casestudy#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+  cr:refGeometry geometry:IfcSlab_905 ;
+  cr:refParamFormula "Volume*100" ;
+  cr:refParamQuantity 11878.4 ;
+.
+casestudy:CostItemToGeometryAssignment_4
+  rdf:type cr:CostItemToGeometryAssignment ;
+  rdfs:label "Cost item to geometry assignment 4" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Geo1 ;
+  cr:refCostItem <http://example.org/casestudy#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cr:refGeometry geometry:IfcSlab_2362 ;
+  cr:refParamFormula "Volume*1.1" ;
+  cr:refParamQuantity 3.0921 ;
+.
+casestudy:CostItemToGeometryAssignment_5
+  rdf:type cr:CostItemToGeometryAssignment ;
+  rdfs:label "Cost item to geometry assignment 5" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Geo2 ;
+  cr:refCostItem <http://example.org/casestudy#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0000.-> ;
+  cr:refGeometry geometry:IfcSlab_2362 ;
+  cr:refParamFormula "Perimeter*Thickness" ;
+  cr:refParamQuantity 4.5 ;
+.
+casestudy:CostItemToGeometryAssignment_6
+  rdf:type cr:CostItemToGeometryAssignment ;
+  rdfs:label "Cost item to geometry assignment 6" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Geo3 ;
+  cr:refCostItem <http://example.org/casestudy#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+  cr:refGeometry geometry:IfcSlab_2362 ;
+  cr:refParamFormula "Volume*100" ;
+  cr:refParamQuantity 281.1 ;
+.
+casestudy:CostItemToGeometryAssignment_7
+  rdf:type cr:CostItemToGeometryAssignment ;
+  rdfs:label "Cost item to geometry assignment 7" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Geo4 ;
+  cr:refCostItem <http://example.org/casestudy#Sottofondazione_LOM252.OC.EEA.Pa04.A6415.J0001.0020.-> ;
+  cr:refGeometry geometry:IfcSlab_2649 ;
+  cr:refParamQuantity 0.8019 ;
+.
+casestudy:CostItemToGeometryAssignment_9
+  rdf:type cr:CostItemToGeometryAssignment ;
+  rdfs:label "Cost item to geometry assignment 9" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Geo4 ;
+  cr:refCostItem <http://example.org/casestudy#Sottofondazione_LOM252.OC.EEA.Pa04.A6415.J0001.0020.-> ;
+  cr:refGeometry geometry:IfcSlab_1051 ;
+  cr:refParamQuantity 29.8067 ;
+.
+<http://example.org/casestudy#Ferramenta_RM.38.15.95.R0001.0500.->
+  rdf:type cr:MaterialResource ;
+  rdfs:label "Ferramenta_RM.38.15.95.R0001.0500.-" ;
+  cr:cam "false"^^xsd:boolean ;
+  cr:code "RM.38.15.95.R0001.0500.-" ;
+  cr:descriptionGeneral """Ferramenta filo di metallo ferro; funzione: fissaggio
+SPECIFICHE TECNICHE: cotto""" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/KiloGM> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cr:techSpecs "cotto" ;
+  cr:unitPrice 164.32 ;
+  cterm:hasCategory cterm:Accessori ;
+  cterm:hasFamily cterm:Complementari ;
+  cterm:hasFunction cterm:Fissaggio ;
+  cterm:hasMaterial cterm:MetalloFerro ;
+  cterm:hasObject cterm:Ferramenta ;
+  cterm:hasType cterm:Filo ;
+.
+<http://example.org/casestudy#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b>
+  rdf:type ci:CostItem ;
+  rdf:type ci:ProductionResult ;
+  ci:code "OC.EEA.Pa10.E5100.J0001.0250.b" ;
+  ci:descriptionDetail """OP1 Fondazione di conglomerato cementizio; resistenza a compressione [classe] = C25/30 | esposizione [classe] = XC1/XC2 | consistenza [classe] = S3.
+SPECIFICHE TECNICHE: conglomerato cementizio confezionato in cantiere con betoniera; adatto per interventi parziali e limitate quantità.
+RM2 Impasto preconfezionato di conglomerato cementizio; geometria: sfuso | semifluido; impiego: strutture; fornitura: autobetoniera; classe di consistenza [classe] = S3 | classe di resistenza [classe] = C25/30. Componenti: legante idraulico, aggregato, legante idraulico riciclato
+SPECIFICHE TECNICHE: test slump [mm] = 100 ÷ 150; diametro massimo aggregati [mm] = 30
+LV1 Getto con pompa. Incluso: vibratura. Escluso: ferro; casseri; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: getto per quantità di calcestruzzo [m³] <= 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.
+RP2 Pompa autocarrata. Da conteggiare a parte: spese di esercizio (RP.00.30.05.1010.a)
+SPECIFICHE TECNICHE: per quantità di calcestruzzo [m³] ≤ 30. criteri di misurazione per metro cubo pompato di calcestruzzo.""" ;
+  ci:descriptionGeneral """OPERA: Fondazione di conglomerato cementizio; resistenza a compressione [classe] = C25/30 | esposizione [classe] = XC1/XC2 | consistenza [classe] = S3.
+LAVORO: Getto con pompa. Incluso: vibratura. Escluso: ferro; casseri; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: conglomerato cementizio confezionato in cantiere con betoniera; adatto per interventi parziali e limitate quantità. Getto per quantità di calcestruzzo [m³] <= 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.""" ;
+  ci:hasPart <http://example.org/casestudy#Fondazione_OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  ci:prefix "LOM252." ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:unitPrice 243.30 ;
+.
+<http://example.org/casestudy#Fondazione_OC.EEA.Pa10.E5100.J0001.0250.b>
+  rdf:type ci:ConstructionComponent ;
+  rdfs:label "Fondazione_OC.EEA.Pa10.E5100.J0001.0250.b" ;
+  ci:code "OC.EEA.Pa10.E5100.J0001.0250.b" ;
+  ci:descriptionDetail """OP1 Fondazione di conglomerato cementizio; resistenza a compressione [classe] = C25/30 | esposizione [classe] = XC1/XC2 | consistenza [classe] = S3.
+SPECIFICHE TECNICHE: conglomerato cementizio confezionato in cantiere con betoniera; adatto per interventi parziali e limitate quantità.
+RM2 Impasto preconfezionato di conglomerato cementizio; geometria: sfuso | semifluido; impiego: strutture; fornitura: autobetoniera; classe di consistenza [classe] = S3 | classe di resistenza [classe] = C25/30. Componenti: legante idraulico, aggregato, legante idraulico riciclato
+SPECIFICHE TECNICHE: test slump [mm] = 100 ÷ 150; diametro massimo aggregati [mm] = 30
+LV1 Getto con pompa. Incluso: vibratura. Escluso: ferro; casseri; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: getto per quantità di calcestruzzo [m³] <= 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.
+RP2 Pompa autocarrata. Da conteggiare a parte: spese di esercizio (RP.00.30.05.1010.a)
+SPECIFICHE TECNICHE: per quantità di calcestruzzo [m³] ≤ 30. criteri di misurazione per metro cubo pompato di calcestruzzo.""" ;
+  ci:descriptionGeneral """OPERA: Fondazione di conglomerato cementizio; resistenza a compressione = C25/30; esposizione = XC1/XC2; consistenza = S3.
+LAVORO: Getto con pompa. Incluso: vibrazione. Escluso: ferro, casseri; installazione pompa autocarrata.
+SPECIFICHE TECNICHE: conglomerato confezionato in cantiere; adatto per interventi parziali e limitate quantità; getto per quantità [m³] ≤ 30.""" ;
+  ci:hasActivity <http://example.org/casestudy#Getto_LV.Pa10.E5100.3750.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  ci:hasWork <http://example.org/casestudy#Fondazione_OP.E5100.J0001.0250.b> ;
+  ci:partOf <http://example.org/casestudy#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cterm:hasCategory cterm:Edifici ;
+  cterm:hasFamily cterm:Edilizia ;
+  cterm:hasMaterial cterm:ConglomeratoCementizio ;
+  cterm:hasObject cterm:Residenze ;
+.
+<http://example.org/casestudy#Fondazione_OP.E5100.J0001.0250.b>
+  rdf:type ci:WorkOfConstructionComponent ;
+  rdfs:label "Fondazione_OP.E5100.J0001.0250.b" ;
+  ci:code "OP.E5100.J0001.0250.b" ;
+  ci:descriptionDetail """RM1 Impasto preconfezionato di conglomerato cementizio; geometria: semifluido; classe consistenza S3; classe resistenza C25/30.
+SPECIFICHE TECNICHE: test slump [mm] = 100 - 150; diametro massimo aggregati [mm] = 30.""" ;
+  ci:descriptionGeneral """Fondazione di conglomerato cementizio; resistenza a compressione [classe] = C25/30 | esposizione [classe] = XC1/XC2 | consistenza [classe] = S3.
+SPECIFICHE TECNICHE: conglomerato cementizio confezionato in cantiere con betoniera; adatto per interventi parziali e limitate quantità.""" ;
+  ci:hasSubComponent <http://example.org/casestudy#ImpastoPreconfezionato_RM.00.10.40.J0001.0015.b_CAM> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:workOf <http://example.org/casestudy#Fondazione_OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cterm:hasCategory cterm:SistemiDiFondazione ;
+  cterm:hasFamily cterm:IngegneriaStrutturale ;
+  cterm:hasMaterial cterm:ConglomeratoCementizio ;
+  cterm:hasObject cterm:Fondazione ;
+.
+<http://example.org/casestudy#Formazione_LV.Pa04.C0910.0005.->
+  rdf:type ci:Activity ;
+  rdfs:label "Formazione_LV.Pa04.C0910.0005.-" ;
+  ci:code "LV.Pa04.C0910.0005.-" ;
+  ci:descriptionGeneral "Formazione." ;
+  ci:hasSubComponent <http://example.org/casestudy#Operaio_RU.00.00.00.0005.-> ;
+  ci:hasSubComponent <http://example.org/casestudy#Operaio_RU.00.00.00.0010.-> ;
+  cterm:hasCategory cterm:Realizzazione ;
+  cterm:hasFamily cterm:Produzione ;
+  cterm:hasObject cterm:Formazione ;
+.
+<http://example.org/casestudy#Getto_LV.Pa10.E5100.3750.->
+  rdf:type ci:Activity ;
+  rdfs:label "Getto_LV.Pa10.E5100.3750.-" ;
+  ci:code "LV.Pa10.E5100.3750.-" ;
+  ci:descriptionGeneral "Getto con pompa. Incluso: vibrazione. Escluso: ferro; casseri; installazione della pompa autocarrata." ;
+  ci:hasSubComponent <http://example.org/casestudy#Operaio_RU.00.00.00.0005.-> ;
+  ci:hasSubComponent <http://example.org/casestudy#Operaio_RU.00.00.00.0010.-> ;
+  ci:hasSubComponent <http://example.org/casestudy#Operaio_RU.00.00.00.0015.-> ;
+  ci:hasSubComponent <http://example.org/casestudy#Pompa_RP.00.30.05.0010.b> ;
+  ci:hasSubComponent <http://example.org/casestudy#Vibratoree_RP.01.00.00.0040.a> ;
+  cterm:hasCategory cterm:Realizzazione ;
+  cterm:hasFamily cterm:Produzione ;
+  cterm:hasObject cterm:Getto ;
+.
+<http://example.org/casestudy#ImpastoPreconfezionato_RM.00.10.40.J0001.0005.c_CAM>
+  rdf:type cr:MaterialResource ;
+  rdfs:label "ImpastoPreconfezionato_RM.00.10.40.J0001.0005.c_CAM" ;
+  cr:cam "true"^^xsd:boolean ;
+  cr:code "RM.00.10.40.J0001.0005.c_CAM" ;
+  cr:descriptionDetail """RM1 Legante generico di materiale generico.
+RM1 Aggregato generico di materiale generico; diametro massimo (Dmax) [mm] = 32.
+RM1 Legante riciclato di cemento generico.""" ;
+  cr:descriptionGeneral """Impasto preconfezionato di conglomerato cementizio; geometria: sfuso; impiego: strutture; fornitura: autobetoniera; classe di consistenza [classe] = S4 | classe di resistenza [classe] = C16/20 | classe di esposizione [classe] = X0. Componenti: legante generico, aggregato generico, legante riciclato.
+SPECIFICHE TECNICHE: confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32.""" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cr:techSpecs "confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32" ;
+  cterm:hasCategory cterm:Prodotti ;
+  cterm:hasFamily cterm:Impasti ;
+  cterm:hasGeometry cterm:Sfuso ;
+  cterm:hasMaterial cterm:ConglomeratoCementizio ;
+  cterm:hasObject cterm:ImpastoPreconfezionato ;
+  cterm:hasUse cterm:Strutture ;
+.
+<http://example.org/casestudy#ImpastoPreconfezionato_RM.00.10.40.J0001.0015.b_CAM>
+  rdf:type cr:MaterialResource ;
+  rdfs:label "ImpastoPreconfezionato_RM.00.10.40.J0001.0015.b_CAM" ;
+  cr:cam "true"^^xsd:boolean ;
+  cr:code "RM.00.10.40.J0001.0015.b_CAM" ;
+  cr:descriptionDetail """RM1 Legante idraulico di cemento generico; resistenza a compressione [classe] = 42.5.
+RM1 Aggregato generico di materiale generico; diametro massimo (Dmax) [mm] = 30.
+RM1 Legante idraulico riciclato di cemento generico; resistenza a compressione [classe] = 42.5.""" ;
+  cr:descriptionGeneral """Impasto preconfezionato di conglomerato cementizio; geometria: sfuso | semifluido; impiego: strutture; fornitura: autobetoniera; classe di consistenza [classe] = S3 | classe di resistenza [classe] = C25/30. Componenti: legante idraulico, aggregato, legante idraulico riciclato.
+SPECIFICHE TECNICHE: test slump [mm] = 100 - 150; diametro massimo aggregati [mm] = 30.""" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cr:techSpecs "test slump [mm] = 100 - 150; diametro massimo aggregati [mm] = 30" ;
+  cterm:hasCategory cterm:Prodotti ;
+  cterm:hasFamily cterm:Impasti ;
+  cterm:hasGeometry cterm:Semifluido ;
+  cterm:hasGeometry cterm:Sfuso ;
+  cterm:hasMaterial cterm:ConglomeratoCementizio ;
+  cterm:hasObject cterm:ImpastoPreconfezionato ;
+  cterm:hasUse cterm:Strutture ;
+.
+<http://example.org/casestudy#Operaio_RU.00.00.00.0005.->
+  rdf:type cr:LabourResource ;
+  rdfs:label "Operaio_RU.00.00.00.0005.-" ;
+  cr:code "RU.00.00.00.0005.-" ;
+  cr:descriptionGeneral "Operaio edile di livello 3°; qualifica: specializzato" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/HR> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cterm:hasCategory cterm:Edile ;
+  cterm:hasFamily cterm:Costruzioni ;
+  cterm:hasObject cterm:Operaio ;
+  cterm:hasType cterm:Livello3 ;
+.
+<http://example.org/casestudy#Operaio_RU.00.00.00.0010.->
+  rdf:type cr:LabourResource ;
+  rdfs:label "Operaio_RU.00.00.00.0010.-" ;
+  cr:code "RU.00.00.00.0010.-" ;
+  cr:descriptionGeneral "Operaio edile di livello 2°; qualifica: qualificato" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/HR> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cterm:hasCategory cterm:Edile ;
+  cterm:hasFamily cterm:Costruzioni ;
+  cterm:hasObject cterm:Operaio ;
+  cterm:hasType cterm:Livello2 ;
+.
+<http://example.org/casestudy#Operaio_RU.00.00.00.0015.->
+  rdf:type cr:LabourResource ;
+  rdfs:label "Operaio_RU.00.00.00.0015.-" ;
+  cr:code "RU.00.00.00.0015.-" ;
+  cr:descriptionGeneral "Operaio edile di livello 1°; qualifica: comune" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/HR> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cterm:hasCategory cterm:Edile ;
+  cterm:hasFamily cterm:Costruzioni ;
+  cterm:hasObject cterm:Operaio ;
+  cterm:hasType cterm:Livello1 ;
+.
+<http://example.org/casestudy#Pompa_RP.00.30.05.0010.b>
+  rdf:type cr:EquipmentResource ;
+  cr:code "RP.00.30.05.0010.b" ;
+  cr:descriptionGeneral """Pompa autocarrata
+  SPECIFICHE TECNICHE: per quantità di calcestruzzo [m³] > 30; criterio di misurazione: per metro cubo pompato di calcestruzzo""" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cr:techSpecs "per quantità di calcestruzzo [m³] > 30" ;
+  cterm:hasCategory cterm:MovimentazioneMeccanizzata ;
+  cterm:hasFamily cterm:Movimentazioni ;
+  cterm:hasObject cterm:PompaAutocarrata ;
+.
+<http://example.org/casestudy#Posa_LV.Pa02.E9700.0510.->
+  rdf:type ci:Activity ;
+  rdfs:label "Posa_LV.Pa02.E9700.0510.-" ;
+  ci:code "LV.Pa02.E9700.0510.-" ;
+  ci:descriptionGeneral "Posa. Incluso: sfrido; tagli; sormonti; legature." ;
+  ci:hasSubComponent <http://example.org/casestudy#Operaio_RU.00.00.00.0005.-> ;
+  ci:hasSubComponent <http://example.org/casestudy#Operaio_RU.00.00.00.0015.-> ;
+  cterm:hasCategory cterm:Realizzazione ;
+  cterm:hasFamily cterm:Produzione ;
+  cterm:hasObject cterm:Posa ;
+.
+casestudy:ResourceToCostItemAssignment_1
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 1" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res1 ;
+  cr:refCostItem <http://example.org/casestudy#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cr:refParamUtilizationFactor "0.08" ;
+  cr:refResource <http://example.org/casestudy#ImpastoPreconfezionato_RM.00.10.40.J0001.0015.b_CAM> ;
+.
+casestudy:ResourceToCostItemAssignment_10
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 10" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res2 ;
+  cr:refCostItem <http://example.org/casestudy#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0000.-> ;
+  cr:refParamUtilizationFactor "0.11" ;
+  cr:refResource <http://example.org/casestudy#Operaio_RU.00.00.00.0010.-> ;
+.
+casestudy:ResourceToCostItemAssignment_11
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 11" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res2 ;
+  cr:refCostItem <http://example.org/casestudy#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0000.-> ;
+  cr:refParamUtilizationFactor "0.11" ;
+  cr:refResource <http://example.org/casestudy#Operaio_RU.00.00.00.0005.-> ;
+.
+casestudy:ResourceToCostItemAssignment_12
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 12" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res3 ;
+  cr:refCostItem <http://example.org/casestudy#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+  cr:refParamUtilizationFactor "0.0105" ;
+  cr:refResource <http://example.org/casestudy#Barra_RM.30.10.00.Sb017.0000.-_CAM> ;
+.
+casestudy:ResourceToCostItemAssignment_13
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 13" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res3 ;
+  cr:refCostItem <http://example.org/casestudy#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+  cr:refParamUtilizationFactor "0.04" ;
+  cr:refResource <http://example.org/casestudy#Ferramenta_RM.38.15.95.R0001.0500.-> ;
+.
+casestudy:ResourceToCostItemAssignment_14
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 14" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res3 ;
+  cr:refCostItem <http://example.org/casestudy#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+  cr:refParamUtilizationFactor "0.0057" ;
+  cr:refResource <http://example.org/casestudy#Operaio_RU.00.00.00.0005.-> ;
+.
+casestudy:ResourceToCostItemAssignment_15
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 15" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res3 ;
+  cr:refCostItem <http://example.org/casestudy#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+  cr:refParamUtilizationFactor "0.0057" ;
+  cr:refResource <http://example.org/casestudy#Operaio_RU.00.00.00.0010.-> ;
+.
+casestudy:ResourceToCostItemAssignment_16
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 16" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res3 ;
+  cr:refCostItem <http://example.org/casestudy#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+  cr:refParamUtilizationFactor "0.0057" ;
+  cr:refResource <http://example.org/casestudy#Operaio_RU.00.00.00.0015.-> ;
+.
+casestudy:ResourceToCostItemAssignment_17
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 17" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res4 ;
+  cr:refCostItem <http://example.org/casestudy#Sottofondazione_LOM252.OC.EEA.Pa04.A6415.J0001.0020.-> ;
+  cr:refParamUtilizationFactor "1,01" ;
+  cr:refResource <http://example.org/casestudy#ImpastoPreconfezionato_RM.00.10.40.J0001.0005.c_CAM> ;
+.
+casestudy:ResourceToCostItemAssignment_18
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 18" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res4 ;
+  cr:refCostItem <http://example.org/casestudy#Sottofondazione_LOM252.OC.EEA.Pa04.A6415.J0001.0020.-> ;
+  cr:refParamUtilizationFactor "0.0725" ;
+  cr:refResource <http://example.org/casestudy#Pompa_RP.00.30.05.0010.b> ;
+.
+casestudy:ResourceToCostItemAssignment_19
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 19" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res4 ;
+  cr:refCostItem <http://example.org/casestudy#Sottofondazione_LOM252.OC.EEA.Pa04.A6415.J0001.0020.-> ;
+  cr:refParamUtilizationFactor "0.6" ;
+  cr:refResource <http://example.org/casestudy#Operaio_RU.00.00.00.0005.-> ;
+.
+casestudy:ResourceToCostItemAssignment_2
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 2" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res1 ;
+  cr:refCostItem <http://example.org/casestudy#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cr:refParamUtilizationFactor "0.08" ;
+  cr:refResource <http://example.org/casestudy#Vibratoree_RP.01.00.00.0040.a> ;
+.
+casestudy:ResourceToCostItemAssignment_20
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 20" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res4 ;
+  cr:refCostItem <http://example.org/casestudy#Sottofondazione_LOM252.OC.EEA.Pa04.A6415.J0001.0020.-> ;
+  cr:refParamUtilizationFactor "0.6" ;
+  cr:refResource <http://example.org/casestudy#Operaio_RU.00.00.00.0010.-> ;
+.
+casestudy:ResourceToCostItemAssignment_21
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 21" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res4 ;
+  cr:refCostItem <http://example.org/casestudy#Sottofondazione_LOM252.OC.EEA.Pa04.A6415.J0001.0020.-> ;
+  cr:refParamUtilizationFactor "0.6" ;
+  cr:refResource <http://example.org/casestudy#Operaio_RU.00.00.00.0015.-> ;
+.
+casestudy:ResourceToCostItemAssignment_22
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 22" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res4 ;
+  cr:refCostItem <http://example.org/casestudy#Sottofondazione_LOM252.OC.EEA.Pa04.A6415.J0001.0020.-> ;
+  cr:refParamUtilizationFactor "0.58" ;
+  cr:refResource <http://example.org/casestudy#Operaio_RU.00.00.00.0010.-> ;
+.
+casestudy:ResourceToCostItemAssignment_3
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 3" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res1 ;
+  cr:refCostItem <http://example.org/casestudy#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cr:refParamUtilizationFactor "1" ;
+  cr:refResource <http://example.org/casestudy#Pompa_RP.00.30.05.0010.b> ;
+.
+casestudy:ResourceToCostItemAssignment_4
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 4" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res1 ;
+  cr:refCostItem <http://example.org/casestudy#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cr:refParamUtilizationFactor "0.15" ;
+  cr:refResource <http://example.org/casestudy#Operaio_RU.00.00.00.0005.-> ;
+.
+casestudy:ResourceToCostItemAssignment_5
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 5" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res1 ;
+  cr:refCostItem <http://example.org/casestudy#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cr:refParamUtilizationFactor "0.15" ;
+  cr:refResource <http://example.org/casestudy#Operaio_RU.00.00.00.0010.-> ;
+.
+casestudy:ResourceToCostItemAssignment_6
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 6" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res1 ;
+  cr:refCostItem <http://example.org/casestudy#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cr:refParamUtilizationFactor "0.15" ;
+  cr:refResource <http://example.org/casestudy#Operaio_RU.00.00.00.0015.-> ;
+.
+casestudy:ResourceToCostItemAssignment_7
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 7" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res1 ;
+  cr:refCostItem <http://example.org/casestudy#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cr:refParamUtilizationFactor "0.08" ;
+  cr:refResource <http://example.org/casestudy#Operaio_RU.00.00.00.0015.-> ;
+.
+casestudy:ResourceToCostItemAssignment_8
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 8" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res2 ;
+  cr:refCostItem <http://example.org/casestudy#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0000.-> ;
+  cr:refParamUtilizationFactor "1" ;
+  cr:refResource <http://example.org/casestudy#Cassaforma_RT.00.00.30.0020.b> ;
+.
+casestudy:ResourceToCostItemAssignment_9
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 9" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res2 ;
+  cr:refCostItem <http://example.org/casestudy#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0000.-> ;
+  cr:refParamUtilizationFactor "0.11" ;
+  cr:refResource <http://example.org/casestudy#Operaio_RU.00.00.00.0015.-> ;
+.
+<http://example.org/casestudy#Sottofondazione_LOM252.OC.EEA.Pa04.A6415.J0001.0020.->
+  rdf:type ci:CostItem ;
+  rdf:type ci:ProductionResult ;
+  ci:code "OC.EEA.Pa04.A6415.J0001.0020.-" ;
+  ci:descriptionDetail """OP1 Sottofondazione di conglomerato cementizio; diametro aggregati (Ø) [mm] ≤ 32; resistenza a compressione [classe] = C16/20 | consistenza [classe] = S4.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianti a prestazione garantita.
+RM2 Impasto preconfezionato di conglomerato cementizio; geometria: sfuso; impiego: strutture; fornitura: autobetoniera; classe di consistenza [classe] = S4 | classe di resistenza [classe] = C16/20 | classe di esposizione [classe] = X0. Componenti: legante generico, aggregato generico, legante riciclato
+SPECIFICHE TECNICHE: confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32
+LV1 Formazione.""" ;
+  ci:descriptionGeneral """OPERA: Sottofondazione di conglomerato cementizio; diametro aggregati ≤ 32 mm; resistenza = C16/20; consistenza = S4.
+LAVORO: Formazione.
+SPECIFICHE TECNICHE: conglomerato ordinario confezionato in impianti a prestazione garantita.""" ;
+  ci:hasPart <http://example.org/casestudy#Sottofondazione_OC.EEA.Pa04.A6415.J0001.0020.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  ci:prefix "LOM252." ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:unitPrice 174.39 ;
+.
+<http://example.org/casestudy#Sottofondazione_OC.EEA.Pa04.A6415.J0001.0020.->
+  rdf:type ci:ConstructionComponent ;
+  rdfs:label "Sottofondazione_OC.EEA.Pa04.A6415.J0001.0020.-" ;
+  ci:code "OC.EEA.Pa04.A6415.J0001.0020.-" ;
+  ci:descriptionDetail """OP1 Sottofondazione di conglomerato cementizio; diametro aggregati (Ø) [mm] ≤ 32; resistenza a compressione [classe] = C16/20 | consistenza [classe] = S4.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianti a prestazione garantita.
+RM2 Impasto preconfezionato di conglomerato cementizio; geometria: sfuso; impiego: strutture; fornitura: autobetoniera; classe di consistenza [classe] = S4 | classe di resistenza [classe] = C16/20 | classe di esposizione [classe] = X0. Componenti: legante generico, aggregato generico, legante riciclato
+SPECIFICHE TECNICHE: confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32
+LV1 Formazione.""" ;
+  ci:descriptionGeneral """OPERA: Sottofondazione di conglomerato cementizio; diametro aggregati ≤ 32 mm; resistenza = C16/20; consistenza = S4.
+LAVORO: Formazione.
+SPECIFICHE TECNICHE: conglomerato ordinario confezionato in impianti a prestazione garantita.""" ;
+  ci:hasActivity <http://example.org/casestudy#Formazione_LV.Pa04.C0910.0005.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  ci:hasWork <http://example.org/casestudy#Sottofondazione_OP.A6415.J0001.0020.-> ;
+  ci:partOf <http://example.org/casestudy#Sottofondazione_LOM252.OC.EEA.Pa04.A6415.J0001.0020.-> ;
+  cterm:hasCategory cterm:Edifici ;
+  cterm:hasFamily cterm:Edilizia ;
+  cterm:hasMaterial cterm:ConglomeratoCementizio ;
+  cterm:hasObject cterm:Residenze ;
+.
+<http://example.org/casestudy#Sottofondazione_OP.A6415.J0001.0020.->
+  rdf:type ci:WorkOfConstructionComponent ;
+  rdfs:label "Sottofondazione_OP.A6415.J0001.0020.-" ;
+  ci:code "OP.A6415.J0001.0020.-" ;
+  ci:descriptionDetail """RM1 Impasto preconfezionato di conglomerato cementizio; geometria: sfuso; impiego: strutture; fornitura: autobetoniera; classe consistenza S4; classe resistenza C16/20; classe esposizione X0.
+SPECIFICHE TECNICHE: confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32.""" ;
+  ci:descriptionGeneral """Sottofondazione di conglomerato cementizio; diametro aggregati [⌆] [mm] ≤ 32; resistenza a compressione [classe] = C16/20 | consistenza [classe] = S4.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianti a prestazione garantita.""" ;
+  ci:hasSubComponent <http://example.org/casestudy#ImpastoPreconfezionato_RM.00.10.40.J0001.0005.c_CAM> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:workOf <http://example.org/casestudy#Sottofondazione_OC.EEA.Pa04.A6415.J0001.0020.-> ;
+  cterm:hasCategory cterm:SistemiDiScavo ;
+  cterm:hasFamily cterm:Suolo ;
+  cterm:hasMaterial cterm:ConglomeratoCementizio ;
+  cterm:hasObject cterm:Sottofondazione ;
+.
+casestudy:TaskToCostItemAssignment_1
+  rdf:type cr:TaskToCostItemAssignment ;
+  rdfs:label "Task to cost item assignment 1" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Cost1 ;
+  cr:refCostItem <http://example.org/casestudy#Sottofondazione_LOM252.OC.EEA.Pa04.A6415.J0001.0020.-> ;
+  cr:refTask <https://icdd.vm.rub.de/dev01/api/v1/projects/Y8IW4V9TvUiN4CfR2gB-yQ/containerTypes/1/containers/WRGQpmrX3k2PPDZ_OhZDNQ/cto/scheduling#Task_GETTODELMAGRONE_190F870B-E00C-F111-A345-A059508B7099> ;
+.
+casestudy:TaskToCostItemAssignment_2
+  rdf:type cr:TaskToCostItemAssignment ;
+  rdfs:label "Task to cost item assignment 2" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Cost2 ;
+  cr:refCostItem <http://example.org/casestudy#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cr:refTask <https://icdd.vm.rub.de/dev01/api/v1/projects/Y8IW4V9TvUiN4CfR2gB-yQ/containerTypes/1/containers/WRGQpmrX3k2PPDZ_OhZDNQ/cto/scheduling#Task_GETTO_280F870B-E00C-F111-A345-A059508B7099> ;
+.
+casestudy:TaskToCostItemAssignment_3
+  rdf:type cr:TaskToCostItemAssignment ;
+  rdfs:label "Task to cost item assignment 3" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Cost2 ;
+  cr:refCostItem <http://example.org/casestudy#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+  cr:refTask <https://icdd.vm.rub.de/dev01/api/v1/projects/Y8IW4V9TvUiN4CfR2gB-yQ/containerTypes/1/containers/WRGQpmrX3k2PPDZ_OhZDNQ/cto/scheduling#Task_ARMATURA_210F870B-E00C-F111-A345-A059508B7099> ;
+.
+casestudy:TaskToCostItemAssignment_4
+  rdf:type cr:TaskToCostItemAssignment ;
+  rdfs:label "Task to cost item assignment 4" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Cost2 ;
+  cr:refCostItem <http://example.org/casestudy#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0000.-> ;
+  cr:refTask <https://icdd.vm.rub.de/dev01/api/v1/projects/Y8IW4V9TvUiN4CfR2gB-yQ/containerTypes/1/containers/WRGQpmrX3k2PPDZ_OhZDNQ/cto/scheduling#Task_CASSERATURA_220F870B-E00C-F111-A345-A059508B7099> ;
+.
+casestudy:TaskToCostItemAssignment_5
+  rdf:type cr:TaskToCostItemAssignment ;
+  rdfs:label "Task to cost item assignment 5" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Cost2 ;
+  cr:refCostItem <http://example.org/casestudy#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0000.-> ;
+  cr:refTask <https://icdd.vm.rub.de/dev01/api/v1/projects/Y8IW4V9TvUiN4CfR2gB-yQ/containerTypes/1/containers/WRGQpmrX3k2PPDZ_OhZDNQ/cto/scheduling#Task_RIMOZIONEDEICASSERI_1A0F870B-E00C-F111-A345-A059508B7099> ;
+.
+casestudy:TaskToGeometryAssignment_1
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 1" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_2649 ;
+  cr:refTask <https://icdd.vm.rub.de/dev01/api/v1/projects/Y8IW4V9TvUiN4CfR2gB-yQ/containerTypes/1/containers/WRGQpmrX3k2PPDZ_OhZDNQ/cto/scheduling#Task_GETTODELMAGRONE_190F870B-E00C-F111-A345-A059508B7099> ;
+.
+casestudy:TaskToGeometryAssignment_10
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 10" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo4 ;
+  cr:refGeometry geometry:IfcSlab_2362 ;
+  cr:refTask <https://icdd.vm.rub.de/dev01/api/v1/projects/Y8IW4V9TvUiN4CfR2gB-yQ/containerTypes/1/containers/WRGQpmrX3k2PPDZ_OhZDNQ/cto/scheduling#Task_RIMOZIONEDEICASSERI_1A0F870B-E00C-F111-A345-A059508B7099> ;
+.
+casestudy:TaskToGeometryAssignment_2
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 2" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo2 ;
+  cr:refGeometry geometry:IfcSlab_905 ;
+  cr:refTask <https://icdd.vm.rub.de/dev01/api/v1/projects/Y8IW4V9TvUiN4CfR2gB-yQ/containerTypes/1/containers/WRGQpmrX3k2PPDZ_OhZDNQ/cto/scheduling#Task_GETTO_280F870B-E00C-F111-A345-A059508B7099> ;
+.
+casestudy:TaskToGeometryAssignment_3
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 3" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo2 ;
+  cr:refGeometry geometry:IfcSlab_905 ;
+  cr:refTask <https://icdd.vm.rub.de/dev01/api/v1/projects/Y8IW4V9TvUiN4CfR2gB-yQ/containerTypes/1/containers/WRGQpmrX3k2PPDZ_OhZDNQ/cto/scheduling#Task_ARMATURA_210F870B-E00C-F111-A345-A059508B7099> ;
+.
+casestudy:TaskToGeometryAssignment_4
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 4" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo2 ;
+  cr:refGeometry geometry:IfcSlab_905 ;
+  cr:refTask <https://icdd.vm.rub.de/dev01/api/v1/projects/Y8IW4V9TvUiN4CfR2gB-yQ/containerTypes/1/containers/WRGQpmrX3k2PPDZ_OhZDNQ/cto/scheduling#Task_CASSERATURA_220F870B-E00C-F111-A345-A059508B7099> ;
+.
+casestudy:TaskToGeometryAssignment_5
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 5" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo2 ;
+  cr:refGeometry geometry:IfcSlab_905 ;
+  cr:refTask <https://icdd.vm.rub.de/dev01/api/v1/projects/Y8IW4V9TvUiN4CfR2gB-yQ/containerTypes/1/containers/WRGQpmrX3k2PPDZ_OhZDNQ/cto/scheduling#Task_RIMOZIONEDEICASSERI_1A0F870B-E00C-F111-A345-A059508B7099> ;
+.
+casestudy:TaskToGeometryAssignment_6
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 6" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo3 ;
+  cr:refGeometry geometry:IfcSlab_1051 ;
+  cr:refTask <https://icdd.vm.rub.de/dev01/api/v1/projects/Y8IW4V9TvUiN4CfR2gB-yQ/containerTypes/1/containers/WRGQpmrX3k2PPDZ_OhZDNQ/cto/scheduling#Task_GETTODELMAGRONE_190F870B-E00C-F111-A345-A059508B7099> ;
+.
+casestudy:TaskToGeometryAssignment_7
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 7" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo3 ;
+  cr:refGeometry geometry:IfcSlab_2362 ;
+  cr:refTask <https://icdd.vm.rub.de/dev01/api/v1/projects/Y8IW4V9TvUiN4CfR2gB-yQ/containerTypes/1/containers/WRGQpmrX3k2PPDZ_OhZDNQ/cto/scheduling#Task_GETTO_280F870B-E00C-F111-A345-A059508B7099> ;
+.
+casestudy:TaskToGeometryAssignment_8
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 8" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo3 ;
+  cr:refGeometry geometry:IfcSlab_2362 ;
+  cr:refTask <https://icdd.vm.rub.de/dev01/api/v1/projects/Y8IW4V9TvUiN4CfR2gB-yQ/containerTypes/1/containers/WRGQpmrX3k2PPDZ_OhZDNQ/cto/scheduling#Task_ARMATURA_210F870B-E00C-F111-A345-A059508B7099> ;
+.
+casestudy:TaskToGeometryAssignment_9
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 9" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo3 ;
+  cr:refGeometry geometry:IfcSlab_2362 ;
+  cr:refTask <https://icdd.vm.rub.de/dev01/api/v1/projects/Y8IW4V9TvUiN4CfR2gB-yQ/containerTypes/1/containers/WRGQpmrX3k2PPDZ_OhZDNQ/cto/scheduling#Task_CASSERATURA_220F870B-E00C-F111-A345-A059508B7099> ;
+.
+<http://example.org/casestudy#Vibratoree_RP.01.00.00.0040.a>
+  rdf:type cr:EquipmentResource ;
+  cr:accessory "false"^^xsd:boolean ;
+  cr:code "RP.01.00.00.0040.a" ;
+  cr:descriptionGeneral "Vibratore per calcestruzzo; diametro testa [mm] = 45; potenza [kW] = 1; peso [kg] = 14" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/HR> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cterm:hasCategory cterm:Miscelazione ;
+  cterm:hasDimensionParameter casestudy:DimensionParameter_2 ;
+  cterm:hasFamily cterm:Semi-Lavorati ;
+  cterm:hasObject cterm:VibratorePerCalcestruzzo ;
+.

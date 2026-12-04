@@ -1,0 +1,2263 @@
+@prefix casestudy: <http://example.org/casestudy/> .
+@prefix cr: <https://w3id.org/cr#> .
+@prefix geometry: <https://icdd.vm.rub.de/convert/ifc/22acca53-1a47-48f0-bb11-a41965eaed7e#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+casestudy:AssignmentSet_Task-Geo1
+  rdf:type cr:AssignmentSet ;
+  rdfs:label "Task to geometry assignment set" .
+
+casestudy:TaskToGeometryAssignment_1
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 1" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_1051 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(MAGRONE)_DC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_2
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 2" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_2649 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(MAGRONE)_DC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_3
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 3" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2421 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_4
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 4" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2421 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_5
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 5" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2421 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_6
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 6" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2421 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_7
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 7" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2496 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_8
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 8" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2496 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_9
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 9" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2496 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_10
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 10" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2496 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_11
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 11" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2547 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_12
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 12" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2547 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_13
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 13" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2547 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_14
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 14" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2547 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_15
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 15" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2598 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_16
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 16" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2598 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_17
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 17" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2598 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_18
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 18" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2598 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_19
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 19" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_395 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_20
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 20" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_395 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_21
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 21" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_395 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_22
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 22" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_395 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_23
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 23" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1887 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_24
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 24" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1887 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_25
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 25" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1887 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_26
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 26" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1887 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_27
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 27" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_982 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_28
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 28" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_982 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_29
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 29" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_982 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_30
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 30" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_982 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_31
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 31" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_905 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(FONDAZIONI)_E59450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_32
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 32" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_905 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(FONDAZIONI)_E49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_33
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 33" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_905 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(FONDAZIONI)_EB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_34
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 34" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_905 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(FONDAZIONI)_DD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_35
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 35" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_2362 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(FONDAZIONI)_E59450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_36
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 36" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_2362 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(FONDAZIONI)_E49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_37
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 37" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_2362 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(FONDAZIONI)_EB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_38
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 38" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_2362 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(FONDAZIONI)_DD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_39
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 39" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1582 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_40
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 40" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1582 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_41
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 41" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1582 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_42
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 42" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1582 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_43
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 43" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1990 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_44
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 44" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1990 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_45
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 45" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1990 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_46
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 46" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1990 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_47
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 47" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2040 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_48
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 48" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2040 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_49
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 49" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2040 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_50
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 50" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2040 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_51
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 51" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2090 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_52
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 52" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2090 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_53
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 53" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2090 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_54
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 54" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2090 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_55
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 55" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2140 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_56
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 56" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2140 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_57
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 57" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2140 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_58
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 58" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2140 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_59
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 59" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2212 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_60
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 60" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2212 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_61
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 61" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2212 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_62
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 62" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2212 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_63
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 63" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2262 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_64
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 64" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2262 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_65
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 65" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2262 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_66
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 66" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2262 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_67
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 67" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2312 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_68
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 68" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2312 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_69
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 69" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2312 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_70
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 70" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_2312 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_71
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 71" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_721 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_72
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 72" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_721 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_73
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 73" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_721 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_74
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 74" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_721 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_75
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 75" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_274 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_76
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 76" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_274 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_77
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 77" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_274 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_78
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 78" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_274 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_79
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 79" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_518 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_80
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 80" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_518 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_81
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 81" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_518 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_82
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 82" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_518 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_83
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 83" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1779 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_84
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 84" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1779 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_85
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 85" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1779 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_86
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 86" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1779 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_87
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 87" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1833 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_88
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 88" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1833 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_89
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 89" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1833 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_90
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 90" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1833 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_91
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 91" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_656 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_92
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 92" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_656 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_93
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 93" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_656 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_94
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 94" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_656 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_95
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 95" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_187 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_96
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 96" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_187 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_97
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 97" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_187 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_98
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 98" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_187 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_99
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 99" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_340 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_100
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 100" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_340 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_101
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 101" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_340 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_102
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 102" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_340 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_103
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 103" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_452 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_104
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 104" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_452 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_105
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 105" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_452 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_106
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 106" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_452 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_107
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 107" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1941 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_108
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 108" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1941 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_109
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 109" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1941 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_110
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 110" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1941 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_111
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 111" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1661 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_112
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 112" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1661 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_113
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 113" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1661 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_114
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 114" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1661 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_115
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 115" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1726 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_116
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 116" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1726 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_117
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 117" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1726 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_118
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 118" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_1726 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_E79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_119
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 119" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcBeam_1157 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE,TRAVI)_EF9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_120
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 120" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcBeam_1157 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE,TRAVI)_EE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_121
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 121" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcBeam_1157 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE,TRAVI)_ED9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_122
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 122" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcBeam_1157 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(SOLETTE,TRAVI)_EC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_123
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 123" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcBeam_1254 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE,TRAVI)_EF9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_124
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 124" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcBeam_1254 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE,TRAVI)_EE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_125
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 125" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcBeam_1254 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE,TRAVI)_ED9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_126
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 126" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcBeam_1254 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(SOLETTE,TRAVI)_EC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_127
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 127" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcBeam_1338 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE,TRAVI)_EF9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_128
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 128" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcBeam_1338 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE,TRAVI)_EE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_129
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 129" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcBeam_1338 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE,TRAVI)_ED9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_130
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 130" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcBeam_1338 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(SOLETTE,TRAVI)_EC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_131
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 131" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3087 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_132
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 132" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3087 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_133
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 133" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3087 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_134
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 134" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3087 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_135
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 135" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2769 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_136
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 136" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2769 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_137
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 137" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2769 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_138
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 138" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2769 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_139
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 139" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2981 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_140
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 140" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2981 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_141
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 141" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2981 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_142
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 142" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2981 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_143
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 143" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3299 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_144
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 144" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3299 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_145
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 145" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3299 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_146
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 146" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3299 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_147
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 147" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3352 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_148
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 148" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3352 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_149
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 149" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3352 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_150
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 150" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3352 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_151
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 151" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3034 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_152
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 152" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3034 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_153
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 153" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3034 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_154
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 154" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3034 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_155
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 155" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2714 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_156
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 156" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2714 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_157
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 157" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2714 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_158
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 158" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2714 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_159
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 159" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2822 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_160
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 160" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2822 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_161
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 161" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2822 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_162
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 162" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2822 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_163
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 163" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2875 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_164
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 164" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2875 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_165
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 165" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2875 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_166
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 166" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2875 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_167
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 167" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3405 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_168
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 168" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3405 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_169
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 169" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3405 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_170
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 170" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3405 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_171
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 171" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3140 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_172
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 172" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3140 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_173
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 173" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3140 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_174
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 174" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3140 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_175
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 175" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2928 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_176
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 176" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2928 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_177
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 177" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2928 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_178
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 178" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_2928 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_179
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 179" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3458 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_180
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 180" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3458 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_181
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 181" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3458 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_182
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 182" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3458 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_183
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 183" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3193 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_184
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 184" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3193 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_185
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 185" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3193 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_186
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 186" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3193 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_187
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 187" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3246 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_188
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 188" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3246 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_189
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 189" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3246 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_190
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 190" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3246 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_191
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 191" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_572 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE,TRAVI)_EF9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_192
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 192" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_572 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE,TRAVI)_EE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_193
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 193" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_572 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE,TRAVI)_ED9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_194
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 194" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_572 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(SOLETTE,TRAVI)_EC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_195
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 195" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_3506 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_196
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 196" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_3506 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_197
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 197" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_3506 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_198
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 198" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_3506 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_199
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 199" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_3558 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_200
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 200" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_3558 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_201
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 201" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_3558 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_202
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 202" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_3558 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_203
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 203" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_3649 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_204
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 204" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_3649 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_205
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 205" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_3649 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_206
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 206" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_3649 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_207
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 207" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_3726 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_208
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 208" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_3726 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_209
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 209" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_3726 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_210
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 210" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_3726 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_F49450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_211
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 211" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4154 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_212
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 212" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4154 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_213
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 213" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4154 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_214
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 214" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4154 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_215
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 215" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4525 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_216
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 216" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4525 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_217
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 217" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4525 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_218
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 218" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4525 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_219
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 219" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3836 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_220
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 220" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3836 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_221
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 221" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3836 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_222
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 222" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3836 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_223
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 223" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4048 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_224
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 224" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4048 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_225
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 225" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4048 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_226
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 226" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4048 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_227
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 227" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4260 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_228
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 228" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4260 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_229
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 229" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4260 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_230
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 230" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4260 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_231
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 231" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4313 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_232
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 232" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4313 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_233
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 233" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4313 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_234
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 234" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4313 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_235
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 235" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4419 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_236
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 236" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4419 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_237
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 237" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4419 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_238
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 238" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4419 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_239
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 239" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4101 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_240
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 240" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4101 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_241
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 241" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4101 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_242
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 242" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4101 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_243
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 243" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4472 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_244
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 244" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4472 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_245
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 245" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4472 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_246
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 246" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4472 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_247
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 247" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3781 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_248
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 248" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3781 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_249
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 249" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3781 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_250
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 250" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3781 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_251
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 251" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3889 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_252
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 252" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3889 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_253
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 253" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3889 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_254
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 254" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3889 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_255
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 255" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3942 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_256
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 256" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3942 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_257
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 257" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3942 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_258
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 258" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3942 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_259
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 259" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4207 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_260
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 260" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4207 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_261
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 261" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4207 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_262
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 262" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4207 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_263
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 263" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3995 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_264
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 264" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3995 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_265
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 265" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3995 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_266
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 266" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_3995 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_267
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 267" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4366 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_268
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 268" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4366 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_269
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 269" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4366 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_270
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 270" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcColumn_4366 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_271
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 271" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_787 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_F69450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_272
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 272" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_787 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_F79450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_273
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 273" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_787 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_F89450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_274
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 274" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_787 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(SOLETTE)_F99450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_275
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 275" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4829 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_276
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 276" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4829 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_277
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 277" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4829 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_278
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 278" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4829 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_279
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 279" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4879 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_280
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 280" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4879 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_281
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 281" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4879 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_282
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 282" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4879 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_283
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 283" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4929 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_284
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 284" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4929 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_285
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 285" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4929 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_286
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 286" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4929 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_287
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 287" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4573 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_288
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 288" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4573 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_289
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 289" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4573 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_290
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 290" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4573 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_291
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 291" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4626 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_292
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 292" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4626 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_293
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 293" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4626 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_294
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 294" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4626 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_295
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 295" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4677 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_296
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 296" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4677 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_297
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 297" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4677 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_298
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 298" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4677 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_FE9450C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_299
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 299" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_845 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_009550C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_300
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 300" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_845 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_019550C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_301
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 301" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_845 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_029550C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_302
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 302" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcSlab_845 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(SOLETTE)_039550C1-BE0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_303
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 303" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1392 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_3245170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_304
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 304" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1392 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_3445170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_305
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 305" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1392 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_3645170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_306
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 306" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1392 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_3845170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_307
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 307" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1482 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_3245170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_308
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 308" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1482 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_3445170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_309
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 309" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1482 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_3645170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_310
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 310" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1482 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_3845170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_311
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 311" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1532 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_3245170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_312
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 312" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1532 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_3445170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_313
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 313" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1532 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_3645170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_314
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 314" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_1532 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_3845170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_315
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 315" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4728 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_3245170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_316
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 316" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4728 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_3445170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_317
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 317" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4728 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_3645170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_318
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 318" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4728 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_3845170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_319
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 319" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4779 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_3245170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_320
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 320" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4779 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_3445170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_321
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 321" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4779 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_3645170D-BF0C-F111-A345-A059508B7099> .
+
+casestudy:TaskToGeometryAssignment_322
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 322" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Task-Geo1 ;
+  cr:refGeometry geometry:IfcWall_4779 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_3845170D-BF0C-F111-A345-A059508B7099> .

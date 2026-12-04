@@ -1,0 +1,11 @@
+PREFIX cr: <https://w3id.org/cr#>
+PREFIX min: <http://example.org/min-linking#>
+SELECT ?geometry ?costItem ?confidence
+WHERE {
+  ?taskgeom a cr:TaskToGeometryAssignment ;
+      cr:refTask ?task ; cr:refGeometry ?geometry .
+  ?taskcost a cr:TaskToCostItemAssignment ;
+      cr:refTask ?task ; cr:refCostItem ?costItem ;
+      min:confidence ?confidence .
+}
+ORDER BY ?geometry DESC(?confidence)

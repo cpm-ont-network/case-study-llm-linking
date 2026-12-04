@@ -1,0 +1,85 @@
+@prefix cr: <https://w3id.org/cr#> .
+@prefix ci: <https://w3id.org/ci#> .
+@prefix dtc: <https://dtc-ontology.cms.ed.tum.de/ontology#> .
+@prefix min: <http://example.org/min-linking#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix casestudy: <http://example.org/casestudy/> .
+@prefix geometry: <https://icdd.vm.rub.de/convert/ifc/22acca53-1a47-48f0-bb11-a41965eaed7e#> .
+@prefix costitems: <http://example.org/casestudy/costitems#> .
+@prefix resources: <http://example.org/casestudy/resources#> .
+
+# ------------------------------------------------------------------
+# Minimal extension for Use Case 1: duration verification
+# This file reuses one real schedule task, one real IFC element,
+# and one real cost item from the uploaded datasets.
+# ------------------------------------------------------------------
+
+
+casestudy:TaskToGeometryAssignment_2
+  rdf:type cr:TaskToGeometryAssignment ;
+  rdfs:label "Task to geometry assignment 2" ;
+  cr:refGeometry geometry:IfcSlab_905 ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(FONDAZIONI)_280F870B-E00C-F111-A345-A059508B7099> ;
+.
+
+casestudy:TaskToCostItemAssignment_1
+  rdf:type cr:TaskToCostItemAssignment ;
+  rdfs:label "Task to cost item assignment 1" ;
+  cr:refCostItem <http://example.org/casestudy/costitems#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(FONDAZIONI)_280F870B-E00C-F111-A345-A059508B7099> ;
+  min:confidence "0.5113"^^xsd:decimal 
+.
+
+
+casestudy:CostItemToGeometryAssignment_1
+  rdf:type cr:CostItemToGeometryAssignment ;
+  rdfs:label "Cost item to geometry assignment 1" ;
+  cr:refCostItem <http://example.org/casestudy/costitems#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cr:refGeometry geometry:IfcSlab_905 ;
+  cr:refParamFormula "Volume*1.1" ;
+  cr:refParamQuantity 130.6624 ;
+.
+
+
+casestudy:ResourceToCostItemAssignment_1
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 1" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res1 ;
+  cr:refCostItem <http://example.org/casestudy/costitems#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cr:refParamUtilizationFactor "1.01" ;
+  cr:refResource <http://example.org/casestudy/costitems#ImpastoPreconfezionato_RM.00.10.40.J0001.0015.b_CAM> ;
+.
+casestudy:ResourceToCostItemAssignment_2
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 1" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res1 ;
+  cr:refCostItem <http://example.org/casestudy/costitems#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cr:refParamUtilizationFactor "0.08" ;
+  cr:refResource <http://example.org/casestudy/costitems#Vibratoree_RP.01.00.00.0040.a> ;
+.
+
+casestudy:ResourceToCostItemAssignment_3
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 1" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res1 ;
+  cr:refCostItem <http://example.org/casestudy/costitems#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cr:refParamUtilizationFactor "0.15" ;
+  cr:refResource <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0005.-> ;
+.
+casestudy:ResourceToCostItemAssignment_4
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 1" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res1 ;
+  cr:refCostItem <http://example.org/casestudy/costitems#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cr:refParamUtilizationFactor "0.15" ;
+  cr:refResource <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0010.-> ;
+.
+casestudy:ResourceToCostItemAssignment_5
+  rdf:type cr:ResourceToCostItemAssignment ;
+  rdfs:label "Resource to cost item assignment 1" ;
+  cr:isAssignmentOf casestudy:AssignmentSet_Cost-Res1 ;
+  cr:refCostItem <http://example.org/casestudy/costitems#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cr:refParamUtilizationFactor "0.08" ;
+  cr:refResource <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0015.-> ;
+.

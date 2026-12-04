@@ -1,0 +1,996 @@
+# baseURI: http://example.org/casestudy/costitems
+# imports: http://w3id.org/ci
+# imports: http://w3id.org/cr
+# imports: http://w3id.org/cterm
+# prefix: casestudy
+
+@prefix casestudy: <http://example.org/casestudy/costitems#> .
+@prefix ci: <https://w3id.org/ci#> .
+@prefix cr: <https://w3id.org/cr#> .
+@prefix cterm: <https://w3id.org/cterm#> .
+@prefix dtc: <https://dtc-ontology.cms.ed.tum.de/ontology#> .
+@prefix geometry: <https://icdd.vm.rub.de/convert/ifc/22acca53-1a47-48f0-bb11-a41965eaed7e#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/casestudy/costitems>
+  rdf:type owl:Ontology ;
+  owl:imports <http://w3id.org/ci> ;
+  owl:imports <http://w3id.org/cr> ;
+  owl:imports <http://w3id.org/cterm> ;
+  owl:versionInfo "Created with TopBraid Composer" ;
+.
+<http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.->
+  rdf:type ci:CostItem ;
+  rdf:type ci:ProductionResult ;
+  ci:code "OC.EEA.Pa02.E9700.Sb017.0000.-" ;
+  ci:descriptionDetail """OP1 Armatura, barre nervate di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).
+RM2 Barra nervata di lega ferrosa acciaio B450C; funzione: strutturale; impiego: strutture in conglomerato cementizio armato
+SPECIFICHE TECNICHE: prodotto con sistemi di controllo di produzione in stabilimento
+RM2 Ferramenta filo di metallo ferro; funzione: fissaggio
+SPECIFICHE TECNICHE: cotto
+LV1 Posa. Incluso: sfrido; tagli; sormonti; legature.""" ;
+  ci:descriptionGeneral """OPERA: Armatura, barre nervate di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+LAVORO: Posa. Incluso: sfrido; tagli; sormonti; legature.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).""" ;
+  ci:hasPart <http://example.org/casestudy/costitems#Armatura_OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/KiloGM> ;
+  ci:prefix "LOM252." ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:unitPrice 2.18 ;
+.
+<http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.->
+  rdf:type ci:CostItem ;
+  rdf:type ci:ProductionResult ;
+  ci:code "OC.EEA.Pa02.E9700.Sb017.0250.-" ;
+  ci:descriptionDetail """OP1 Armatura, rete elettrosaldata di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).
+RM2 Rete elettrosaldata di lega ferrosa acciaio B450C; geometria: nervata; funzione: strutturale | armatura; impiego: strutture in conglomerato cementizio armato
+RM2 Ferramenta filo di metallo ferro; funzione: fissaggio
+SPECIFICHE TECNICHE: cotto
+LV1 Posa. Incluso: sfrido; tagli; sormonti; legature.""" ;
+  ci:descriptionGeneral """OPERA: Armatura, rete elettrosaldata di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+LAVORO: Posa. Incluso: sfrido; tagli; sormonti; legature.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).""" ;
+  ci:hasPart <http://example.org/casestudy/costitems#Armatura_OC.EEA.Pa02.E9700.Sb017.0250.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/KiloGM> ;
+  ci:prefix "LOM252." ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:unitPrice 2.66 ;
+.
+<http://example.org/casestudy/costitems#Armatura_OC.EEA.Pa02.E9700.Sb017.0000.->
+  rdf:type ci:ConstructionComponent ;
+  rdfs:label "Armatura_OC.EEA.Pa02.E9700.Sb017.0000.-" ;
+  ci:code "OC.EEA.Pa02.E9700.Sb017.0000.-" ;
+  <https://w3id.org/ci#descriptionDetail:> """OP1 Armatura, barre nervate di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).
+RM2 Barra nervata di lega ferrosa acciaio B450C; funzione: strutturale; impiego: strutture in conglomerato cementizio armato
+SPECIFICHE TECNICHE: prodotto con sistemi di controllo di produzione in stabilimento
+RM2 Ferramenta filo di metallo ferro; funzione: fissaggio
+SPECIFICHE TECNICHE: cotto
+LV1 Posa. Incluso: sfrido; tagli; sormonti; legature.""" ;
+  ci:descriptionGeneral """OPERA: Armatura, barre nervate di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+LAVORO: Posa. Incluso: sfrido; tagli; sormonti; legature.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).""" ;
+  ci:hasActivity <http://example.org/casestudy/costitems#Posa_LV.Pa02.E9700.0510.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/KiloGM> ;
+  ci:hasWork <http://example.org/casestudy/costitems#Armatura_OP.E9700.Sb017.0000.-> ;
+  ci:partOf <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+  cterm:hasCategory cterm:Edifici ;
+  cterm:hasFamily cterm:Edilizia ;
+  cterm:hasMaterial cterm:LegaFerrosaAcciaioB450C ;
+  cterm:hasObject cterm:Residenze ;
+.
+<http://example.org/casestudy/costitems#Armatura_OC.EEA.Pa02.E9700.Sb017.0250.->
+  rdf:type ci:ConstructionComponent ;
+  rdfs:label "Armatura_OC.EEA.Pa02.E9700.Sb017.0250.-" ;
+  ci:code "OC.EEA.Pa02.E9700.Sb017.0250.-" ;
+  ci:descriptionDetail """OP1 Armatura, rete elettrosaldata di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).
+RM2 Rete elettrosaldata di lega ferrosa acciaio B450C; geometria: nervata; funzione: strutturale | armatura; impiego: strutture in conglomerato cementizio armato
+RM2 Ferramenta filo di metallo ferro; funzione: fissaggio
+SPECIFICHE TECNICHE: cotto
+LV1 Posa. Incluso: sfrido; tagli; sormonti; legature.""" ;
+  ci:descriptionGeneral """OPERA: Armatura, rete elettrosaldata di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+LAVORO: Posa. Incluso: sfrido; tagli; sormonti; legature.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).""" ;
+  ci:hasActivity <http://example.org/casestudy/costitems#Posa_LV.Pa02.E9700.0750.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/KiloGM> ;
+  ci:hasWork <http://example.org/casestudy/costitems#Armatura_OP.E9700.Sb017.0250.-> ;
+  ci:partOf <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-> ;
+  cterm:hasCategory cterm:Edifici ;
+  cterm:hasFamily cterm:Edilizia ;
+  cterm:hasMaterial cterm:LegaFerrosaAcciaioB450C ;
+  cterm:hasObject cterm:Residenze ;
+.
+<http://example.org/casestudy/costitems#Armatura_OP.E9700.Sb017.0000.->
+  rdf:type ci:WorkOfConstructionComponent ;
+  rdfs:label "Armatura_OP.E9700.Sb017.0000.-" ;
+  ci:code "OP.E9700.Sb017.0000.-" ;
+  ci:descriptionDetail """RM1 Barra nervata di lega ferrosa acciaio B450C; funzione: strutturale; impiego: strutture in conglomerato cementizio armato
+SPECIFICHE TECNICHE: prodotto con sistemi di controllo di produzione in stabilimento
+RM1 Ferramenta filo di metallo ferro; funzione: fissaggio
+SPECIFICHE TECNICHE: cotto""" ;
+  ci:descriptionGeneral """Armatura, barre nervate di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).""" ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Barra_RM.30.10.00.Sb017.0000.-_CAM> ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Ferramenta_RM.38.15.95.R0001.0500.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/KiloGM> ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:workOf <http://example.org/casestudy/costitems#Armatura_OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+  cterm:hasCategory cterm:SistemiComplementari ;
+  cterm:hasFamily cterm:IngegneriaStrutturale ;
+  cterm:hasMaterial cterm:LegaFerrosaAcciaioB450C ;
+  cterm:hasObject cterm:Armatura ;
+  cterm:hasType cterm:BarreNervate ;
+  cterm:hasUse cterm:StruttureInConglomeratoCementizioArmato ;
+.
+<http://example.org/casestudy/costitems#Armatura_OP.E9700.Sb017.0250.->
+  rdf:type ci:WorkOfConstructionComponent ;
+  rdfs:label "Armatura_OP.E9700.Sb017.0250.-" ;
+  ci:code "OP.E9700.Sb017.0250.-" ;
+  ci:descriptionDetail """RM1 Rete elettrosaldata di lega ferrosa acciaio B450C; geometria: nervata; funzione: strutturale | armatura; impiego: strutture in conglomerato cementizio armato
+RM1 Ferramenta filo di metallo ferro; funzione: fissaggio
+SPECIFICHE TECNICHE: cotto""" ;
+  ci:descriptionGeneral """Armatura, rete elettrosaldata di lega ferrosa acciaio B450C; impiego: strutture in conglomerato cementizio armato.
+SPECIFICHE TECNICHE: prodotto rispondente ai C.A.M. con caratteristiche conformi alla norma UNI EN 10080 e soggetto a controlli di produzione (D.M. 17/01/2018).""" ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Ferramenta_RM.38.15.95.R0001.0500.-> ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Rete_RM.30.10.25.Sb017.0000.-_CAM> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/KiloGM> ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:workOf <http://example.org/casestudy/costitems#Armatura_OC.EEA.Pa02.E9700.Sb017.0250.-> ;
+  cterm:hasCategory cterm:SistemiComplementari ;
+  cterm:hasFamily cterm:IngegneriaStrutturale ;
+  cterm:hasMaterial cterm:LegaFerrosaAcciaioB450C ;
+  cterm:hasObject cterm:Armatura ;
+  cterm:hasType cterm:ReteElettrosaldata ;
+  cterm:hasUse cterm:StruttureInConglomeratoCementizioArmato ;
+.
+<http://example.org/casestudy/costitems#Assemblaggio_LV.Pa03.A1020.0000.->
+  rdf:type ci:Activity ;
+  rdfs:label "Assemblaggio_LV.Pa03.A1020.0000.-" ;
+  ci:code "LV.Pa03.A1020.0000.-" ;
+  ci:descriptionGeneral "Assemblaggio. Incluso: smontaggio." ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0005.-> ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0010.-> ;
+  cterm:hasCategory cterm:Realizzazione ;
+  cterm:hasFamily cterm:Produzione ;
+  cterm:hasObject cterm:Assemblaggio ;
+.
+<http://example.org/casestudy/costitems#Barra_RM.30.10.00.Sb017.0000.-_CAM>
+  rdf:type cr:MaterialResource ;
+  rdfs:label "Barra_RM.30.10.00.Sb017.0000.-_CAM" ;
+  cr:cam "true"^^xsd:boolean ;
+  cr:code "RM.30.10.00.Sb017.0000.-_CAM" ;
+  cr:descriptionGeneral """Barra nervata di lega ferrosa acciaio B450C; funzione: strutturale; impiego: strutture in conglomerato cementizio armato
+SPECIFICHE TECNICHE: prodotto con sistemi di controllo di produzione in stabilimento""" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/KiloGM> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cr:techSpecs "prodotto con sistemi di controllo di produzione in stabilimento" ;
+  cr:unitPrice 164.32 ;
+  cterm:hasCategory cterm:Prodotti ;
+  cterm:hasFamily cterm:ArmatureERinforzi ;
+  cterm:hasFunction cterm:Strutturale ;
+  cterm:hasMaterial cterm:LegaFerrosaAcciaioB450C ;
+  cterm:hasObject cterm:Barra ;
+  cterm:hasType cterm:Nervata ;
+  cterm:hasUse cterm:StruttureInConglomeratoCementizioArmato ;
+.
+<http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0000.->
+  rdf:type ci:CostItem ;
+  rdf:type ci:ProductionResult ;
+  ci:code "LP.EEA.Pa03.A1015.Sb001.0000.-" ;
+  ci:descriptionDetail """OS1 OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: fondazioni continue. Incluso: disarmande, chiodi, componenti a perdere.
+RT2 Cassaforma componibile di lega ferrosa acciaio generico; impiego: fondazioni continue. Incluso: ogni elemento necessario al suo completamento (es.: accessori di collegamento, di sollevamento, disarmande, chiodi), componenti a perdere 
+SPECIFICHE TECNICHE: criteri di misurazione valutato a superficie effettiva bagnata dal getto.
+LV1 LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:descriptionGeneral """OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: fondazioni continue. Incluso: disarmande, chiodi, componenti a perdere.
+LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:hasPart <http://example.org/casestudy/costitems#Cassaforma_LP.EEA.Pa03.A1015.Sb001.0000.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M2> ;
+  ci:prefix "LOM252." ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:unitPrice 18.60 ;
+.
+<http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0015.->
+  rdf:type ci:CostItem ;
+  rdf:type ci:ProductionResult ;
+  ci:code "LP.EEA.Pa03.A1015.Sb001.0015.-" ;
+  ci:descriptionDetail """OS1 OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: pareti in elevazione; altezza [m] ≤ 3,5; pressione [kN/m²] ≤ 80. Incluso: puntelli di stabilizzazione, disarmande, chiodi, componenti a perdere.
+RT2 Cassaforma componibile di lega ferrosa acciaio generico; impiego: pareti in elevazione; altezza [m] ≤ 3,50; pressione [kN/m²] ≤ 80. Incluso: puntelli di stabilizzazione, ogni elemento necessario al suo completamento (es.: accessori di collegamento, di sollevamento, di stabilizzazione, disarmande, chiodi), componenti a perdere 
+SPECIFICHE TECNICHE: criteri di misurazione valutato a superficie effettiva bagnata dal getto.
+LV1 LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:descriptionGeneral """OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: pareti in elevazione; altezza [m] ≤ 3,5; pressione [kN/m²] ≤ 80. Incluso: puntelli di stabilizzazione, disarmande, chiodi, componenti a perdere.
+LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:hasPart <http://example.org/casestudy/costitems#Cassaforma_LP.EEA.Pa03.A1015.Sb001.0015.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M2> ;
+  ci:prefix "LOM252." ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:unitPrice 21.16 ;
+.
+<http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0020.->
+  rdf:type ci:CostItem ;
+  rdf:type ci:ProductionResult ;
+  ci:code "LP.EEA.Pa03.A1015.Sb001.0020.-" ;
+  ci:descriptionDetail """OS1 OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: pareti per vani scala | pareti per vani ascensori; altezza [m] ≤ 3,5; pressione [kN/m²] ≤ 80. Incluso: puntelli di stabilizzazione, disarmande, chiodi, componenti a perdere.
+RT2 Cassaforma componibile di lega ferrosa acciaio generico; impiego: pareti per vani scala | pareti per vani ascensori; altezza [m] ≤ 3,50; pressione [kN/m²] ≤ 80. Incluso: puntelli di stabilizzazione, ogni elemento necessario al suo completamento (es.: accessori di collegamento, di sollevamento, disarmande, chiodi), componenti a perdere 
+SPECIFICHE TECNICHE: criteri di misurazione valutato a superficie effettiva bagnata dal getto.
+LV1 LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:descriptionGeneral """OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: pareti per vani scala | pareti per vani ascensori; altezza [m] ≤ 3,5; pressione [kN/m²] ≤ 80. Incluso: puntelli di stabilizzazione, disarmande, chiodi, componenti a perdere.
+LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:hasPart <http://example.org/casestudy/costitems#Cassaforma_LP.EEA.Pa03.A1015.Sb001.0020.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M2> ;
+  ci:prefix "LOM252." ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:unitPrice 21.87 ;
+.
+<http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0025.->
+  rdf:type ci:CostItem ;
+  rdf:type ci:ProductionResult ;
+  ci:code "LP.EEA.Pa03.A1015.Sb001.0025.-" ;
+  ci:descriptionDetail """OS1 OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: pilastri a sezione rettangolare/quadrata; altezza [m] ≤ 3,5; pressione [kN/m²] ≤ 120. Incluso: puntelli di stabilizzazione, disarmande, chiodi, componenti a perdere.
+RT2 Cassaforma componibile di lega ferrosa acciaio generico; impiego: pilastri a sezione rettangolare/quadrata; altezza [m] ≤ 3,50; pressione [kN/m²] ≤ 120. Incluso: puntelli di stabilizzazione, ogni elemento necessario al suo completamento (es.: accessori di collegamento, di sollevamento, di stabilizzazione, disarmande, chiodi), componenti a perdere 
+SPECIFICHE TECNICHE: orditura di travi in legno a doppio T, o a telaio metallico rivestiti da pannelli multistrato in legno. criteri di misurazione valutato a superficie effettiva bagnata dal getto.
+LV1 LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:descriptionGeneral """OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: pilastri a sezione rettangolare/quadrata; altezza [m] ≤ 3,5; pressione [kN/m²] ≤ 120. Incluso: puntelli di stabilizzazione, disarmande, chiodi, componenti a perdere.
+LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:hasPart <http://example.org/casestudy/costitems#Cassaforma_LP.EEA.Pa03.A1015.Sb001.0025.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M2> ;
+  ci:prefix "LOM252." ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:unitPrice 22.99 ;
+.
+<http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0050.->
+  rdf:type ci:CostItem ;
+  rdf:type ci:ProductionResult ;
+  ci:code "LP.EEA.Pa03.A1015.Sb001.0050.-" ;
+  ci:descriptionDetail """OS1 OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: solai e solette piene in c.a. con travi a spessore; spessore paramento [mm] = 27; classe di carico [kN/m²] ≤ 8,4. Incluso: puntelli e treppiedi di stabilizzazione, controventi, disarmante, chiodi, componenti a perdere.
+RT2 Cassaforma componibile di lega ferrosa acciaio generico; impiego: solai e solette piene in c.a. con travi in spessore; spessore paramento [mm] = 27;  classe di carico [kN/m²] ≤ 8,4. Incluso: puntelli e treppiedi di stabilizzazione, controventi, ogni elemento necessario al suo completamento (es.: accessori di collegamento, di sollevamento, disarmande, chiodi), componenti a perdere
+SPECIFICHE TECNICHE: travi in legno a doppio T, o a telaio metallico rivestiti da pannelli compensati multistrato a 3 strati. criteri di misurazione valutato a superficie effettiva bagnata dal getto.
+LV1 LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:descriptionGeneral """OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: solai e solette piene in c.a. con travi a spessore; spessore paramento [mm] = 27; classe di carico [kN/m²] ≤ 8,4. Incluso: puntelli e treppiedi di stabilizzazione, controventi, disarmante, chiodi, componenti a perdere.
+LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:hasPart <http://example.org/casestudy/costitems#Cassaforma_LP.EEA.Pa03.A1015.Sb001.0050.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M2> ;
+  ci:prefix "LOM252." ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:unitPrice 21.19 ;
+.
+<http://example.org/casestudy/costitems#Cassaforma_LP.EEA.Pa03.A1015.Sb001.0000.->
+  rdf:type ci:TemporaryComponent ;
+  rdfs:label "Cassaforma_LP.EEA.Pa03.A1015.Sb001.0000.-" ;
+  ci:code "LP.EEA.Pa03.A1015.Sb001.0000.-" ;
+  <https://w3id.org/ci#descriptionDetail:> """OS1 OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: fondazioni continue. Incluso: disarmande, chiodi, componenti a perdere.
+RT2 Cassaforma componibile di lega ferrosa acciaio generico; impiego: fondazioni continue. Incluso: ogni elemento necessario al suo completamento (es.: accessori di collegamento, di sollevamento, disarmande, chiodi), componenti a perdere
+SPECIFICHE TECNICHE: criteri di misurazione valutato a superficie effettiva bagnata dal getto.
+LV1 LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:descriptionGeneral """OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: fondazioni continue.
+LAVORO: Assemblaggio. Incluso: smontaggio.
+SPECIFICHE TECNICHE: criteri di misurazione valutato a superficie effettiva bagnata dal getto; accessori di collegamento e disarmande inclusi come componenti a perdere.""" ;
+  ci:hasActivity <http://example.org/casestudy/costitems#Assemblaggio_LV.Pa03.A1020.0000.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/SquareM> ;
+  ci:hasWork <http://example.org/casestudy/costitems#Cassaforma_OS.A1015.Sb001.0000.-> ;
+  ci:partOf <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0000.-> ;
+  cterm:hasCategory cterm:Edifici ;
+  cterm:hasFamily cterm:Edilizia ;
+  cterm:hasMaterial cterm:LegaFerrosaAcciaioGenerico ;
+  cterm:hasObject cterm:Residenze ;
+.
+<http://example.org/casestudy/costitems#Cassaforma_LP.EEA.Pa03.A1015.Sb001.0015.->
+  rdf:type ci:TemporaryComponent ;
+  rdfs:label "Cassaforma_LP.EEA.Pa03.A1015.Sb001.0015.-" ;
+  ci:code "LP.EEA.Pa03.A1015.Sb001.0015.-" ;
+  <https://w3id.org/ci#descriptionDetail:> """OS1 OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: pareti in elevazione; altezza [m] ≤ 3,5; pressione [kN/m²] ≤ 80. Incluso: puntelli di stabilizzazione, disarmande, chiodi, componenti a perdere.
+RT2 Cassaforma componibile di lega ferrosa acciaio generico; impiego: pareti in elevazione; altezza [m] ≤ 3,50; pressione [kN/m²] ≤ 80. Incluso: puntelli di stabilizzazione, ogni elemento necessario al suo completamento (es.: accessori di collegamento, di sollevamento, di stabilizzazione, disarmande, chiodi), componenti a perdere
+SPECIFICHE TECNICHE: criteri di misurazione valutato a superficie effettiva bagnata dal getto.
+LV1 LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:descriptionGeneral """OPERA STRUMENTALE: Cassaforma componibile di lega ferrosa acciaio generico; impiego: pareti in elevazione; altezza ≤ 3.5 m; pressione ≤ 80 kN/m².
+LAVORO: Assemblaggio. Incluso: smontaggio.
+SPECIFICHE TECNICHE: puntelli di stabilizzazione, disarmande e componenti a perdere inclusi.""" ;
+  ci:hasActivity <http://example.org/casestudy/costitems#Assemblaggio_LV.Pa03.A1020.0000.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/SquareM> ;
+  ci:hasWork <http://example.org/casestudy/costitems#Cassaforma_OS.A1015.Sb001.0015.-> ;
+  ci:partOf <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0015.-> ;
+  cterm:hasCategory cterm:Edifici ;
+  cterm:hasFamily cterm:Edilizia ;
+  cterm:hasMaterial cterm:LegaFerrosaAcciaioGenerico ;
+  cterm:hasObject cterm:Residenze ;
+.
+<http://example.org/casestudy/costitems#Cassaforma_LP.EEA.Pa03.A1015.Sb001.0020.->
+  rdf:type ci:TemporaryComponent ;
+  rdfs:label "Cassaforma_LP.EEA.Pa03.A1015.Sb001.0020.-" ;
+  ci:code "LP.EEA.Pa03.A1015.Sb001.0020.-" ;
+  <https://w3id.org/ci#descriptionDetail:> """OS1 OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: pareti per vani scala | pareti per vani ascensori; altezza [m] ≤ 3,5; pressione [kN/m²] ≤ 80. Incluso: puntelli di stabilizzazione, disarmande, chiodi, componenti a perdere.
+RT2 Cassaforma componibile di lega ferrosa acciaio generico; impiego: pareti per vani scala | pareti per vani ascensori; altezza [m] ≤ 3,50; pressione [kN/m²] ≤ 80. Incluso: puntelli di stabilizzazione, ogni elemento necessario al suo completamento (es.: accessori di collegamento, di sollevamento, disarmande, chiodi), componenti a perdere
+SPECIFICHE TECNICHE: criteri di misurazione valutato a superficie effettiva bagnata dal getto.
+LV1 LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:descriptionGeneral """OPERA STRUMENTALE: Cassaforma componibile di lega ferrosa acciaio generico; impiego: pareti per vani scala|van i ascensori; altezza ≤ 3.5 m; pressione ≤ 80 kN/m².
+LAVORO: Assemblaggio. Incluso: smontaggio.
+SPECIFICHE TECNICHE: puntelli di stabilizzazione e accessori necessari al completamento inclusi.""" ;
+  ci:hasActivity <http://example.org/casestudy/costitems#Assemblaggio_LV.Pa03.A1020.0000.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/SquareM> ;
+  ci:hasWork <http://example.org/casestudy/costitems#Cassaforma_OS.A1015.Sb001.0020.-> ;
+  ci:partOf <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0020.-> ;
+  cterm:hasCategory cterm:Edifici ;
+  cterm:hasFamily cterm:Edilizia ;
+  cterm:hasMaterial cterm:LegaFerrosaAcciaioGenerico ;
+  cterm:hasObject cterm:Residenze ;
+.
+<http://example.org/casestudy/costitems#Cassaforma_LP.EEA.Pa03.A1015.Sb001.0025.->
+  rdf:type ci:TemporaryComponent ;
+  rdfs:label "Cassaforma_LP.EEA.Pa03.A1015.Sb001.0025.-" ;
+  ci:code "LP.EEA.Pa03.A1015.Sb001.0025.-" ;
+  <https://w3id.org/ci#descriptionDetail:> """OS1 OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: pilastri a sezione rettangolare/quadrata; altezza [m] ≤ 3,5; pressione [kN/m²] ≤ 120. Incluso: puntelli di stabilizzazione, disarmande, chiodi, componenti a perdere.
+RT2 Cassaforma componibile di lega ferrosa acciaio generico; impiego: pilastri a sezione rettangolare/quadrata; altezza [m] ≤ 3,50; pressione [kN/m²] ≤ 120. Incluso: puntelli di stabilizzazione, ogni elemento necessario al suo completamento (es.: accessori di collegamento, di sollevamento, di stabilizzazione, disarmande, chiodi), componenti a perdere
+SPECIFICHE TECNICHE: orditura di travi in legno a doppio T, o a telaio metallico rivestiti da pannelli multistrato in legno. criteri di misurazione valutato a superficie effettiva bagnata dal getto.
+LV1 LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:descriptionGeneral """OPERA STRUMENTALE: Cassaforma componibile di lega ferrosa acciaio generico; impiego: pilastri a sezione rettangolare/quadrata; altezza ≤ 3.5 m; pressione ≤ 120 kN/m².
+LAVORO: Assemblaggio. Incluso: smontaggio.
+SPECIFICHE TECNICHE: ortidura di travi in legno a doppio T o telaio metallico rivestito; criteri di misurazione valutati a superficie effettiva bagnata dal getto.""" ;
+  ci:hasActivity <http://example.org/casestudy/costitems#Assemblaggio_LV.Pa03.A1020.0000.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/SquareM> ;
+  ci:hasWork <http://example.org/casestudy/costitems#Cassaforma_OS.A1015.Sb001.0025.-> ;
+  ci:partOf <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0025.-> ;
+  cterm:hasCategory cterm:Edifici ;
+  cterm:hasFamily cterm:Edilizia ;
+  cterm:hasMaterial cterm:LegaFerrosaAcciaioGenerico ;
+  cterm:hasObject cterm:Residenze ;
+.
+<http://example.org/casestudy/costitems#Cassaforma_LP.EEA.Pa03.A1015.Sb001.0050.->
+  rdf:type ci:TemporaryComponent ;
+  rdfs:label "Cassaforma_LP.EEA.Pa03.A1015.Sb001.0050.-" ;
+  ci:code "LP.EEA.Pa03.A1015.Sb001.0050.-" ;
+  <https://w3id.org/ci#descriptionDetail:> """OS1 OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: solai e solette piene in c.a. con travi a spessore; spessore paramento [mm] = 27; classe di carico [kN/m²] ≤ 8,4. Incluso: puntelli e treppiedi di stabilizzazione, controventi, disarmante, chiodi, componenti a perdere.
+RT2 Cassaforma componibile di lega ferrosa acciaio generico; impiego: solai e solette piene in c.a. con travi in spessore; spessore paramento [mm] = 27; classe di carico [kN/m²] ≤ 8,4. Incluso: puntelli e treppiedi di stabilizzazione, controventi, ogni elemento necessario al suo completamento (es.: accessori di collegamento, di sollevamento, disarmande, chiodi), componenti a perdere
+SPECIFICHE TECNICHE: travi in legno a doppio T, o a telaio metallico rivestiti da pannelli compensati multistrato a 3 strati. criteri di misurazione valutato a superficie effettiva bagnata dal getto.
+LV1 LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:descriptionGeneral """OPERA STRUMENTALE: Cassaforma componibile di lega ferrosa acciaio generico; impiego: solai e solette piene in c.a. con travi a spessore; spessore parametro [mm]=27; classe di carico ≤ 8.4 kN/m².
+LAVORO: Assemblaggio. Incluso: smontaggio.
+SPECIFICHE TECNICHE: travi in legno a doppio T o telaio metallico rivestito; misurazione valutata a superficie effettiva bagnata dal getto.""" ;
+  ci:hasActivity <http://example.org/casestudy/costitems#Assemblaggio_LV.Pa03.A1020.0000.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/SquareM> ;
+  ci:hasWork <http://example.org/casestudy/costitems#Cassaforma_OS.A1015.Sb001.0050.-> ;
+  ci:partOf <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0050.-> ;
+  cterm:hasCategory cterm:Edifici ;
+  cterm:hasFamily cterm:Edilizia ;
+  cterm:hasMaterial cterm:LegaFerrosaAcciaioGenerico ;
+  cterm:hasObject cterm:Residenze ;
+.
+<http://example.org/casestudy/costitems#Cassaforma_OS.A1015.Sb001.0000.->
+  rdf:type ci:WorkOfTemporaryComponent ;
+  rdfs:label "Cassaforma_OS.A1015.Sb001.0000.-" ;
+  ci:code "OS.A1015.Sb001.0000.-" ;
+  ci:descriptionDetail """RT1 Cassaforma componibile per fondazioni continue; ogni elemento necessario al suo completamento incluso come componente a perdere.
+SPECIFICHE TECNICHE: criteri di misurazione valutato a superficie effettiva bagnata dal getto.""" ;
+  ci:descriptionGeneral """Cassaforma componibile di lega ferrosa acciaio generico; impiego: fondazioni continue.
+LAVORO: Assemblaggio. Incluso: disarmande, chiodi, componenti a perdere.""" ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Cassaforma_RT.00.00.30.0020.b> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/SquareM> ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:workOf <http://example.org/casestudy/costitems#Cassaforma_LP.EEA.Pa03.A1015.Sb001.0000.-> ;
+  cterm:hasCategory cterm:SistemiDiApprestamentoDiCantiere ;
+  cterm:hasFamily cterm:Ergotecnica ;
+  cterm:hasObject cterm:Cassaforma ;
+.
+<http://example.org/casestudy/costitems#Cassaforma_OS.A1015.Sb001.0015.->
+  rdf:type ci:WorkOfTemporaryComponent ;
+  rdfs:label "Cassaforma_OS.A1015.Sb001.0015.-" ;
+  ci:code "OS.A1015.Sb001.0015.-" ;
+  ci:descriptionDetail """RT1 Cassaforma componibile per pareti in elevazione; puntelli di stabilizzazione e componenti a perdere inclusi.
+SPECIFICHE TECNICHE: criteri di misurazione valutato a superficie effettiva bagnata dal getto.""" ;
+  ci:descriptionGeneral """Cassaforma componibile; impiego: pareti in elevazione; altezza [m] <= 3.5; pressione [kN/m^2] <= 80.
+LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Cassaforma_RT.00.00.30.0020.c> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/SquareM> ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:workOf <http://example.org/casestudy/costitems#Cassaforma_LP.EEA.Pa03.A1015.Sb001.0015.-> ;
+  cterm:hasCategory cterm:SistemiDiApprestamentoDiCantiere ;
+  cterm:hasFamily cterm:Ergotecnica ;
+  cterm:hasObject cterm:Cassaforma ;
+.
+<http://example.org/casestudy/costitems#Cassaforma_OS.A1015.Sb001.0020.->
+  rdf:type ci:WorkOfTemporaryComponent ;
+  rdfs:label "Cassaforma_OS.A1015.Sb001.0020.-" ;
+  ci:code "OS.A1015.Sb001.0020.-" ;
+  ci:descriptionDetail """RT1 Cassaforma componibile per pareti in elevazione; accessori di collegamento, disarmande, chiodi e puntelli inclusi.
+SPECIFICHE TECNICHE: criteri di misurazione valutato a superficie effettiva bagnata dal getto.""" ;
+  ci:descriptionGeneral """Cassaforma componibile; impiego: pareti per vani scala | pareti per vani ascensori; altezza [m] ≤ 3.5; pressione [kN/m²] ≤ 80.
+LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Cassaforma_RT.00.00.30.0020.d> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/SquareM> ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:workOf <http://example.org/casestudy/costitems#Cassaforma_LP.EEA.Pa03.A1015.Sb001.0020.-> ;
+  cterm:hasCategory cterm:SistemiDiApprestamentoDiCantiere ;
+  cterm:hasFamily cterm:Ergotecnica ;
+  cterm:hasObject cterm:Cassaforma ;
+.
+<http://example.org/casestudy/costitems#Cassaforma_OS.A1015.Sb001.0025.->
+  rdf:type ci:WorkOfTemporaryComponent ;
+  rdfs:label "Cassaforma_OS.A1015.Sb001.0025.-" ;
+  ci:code "OS.A1015.Sb001.0025.-" ;
+  ci:descriptionDetail """RT1 Cassaforma componibile per pilastri a sezione rettangolare/quadrata; incluse staffe, puntelli di stabilizzazione e componenti a perdere.
+SPECIFICHE TECNICHE: orditura di travi in legno a doppio T o telaio metallico rivestito da pannelli multistrato.""" ;
+  ci:descriptionGeneral """Cassaforma componibile; impiego: pilastri a sezione rettangolare/quadrata; altezza [m] ≤ 3.5; pressione [kN/m²] ≤ 120.
+LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Cassaforma_RT.00.00.30.0020.f> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/SquareM> ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:workOf <http://example.org/casestudy/costitems#Cassaforma_LP.EEA.Pa03.A1015.Sb001.0025.-> ;
+  cterm:hasCategory cterm:SistemiDiApprestamentoDiCantiere ;
+  cterm:hasFamily cterm:Ergotecnica ;
+  cterm:hasObject cterm:Cassaforma ;
+.
+<http://example.org/casestudy/costitems#Cassaforma_OS.A1015.Sb001.0050.->
+  rdf:type ci:WorkOfTemporaryComponent ;
+  rdfs:label "Cassaforma_OS.A1015.Sb001.0050.-" ;
+  ci:code "OS.A1015.Sb001.0050.-" ;
+  ci:descriptionDetail """RT1 Cassaforma componibile di lega ferrosa acciaio generico; impiego: solai e solette piene in c.a. con travi a spessore.
+SPECIFICHE TECNICHE: travi in legno a doppio T, o telaio metallico rivestito da pannelli multistrato; misurazione su superficie effettiva bagnata dal getto.""" ;
+  ci:descriptionGeneral """Cassaforma componibile di lega ferrosa acciaio generico; impiego: solai e solette piene in c.a. con travi a spessore; spessore parametro [mm] = 27; classe di carico [kN/m²] ≤ 8.4.
+LAVORO: Assemblaggio. Incluso: smontaggio.""" ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Cassaforma_RT.00.00.30.0020.l> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/SquareM> ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:workOf <http://example.org/casestudy/costitems#Cassaforma_LP.EEA.Pa03.A1015.Sb001.0050.-> ;
+  cterm:hasCategory cterm:SistemiDiApprestamentoDiCantiere ;
+  cterm:hasFamily cterm:Ergotecnica ;
+  cterm:hasMaterial cterm:LegaFerrosaAcciaioGenerico ;
+  cterm:hasObject cterm:Cassaforma ;
+  cterm:hasType cterm:Componibile ;
+.
+<http://example.org/casestudy/costitems#Ferramenta_RM.38.15.95.R0001.0500.->
+  rdf:type cr:MaterialResource ;
+  rdfs:label "Ferramenta_RM.38.15.95.R0001.0500.-" ;
+  cr:cam "false"^^xsd:boolean ;
+  cr:code "RM.38.15.95.R0001.0500.-" ;
+  cr:descriptionGeneral """Ferramenta filo di metallo ferro; funzione: fissaggio
+SPECIFICHE TECNICHE: cotto""" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/KiloGM> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cr:techSpecs "cotto" ;
+  cr:unitPrice 164.32 ;
+  cterm:hasCategory cterm:Accessori ;
+  cterm:hasFamily cterm:Complementari ;
+  cterm:hasFunction cterm:Fissaggio ;
+  cterm:hasMaterial cterm:MetalloFerro ;
+  cterm:hasObject cterm:Ferramenta ;
+  cterm:hasType cterm:Filo ;
+.
+<http://example.org/casestudy/costitems#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b>
+  rdf:type ci:CostItem ;
+  rdf:type ci:ProductionResult ;
+  ci:code "OC.EEA.Pa10.E5100.J0001.0250.b" ;
+  ci:descriptionDetail """OP1 Fondazione di conglomerato cementizio; resistenza a compressione [classe] = C25/30 | esposizione [classe] = XC1/XC2 | consistenza [classe] = S3.
+SPECIFICHE TECNICHE: conglomerato cementizio confezionato in cantiere con betoniera; adatto per interventi parziali e limitate quantità.
+RM2 Impasto preconfezionato di conglomerato cementizio; geometria: sfuso | semifluido; impiego: strutture; fornitura: autobetoniera; classe di consistenza [classe] = S3 | classe di resistenza [classe] = C25/30. Componenti: legante idraulico, aggregato, legante idraulico riciclato
+SPECIFICHE TECNICHE: test slump [mm] = 100 ÷ 150; diametro massimo aggregati [mm] = 30
+LV1 Getto con pompa. Incluso: vibratura. Escluso: ferro; casseri; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: getto per quantità di calcestruzzo [m³] <= 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.
+RP2 Pompa autocarrata. Da conteggiare a parte: spese di esercizio (RP.00.30.05.1010.a)
+SPECIFICHE TECNICHE: per quantità di calcestruzzo [m³] ≤ 30. criteri di misurazione per metro cubo pompato di calcestruzzo.""" ;
+  ci:descriptionGeneral """OPERA: Fondazione di conglomerato cementizio; resistenza a compressione [classe] = C25/30 | esposizione [classe] = XC1/XC2 | consistenza [classe] = S3.
+LAVORO: Getto con pompa. Incluso: vibratura. Escluso: ferro; casseri; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: conglomerato cementizio confezionato in cantiere con betoniera; adatto per interventi parziali e limitate quantità. Getto per quantità di calcestruzzo [m³] <= 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.""" ;
+  ci:hasPart <http://example.org/casestudy/costitems#Fondazione_OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  ci:prefix "LOM252." ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:unitPrice 243.30 ;
+.
+<http://example.org/casestudy/costitems#Fondazione_OC.EEA.Pa10.E5100.J0001.0250.b>
+  rdf:type ci:ConstructionComponent ;
+  rdfs:label "Fondazione_OC.EEA.Pa10.E5100.J0001.0250.b" ;
+  ci:code "OC.EEA.Pa10.E5100.J0001.0250.b" ;
+  ci:descriptionDetail """OP1 Fondazione di conglomerato cementizio; resistenza a compressione [classe] = C25/30 | esposizione [classe] = XC1/XC2 | consistenza [classe] = S3.
+SPECIFICHE TECNICHE: conglomerato cementizio confezionato in cantiere con betoniera; adatto per interventi parziali e limitate quantità.
+RM2 Impasto preconfezionato di conglomerato cementizio; geometria: sfuso | semifluido; impiego: strutture; fornitura: autobetoniera; classe di consistenza [classe] = S3 | classe di resistenza [classe] = C25/30. Componenti: legante idraulico, aggregato, legante idraulico riciclato
+SPECIFICHE TECNICHE: test slump [mm] = 100 ÷ 150; diametro massimo aggregati [mm] = 30
+LV1 Getto con pompa. Incluso: vibratura. Escluso: ferro; casseri; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: getto per quantità di calcestruzzo [m³] <= 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.
+RP2 Pompa autocarrata. Da conteggiare a parte: spese di esercizio (RP.00.30.05.1010.a)
+SPECIFICHE TECNICHE: per quantità di calcestruzzo [m³] ≤ 30. criteri di misurazione per metro cubo pompato di calcestruzzo.""" ;
+  ci:descriptionGeneral """OPERA: Fondazione di conglomerato cementizio; resistenza a compressione = C25/30; esposizione = XC1/XC2; consistenza = S3.
+LAVORO: Getto con pompa. Incluso: vibrazione. Escluso: ferro, casseri; installazione pompa autocarrata.
+SPECIFICHE TECNICHE: conglomerato confezionato in cantiere; adatto per interventi parziali e limitate quantità; getto per quantità [m³] ≤ 30.""" ;
+  ci:hasActivity <http://example.org/casestudy/costitems#Getto_LV.Pa10.E5100.3750.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  ci:hasWork <http://example.org/casestudy/costitems#Fondazione_OP.E5100.J0001.0250.b> ;
+  ci:partOf <http://example.org/casestudy/costitems#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cterm:hasCategory cterm:Edifici ;
+  cterm:hasFamily cterm:Edilizia ;
+  cterm:hasMaterial cterm:ConglomeratoCementizio ;
+  cterm:hasObject cterm:Residenze ;
+.
+<http://example.org/casestudy/costitems#Formazione_LV.Pa04.C0910.0005.->
+  rdf:type ci:Activity ;
+  rdfs:label "Formazione_LV.Pa04.C0910.0005.-" ;
+  ci:code "LV.Pa04.C0910.0005.-" ;
+  ci:descriptionGeneral "Formazione." ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0005.-> ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0010.-> ;
+  cterm:hasCategory cterm:Realizzazione ;
+  cterm:hasFamily cterm:Produzione ;
+  cterm:hasObject cterm:Formazione ;
+.
+<http://example.org/casestudy/costitems#Getto_LV.Pa10.E0000.0250.->
+  rdf:type ci:Activity ;
+  rdfs:label "Getto_LV.Pa10.E0000.0250.-" ;
+  ci:code "LV.Pa10.E0000.0250.-" ;
+  ci:descriptionGeneral "Getto con pompa. Incluso: vibrazione. Escluso: casseri; ferro; installazione della pompa autocarrata." ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0005.-> ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0010.-> ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0015.-> ;
+  cterm:hasCategory cterm:Realizzazione ;
+  cterm:hasFamily cterm:Produzione ;
+  cterm:hasObject cterm:Getto ;
+.
+<http://example.org/casestudy/costitems#Getto_LV.Pa10.E0000.1250.->
+  rdf:type ci:Activity ;
+  rdfs:label "Getto_LV.Pa10.E0000.1250.-" ;
+  ci:code "LV.Pa10.E0000.1250.-" ;
+  ci:descriptionGeneral "Getto con pompa. Incluso: vibrazione. Escluso: ferro; casseri; installazione della pompa autocarrata." ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0005.-> ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0010.-> ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0015.-> ;
+  cterm:hasCategory cterm:Realizzazione ;
+  cterm:hasFamily cterm:Produzione ;
+  cterm:hasObject cterm:Getto ;
+.
+<http://example.org/casestudy/costitems#Getto_LV.Pa10.E5100.3750.->
+  rdf:type ci:Activity ;
+  rdfs:label "Getto_LV.Pa10.E5100.3750.-" ;
+  ci:code "LV.Pa10.E5100.3750.-" ;
+  ci:descriptionGeneral "Getto con pompa. Incluso: vibrazione. Escluso: ferro; casseri; installazione della pompa autocarrata." ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0005.-> ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0010.-> ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0015.-> ;
+  cterm:hasCategory cterm:Realizzazione ;
+  cterm:hasFamily cterm:Produzione ;
+  cterm:hasObject cterm:Getto ;
+.
+<http://example.org/casestudy/costitems#Fondazione_OP.E5100.J0001.0250.b>
+  rdf:type ci:WorkOfConstructionComponent ;
+  rdfs:label "Fondazione_OP.E5100.J0001.0250.b" ;
+  ci:code "OP.E5100.J0001.0250.b" ;
+  ci:descriptionDetail """RM1 Impasto preconfezionato di conglomerato cementizio; geometria: semifluido; classe consistenza S3; classe resistenza C25/30.
+SPECIFICHE TECNICHE: test slump [mm] = 100 - 150; diametro massimo aggregati [mm] = 30.""" ;
+  ci:descriptionGeneral """Fondazione di conglomerato cementizio; resistenza a compressione [classe] = C25/30 | esposizione [classe] = XC1/XC2 | consistenza [classe] = S3.
+SPECIFICHE TECNICHE: conglomerato cementizio confezionato in cantiere con betoniera; adatto per interventi parziali e limitate quantità.""" ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#ImpastoPreconfezionato_RM.00.10.40.J0001.0015.b_CAM> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:workOf <http://example.org/casestudy/costitems#Fondazione_OC.EEA.Pa10.E5100.J0001.0250.b> ;
+  cterm:hasCategory cterm:SistemiDiFondazione ;
+  cterm:hasFamily cterm:IngegneriaStrutturale ;
+  cterm:hasMaterial cterm:ConglomeratoCementizio ;
+  cterm:hasObject cterm:Fondazione ;
+.
+<http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0005.->
+  rdf:type cr:LabourResource ;
+  rdfs:label "Operaio_RU.00.00.00.0005.-" ;
+  cr:code "RU.00.00.00.0005.-" ;
+  cr:descriptionGeneral "Operaio edile di livello 3°; qualifica: specializzato" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/HR> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cterm:hasCategory cterm:Edile ;
+  cterm:hasFamily cterm:Costruzioni ;
+  cterm:hasObject cterm:Operaio ;
+  cterm:hasType cterm:Livello3 ;
+.
+<http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0010.->
+  rdf:type cr:LabourResource ;
+  rdfs:label "Operaio_RU.00.00.00.0010.-" ;
+  cr:code "RU.00.00.00.0010.-" ;
+  cr:descriptionGeneral "Operaio edile di livello 2°; qualifica: qualificato" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/HR> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cterm:hasCategory cterm:Edile ;
+  cterm:hasFamily cterm:Costruzioni ;
+  cterm:hasObject cterm:Operaio ;
+  cterm:hasType cterm:Livello2 ;
+.
+<http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0015.->
+  rdf:type cr:LabourResource ;
+  rdfs:label "Operaio_RU.00.00.00.0015.-" ;
+  cr:code "RU.00.00.00.0015.-" ;
+  cr:descriptionGeneral "Operaio edile di livello 1°; qualifica: comune" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/HR> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cterm:hasCategory cterm:Edile ;
+  cterm:hasFamily cterm:Costruzioni ;
+  cterm:hasObject cterm:Operaio ;
+  cterm:hasType cterm:Livello1 ;
+.
+<http://example.org/casestudy/costitems#Posa_LV.Pa02.E9700.0510.->
+  rdf:type ci:Activity ;
+  rdfs:label "Posa_LV.Pa02.E9700.0510.-" ;
+  ci:code "LV.Pa02.E9700.0510.-" ;
+  ci:descriptionGeneral "Posa. Incluso: sfrido; tagli; sormonti; legature." ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0005.-> ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0015.-> ;
+  cterm:hasCategory cterm:Realizzazione ;
+  cterm:hasFamily cterm:Produzione ;
+  cterm:hasObject cterm:Posa ;
+.
+<http://example.org/casestudy/costitems#Posa_LV.Pa02.E9700.0750.->
+  rdf:type ci:Activity ;
+  rdfs:label "Posa_LV.Pa02.E9700.0750.-" ;
+  ci:code "LV.Pa02.E9700.0750.-" ;
+  ci:descriptionGeneral "Posa. Incluso: sfrido; tagli; sormonti; legature." ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0005.-> ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#Operaio_RU.00.00.00.0015.-> ;
+  cterm:hasCategory cterm:Realizzazione ;
+  cterm:hasFamily cterm:Produzione ;
+  cterm:hasObject cterm:Posa ;
+.
+<http://example.org/casestudy/costitems#Sottofondazione_LOM252.OC.EEA.Pa04.A6415.J0001.0020.->
+  rdf:type ci:CostItem ;
+  rdf:type ci:ProductionResult ;
+  ci:code "OC.EEA.Pa04.A6415.J0001.0020.-" ;
+  ci:descriptionDetail """OP1 Sottofondazione di conglomerato cementizio; diametro aggregati (Ø) [mm] ≤ 32; resistenza a compressione [classe] = C16/20 | consistenza [classe] = S4.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianti a prestazione garantita.
+RM2 Impasto preconfezionato di conglomerato cementizio; geometria: sfuso; impiego: strutture; fornitura: autobetoniera; classe di consistenza [classe] = S4 | classe di resistenza [classe] = C16/20 | classe di esposizione [classe] = X0. Componenti: legante generico, aggregato generico, legante riciclato
+SPECIFICHE TECNICHE: confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32
+LV1 Formazione.""" ;
+  ci:descriptionGeneral """OPERA: Sottofondazione di conglomerato cementizio; diametro aggregati ≤ 32 mm; resistenza = C16/20; consistenza = S4.
+LAVORO: Formazione.
+SPECIFICHE TECNICHE: conglomerato ordinario confezionato in impianti a prestazione garantita.""" ;
+  ci:hasPart <http://example.org/casestudy/costitems#Sottofondazione_OC.EEA.Pa04.A6415.J0001.0020.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  ci:prefix "LOM252." ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:unitPrice 174.39 ;
+.
+<http://example.org/casestudy/costitems#Sottofondazione_OC.EEA.Pa04.A6415.J0001.0020.->
+  rdf:type ci:ConstructionComponent ;
+  rdfs:label "Sottofondazione_OC.EEA.Pa04.A6415.J0001.0020.-" ;
+  ci:code "OC.EEA.Pa04.A6415.J0001.0020.-" ;
+  ci:descriptionDetail """OP1 Sottofondazione di conglomerato cementizio; diametro aggregati (Ø) [mm] ≤ 32; resistenza a compressione [classe] = C16/20 | consistenza [classe] = S4.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianti a prestazione garantita.
+RM2 Impasto preconfezionato di conglomerato cementizio; geometria: sfuso; impiego: strutture; fornitura: autobetoniera; classe di consistenza [classe] = S4 | classe di resistenza [classe] = C16/20 | classe di esposizione [classe] = X0. Componenti: legante generico, aggregato generico, legante riciclato
+SPECIFICHE TECNICHE: confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32
+LV1 Formazione.""" ;
+  ci:descriptionGeneral """OPERA: Sottofondazione di conglomerato cementizio; diametro aggregati ≤ 32 mm; resistenza = C16/20; consistenza = S4.
+LAVORO: Formazione.
+SPECIFICHE TECNICHE: conglomerato ordinario confezionato in impianti a prestazione garantita.""" ;
+  ci:hasActivity <http://example.org/casestudy/costitems#Formazione_LV.Pa04.C0910.0005.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  ci:hasWork <http://example.org/casestudy/costitems#Sottofondazione_OP.A6415.J0001.0020.-> ;
+  ci:partOf <http://example.org/casestudy/costitems#Sottofondazione_LOM252.OC.EEA.Pa04.A6415.J0001.0020.-> ;
+  cterm:hasCategory cterm:Edifici ;
+  cterm:hasFamily cterm:Edilizia ;
+  cterm:hasMaterial cterm:ConglomeratoCementizio ;
+  cterm:hasObject cterm:Residenze ;
+.
+<http://example.org/casestudy/costitems#Sottofondazione_OP.A6415.J0001.0020.->
+  rdf:type ci:WorkOfConstructionComponent ;
+  rdfs:label "Sottofondazione_OP.A6415.J0001.0020.-" ;
+  ci:code "OP.A6415.J0001.0020.-" ;
+  ci:descriptionDetail """RM1 Impasto preconfezionato di conglomerato cementizio; geometria: sfuso; impiego: strutture; fornitura: autobetoniera; classe consistenza S4; classe resistenza C16/20; classe esposizione X0.
+SPECIFICHE TECNICHE: confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32.""" ;
+  ci:descriptionGeneral """Sottofondazione di conglomerato cementizio; diametro aggregati [⌆] [mm] ≤ 32; resistenza a compressione [classe] = C16/20 | consistenza [classe] = S4.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianti a prestazione garantita.""" ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#ImpastoPreconfezionato_RM.00.10.40.J0001.0005.c_CAM> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:workOf <http://example.org/casestudy/costitems#Sottofondazione_OC.EEA.Pa04.A6415.J0001.0020.-> ;
+  cterm:hasCategory cterm:SistemiDiScavo ;
+  cterm:hasFamily cterm:Suolo ;
+  cterm:hasMaterial cterm:ConglomeratoCementizio ;
+  cterm:hasObject cterm:Sottofondazione ;
+.
+<http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.f>
+  rdf:type ci:CostItem ;
+  rdf:type ci:ProductionResult ;
+  ci:code "OC.EEA.Pa10.E0000.J0001.0265.f" ;
+  ci:descriptionDetail """OP1 Struttura di conglomerato cementizio; funzione: portante; impiego: pilastri | travi | corree | solette | murature vani scala-ascensori; spessore [cm] ≥ 17 | diametro aggregati (Ø) [mm] ≤ 32; resistenza a compressione [classe] = C28/35 | esposizione [classe] =  XC1/XC2 | consistenza [classe] = S4.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianto di betonaggio con contenuto di materiale riciclato pari ad almeno [%] ≥ 5 sul peso del prodotto.
+RM2 Impasto preconfezionato di conglomerato cementizio; geometria: sfuso; impiego: strutture; fornitura: autobetoniera; classe di consistenza [classe] = S4 | classe di resistenza [classe] = C28/35 | classe di esposizione [classe] = XC1/XC2. Componenti: legante generico, aggregato generico, legante riciclato
+SPECIFICHE TECNICHE: confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32
+LV1 Getto con pompa. Incluso: vibratura. Escluso: casseri; ferro; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: quantità di calcestruzzo gettato [m³] > 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.
+RP2 Pompa autocarrata. Da conteggiare a parte: spese di esercizio (RP.00.30.05.1010.b)
+SPECIFICHE TECNICHE: per quantità di calcestruzzo [m³] > 30. criteri di misurazione per metro cubo pompato di calcestruzzo.
+RP2 Vibratore per calcestruzzo; diametro testa [mm] = 45; potenza [kW] = 1; peso [kg] = 14. Da conteggiare a parte: spese di esercizio (RP.01.00.00.1040.a)""" ;
+  ci:descriptionGeneral """OPERA: Struttura di conglomerato cementizio; funzione: portante; impiego: pilastri | travi | corree | solette | murature vani scala-ascensori; spessore [cm] ≥ 17 | diametro aggregati (Ø) [mm] ≤ 32; resistenza a compressione [classe] = C28/35 | esposizione [classe] =  XC1/XC2 | consistenza [classe] = S4.
+LAVORO: Getto con pompa. Incluso: vibratura. Escluso: casseri; ferro; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianto di betonaggio con contenuto di materiale riciclato pari ad almeno [%] ≥ 5 sul peso del prodotto. Quantità di calcestruzzo gettato [m³] > 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.""" ;
+  ci:hasPart <http://example.org/casestudy/costitems#Struttura_OC.EEA.Pa10.E0000.J0001.0265.f> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  ci:prefix "LOM252." ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:unitPrice 201.99 ;
+.
+<http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.i>
+  rdf:type ci:CostItem ;
+  rdf:type ci:ProductionResult ;
+  ci:code "OC.EEA.Pa10.E0000.J0001.0265.i" ;
+  ci:descriptionDetail """OP1 Struttura di conglomerato cementizio; funzione: portante; impiego: pilastri | travi | corree | solette | murature vani scala-ascensori; spessore [cm] ≥ 17 | diametro aggregati (Ø) [mm] ≤ 32; resistenza a compressione [classe] = C30/37 | esposizione [classe] =  XC1/XC2 | consistenza [classe] = S4.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianto di betonaggio con contenuto di materiale riciclato pari ad almeno [%] ≥ 5 sul peso del prodotto.
+RM2 Impasto preconfezionato di conglomerato cementizio; geometria: sfuso; impiego: strutture; fornitura: autobetoniera; classe di consistenza [classe] = S4 | classe di resistenza [classe] = C30/37 | classe di esposizione [classe] = XC1/XC2. Componenti: legante generico, aggregato generico, legante riciclato
+SPECIFICHE TECNICHE: confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32
+LV1 Getto con pompa. Incluso: vibratura. Escluso: casseri; ferro; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: quantità di calcestruzzo gettato [m³] > 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.
+RP2 Pompa autocarrata. Da conteggiare a parte: spese di esercizio (RP.00.30.05.1010.b)
+SPECIFICHE TECNICHE: per quantità di calcestruzzo [m³] > 30. criteri di misurazione per metro cubo pompato di calcestruzzo.
+RP2 Vibratore per calcestruzzo; diametro testa [mm] = 45; potenza [kW] = 1; peso [kg] = 14. Da conteggiare a parte: spese di esercizio (RP.01.00.00.1040.a)""" ;
+  ci:descriptionGeneral """OPERA: Struttura di conglomerato cementizio; funzione: portante; impiego: pilastri | travi | corree | solette | murature vani scala-ascensori; spessore [cm] ≥ 17 | diametro aggregati (Ø) [mm] ≤ 32; resistenza a compressione [classe] = C30/37 | esposizione [classe] =  XC1/XC2 | consistenza [classe] = S4.
+LAVORO: Getto con pompa. Incluso: vibratura. Escluso: casseri; ferro; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianto di betonaggio con contenuto di materiale riciclato pari ad almeno [%] ≥ 5 sul peso del prodotto. Quantità di calcestruzzo gettato [m³] > 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.""" ;
+  ci:hasPart <http://example.org/casestudy/costitems#Struttura_OC.EEA.Pa10.E0000.J0001.0265.i> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  ci:prefix "LOM252." ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:unitPrice 211.82 ;
+.
+<http://example.org/casestudy/costitems#Struttura_OC.EEA.Pa10.E0000.J0001.0265.f>
+  rdf:type ci:ConstructionComponent ;
+  rdfs:label "Struttura_OC.EEA.Pa10.E0000.J0001.0265.f" ;
+  ci:code "OC.EEA.Pa10.E0000.J0001.0265.f" ;
+  ci:descriptionDetail """OP1 Struttura di conglomerato cementizio; funzione: portante; impiego: pilastri | travi | corree | solette | murature vani scala-ascensori; spessore [cm] ≥ 17 | diametro aggregati (Ø) [mm] ≤ 32; resistenza a compressione [classe] = C28/35 | esposizione [classe] =  XC1/XC2 | consistenza [classe] = S4.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianto di betonaggio con contenuto di materiale riciclato pari ad almeno [%] ≥ 5 sul peso del prodotto.
+RM2 Impasto preconfezionato di conglomerato cementizio; geometria: sfuso; impiego: strutture; fornitura: autobetoniera; classe di consistenza [classe] = S4 | classe di resistenza [classe] = C28/35 | classe di esposizione [classe] = XC1/XC2. Componenti: legante generico, aggregato generico, legante riciclato
+SPECIFICHE TECNICHE: confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32
+LV1 Getto con pompa. Incluso: vibratura. Escluso: casseri; ferro; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: quantità di calcestruzzo gettato [m³] > 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.
+RP2 Pompa autocarrata. Da conteggiare a parte: spese di esercizio (RP.00.30.05.1010.b)
+SPECIFICHE TECNICHE: per quantità di calcestruzzo [m³] > 30. criteri di misurazione per metro cubo pompato di calcestruzzo.
+RP2 Vibratore per calcestruzzo; diametro testa [mm] = 45; potenza [kW] = 1; peso [kg] = 14. Da conteggiare a parte: spese di esercizio (RP.01.00.00.1040.a)""" ;
+  ci:descriptionGeneral """OPERA: Struttura di conglomerato cementizio; impiego: pilastri|travi|corree|solette|murature vani scala-ascensori; spessore ≥17 cm; diametro aggregati ≤32 mm; resistenza = C28/35; esposizione = XC1/XC2; consistenza S4.
+LAVORO: Getto con pompa. Incluso: vibrazione. Escluso: casseri; ferro; installazione pompa autocarrata.
+SPECIFICHE TECNICHE: conglomerato ordinario confezionato in impianto con contenuto di materiale riciclato ≥ 5%.""" ;
+  ci:hasActivity <http://example.org/casestudy/costitems#Getto_LV.Pa10.E0000.0250.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  ci:hasWork <http://example.org/casestudy/costitems#Struttura_OP.E0000.J0001.0265.f> ;
+  ci:partOf <http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.f> ;
+  cterm:hasCategory cterm:Edifici ;
+  cterm:hasFamily cterm:Edilizia ;
+  cterm:hasMaterial cterm:ConglomeratoCementizio ;
+  cterm:hasObject cterm:Residenze ;
+.
+<http://example.org/casestudy/costitems#Struttura_OC.EEA.Pa10.E0000.J0001.0265.i>
+  rdf:type ci:ConstructionComponent ;
+  rdfs:label "Struttura_OC.EEA.Pa10.E0000.J0001.0265.i" ;
+  ci:code "OC.EEA.Pa10.E0000.J0001.0265.i" ;
+  ci:descriptionDetail """OP1 Struttura di conglomerato cementizio; funzione: portante; impiego: pilastri | travi | corree | solette | murature vani scala-ascensori; spessore [cm] ≥ 17 | diametro aggregati (Ø) [mm] ≤ 32; resistenza a compressione [classe] = C30/37 | esposizione [classe] =  XC1/XC2 | consistenza [classe] = S4.
+SPECIFICHE TECNICHE: conglomerato cementizio ordinario confezionato in impianto di betonaggio con contenuto di materiale riciclato pari ad almeno [%] ≥ 5 sul peso del prodotto.
+RM2 Impasto preconfezionato di conglomerato cementizio; geometria: sfuso; impiego: strutture; fornitura: autobetoniera; classe di consistenza [classe] = S4 | classe di resistenza [classe] = C30/37 | classe di esposizione [classe] = XC1/XC2. Componenti: legante generico, aggregato generico, legante riciclato
+SPECIFICHE TECNICHE: confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32
+LV1 Getto con pompa. Incluso: vibratura. Escluso: casseri; ferro; installazione della pompa autocarrata.
+SPECIFICHE TECNICHE: quantità di calcestruzzo gettato [m³] > 30; consultare le voci LP.EEA.a01.A0500.Za000.0000.b e LP.EEA.a01.A0500.Za000.0000.a per l'installazione della pompa autocarrata.
+RP2 Pompa autocarrata. Da conteggiare a parte: spese di esercizio (RP.00.30.05.1010.b)
+SPECIFICHE TECNICHE: per quantità di calcestruzzo [m³] > 30. criteri di misurazione per metro cubo pompato di calcestruzzo.
+RP2 Vibratore per calcestruzzo; diametro testa [mm] = 45; potenza [kW] = 1; peso [kg] = 14. Da conteggiare a parte: spese di esercizio (RP.01.00.00.1040.a)""" ;
+  ci:descriptionGeneral """OPERA: Struttura di conglomerato cementizio; impiego: pilastri|travi|corree|solette|murature vani scala-ascensori; spessore ≥17 cm; diametro aggregati ≤32 mm; resistenza = C30/37; esposizione = XC1/XC2; consistenza S4.
+LAVORO: Getto con pompa. Incluso: vibrazione. Escluso: casseri; ferro; installazione pompa autocarrata.
+SPECIFICHE TECNICHE: conglomerato ordinario confezionato in impianto; contenuto materiale riciclato ≥5%.""" ;
+  ci:hasActivity <http://example.org/casestudy/costitems#Getto_LV.Pa10.E0000.0250.-> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  ci:hasWork <http://example.org/casestudy/costitems#Struttura_OP.E0000.J0001.0265.i> ;
+  ci:partOf <http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.i> ;
+  cterm:hasCategory cterm:Edifici ;
+  cterm:hasFamily cterm:Edilizia ;
+  cterm:hasMaterial cterm:ConglomeratoCementizio ;
+  cterm:hasObject cterm:Residenze ;
+.
+<http://example.org/casestudy/costitems#Struttura_OP.E0000.J0001.0265.f>
+  rdf:type ci:WorkOfConstructionComponent ;
+  rdfs:label "Struttura_OP.E0000.J0001.0265.f" ;
+  ci:code "OP.E0000.J0001.0265.f" ;
+  ci:descriptionDetail """RM1 Impasto preconfezionato di conglomerato cementizio; classe consistenza S4; classe resistenza C28/35; contenuto materiale riciclato >= 5%.
+SPECIFICHE TECNICHE: confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32.""" ;
+  ci:descriptionGeneral """Struttura di conglomerato cementizio; funzione: portante; spessore [cm] >= 17; diametro aggregati [mm] <= 32; resistenza a compressione [classe] = C28/35; esposizione [classe] = XC1/XC2; consistenza [classe] = S4.
+LAVORO: Getto con pompa. Incluso: vibrazione. Escluso: casseri; ferro; installazione pompa autocarrata.""" ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#ImpastoPreconfezionato_RM.00.10.40.J0001.0005.f_CAM> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:workOf <http://example.org/casestudy/costitems#Struttura_OC.EEA.Pa10.E0000.J0001.0265.f> ;
+  cterm:hasCategory cterm:SistemaStrutturale ;
+  cterm:hasFamily cterm:IngegneriaStrutturale ;
+  cterm:hasFunction cterm:Portante ;
+  cterm:hasMaterial cterm:ConglomeratoCementizio ;
+  cterm:hasObject cterm:Struttura ;
+.
+<http://example.org/casestudy/costitems#Struttura_OP.E0000.J0001.0265.i>
+  rdf:type ci:WorkOfConstructionComponent ;
+  rdfs:label "Struttura_OP.E0000.J0001.0265.i" ;
+  ci:code "OP.E0000.J0001.0265.i" ;
+  ci:descriptionDetail """RM1 Impasto preconfezionato di conglomerato cementizio; geometria: sfuso; impiego: strutture; classe consistenza S4; classe resistenza C30/37; contenuto materiale riciclato >= 5%.
+SPECIFICHE TECNICHE: confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32.""" ;
+  ci:descriptionGeneral """Struttura di conglomerato cementizio; funzione: portante; spessore [cm] >= 17; diametro aggregati [mm] <= 32; resistenza a compressione [classe] = C30/37; esposizione [classe] = XC1/XC2; consistenza [classe] = S4.
+LAVORO: Getto con pompa. Incluso: vibrazione. Escluso: casseri; ferro; installazione pompa autocarrata.""" ;
+  ci:hasSubComponent <http://example.org/casestudy/costitems#ImpastoPreconfezionato_RM.00.10.40.J0001.0005.g_CAM> ;
+  ci:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  ci:quantityUnitOfMeasure 1 ;
+  ci:workOf <http://example.org/casestudy/costitems#Struttura_OC.EEA.Pa10.E0000.J0001.0265.i> ;
+  cterm:hasCategory cterm:SistemaStrutturale ;
+  cterm:hasFamily cterm:IngegneriaStrutturale ;
+  cterm:hasFunction cterm:Portante ;
+  cterm:hasMaterial cterm:ConglomeratoCementizio ;
+  cterm:hasObject cterm:Struttura ;
+.
+<http://example.org/casestudy/costitems#Rete_RM.30.10.25.Sb017.0000.-_CAM>
+  rdf:type cr:MaterialResource ;
+  rdfs:label "Rete_RM.30.10.25.Sb017.0000.-_CAM" ;
+  cr:cam "true"^^xsd:boolean ;
+  cr:code "RM.30.10.25.Sb017.0000.-_CAM" ;
+  cr:descriptionGeneral """Rete elettrosaldata di lega ferrosa acciaio B450C; geometria: nervata; funzione: strutturale | armatura; impiego: strutture in conglomerato cementizio armato.""" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/KiloGM> ;
+  cr:quantityUnitOfMeasure 100 ;
+  cr:techSpecs "nd" ;
+  cterm:hasCategory cterm:Prodotti ;
+  cterm:hasFamily cterm:ArmatureERinforzi ;
+  cterm:hasMaterial cterm:LegaFerrosaAcciaioB450C ;
+  cterm:hasObject cterm:Rete ;
+  cterm:hasType cterm:Elettrosaldata ;
+  cterm:hasGeometry cterm:Nervata ;
+  cterm:hasFunction cterm:Strutturale ;
+  cterm:hasFunction cterm:Armatura ;
+  cterm:hasUse cterm:StruttureInConglomeratoCementizioArmato ;
+.
+
+<http://example.org/casestudy/costitems#ImpastoPreconfezionato_RM.00.10.40.J0001.0015.b_CAM>
+  rdf:type cr:MaterialResource ;
+  rdfs:label "ImpastoPreconfezionato_RM.00.10.40.J0001.0015.b_CAM" ;
+  cr:cam "true"^^xsd:boolean ;
+  cr:code "RM.00.10.40.J0001.0015.b_CAM" ;
+  cr:descriptionGeneral """Impasto preconfezionato di conglomerato cementizio; geometria: sfuso | semifluido; impiego: strutture; fornitura: autobetoniera; classe di consistenza [classe] = S3 | classe di resistenza [classe] = C25/30. Componenti: legante idraulico, aggregato, legante idraulico riciclato.
+SPECIFICHE TECNICHE: test slump [mm] = 100 - 150; diametro massimo aggregati [mm] = 30.""" ;
+  cr:descriptionDetail """RM1 Legante idraulico di cemento generico; resistenza a compressione [classe] = 42.5.
+RM1 Aggregato generico di materiale generico; diametro massimo (Dmax) [mm] = 30.
+RM1 Legante idraulico riciclato di cemento generico; resistenza a compressione [classe] = 42.5.""" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cr:hasSubComponent <http://example.org/casestudy/costitems#RisorsaMateriale_RM.00.10.10.G0000.0000.a> ;
+  cr:hasSubComponent <http://example.org/casestudy/costitems#RisorsaMateriale_RM.00.10.10.G0000.0250.a> ;
+  cr:hasSubComponent <http://example.org/casestudy/costitems#RisorsaMateriale_RM.00.10.05.Za000.1005.c> ;
+  cr:techSpecs "test slump [mm] = 100 - 150; diametro massimo aggregati [mm] = 30" ;
+  cterm:hasCategory cterm:Prodotti ;
+  cterm:hasFamily cterm:Impasti ;
+  cterm:hasMaterial cterm:ConglomeratoCementizio ;
+  cterm:hasObject cterm:ImpastoPreconfezionato ;
+  cterm:hasGeometry cterm:Sfuso ;
+  cterm:hasGeometry cterm:Semifluido ;
+  cterm:hasUse cterm:Strutture ;
+  # cterm:hasSupply cterm:Autobetoniera ;
+  # cterm:hasPerformance cterm:Consistenza_S3 ;
+  # cterm:hasPerformance cterm:Resistenza_C25_30 ;
+.
+
+<http://example.org/casestudy/costitems#ImpastoPreconfezionato_RM.00.10.40.J0001.0005.c_CAM>
+  rdf:type cr:MaterialResource ;
+  rdfs:label "ImpastoPreconfezionato_RM.00.10.40.J0001.0005.c_CAM" ;
+  cr:cam "true"^^xsd:boolean ;
+  cr:code "RM.00.10.40.J0001.0005.c_CAM" ;
+  cr:descriptionGeneral """Impasto preconfezionato di conglomerato cementizio; geometria: sfuso; impiego: strutture; fornitura: autobetoniera; classe di consistenza [classe] = S4 | classe di resistenza [classe] = C16/20 | classe di esposizione [classe] = X0. Componenti: legante generico, aggregato generico, legante riciclato.
+SPECIFICHE TECNICHE: confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32.""" ;
+  cr:descriptionDetail """RM1 Legante generico di materiale generico.
+RM1 Aggregato generico di materiale generico; diametro massimo (Dmax) [mm] = 32.
+RM1 Legante riciclato di cemento generico.""" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cr:hasSubComponent <http://example.org/casestudy/costitems#RisorsaMateriale_RM.00.10.10.Za000.0500.-> ;
+  cr:hasSubComponent <http://example.org/casestudy/costitems#RisorsaMateriale_RM.00.10.10.G0000.0750.-> ;
+  cr:hasSubComponent <http://example.org/casestudy/costitems#RisorsaMateriale_RM.00.10.05.Za000.0000.a> ;
+  cr:techSpecs "confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32" ;
+  cterm:hasCategory cterm:Prodotti ;
+  cterm:hasFamily cterm:Impasti ;
+  cterm:hasMaterial cterm:ConglomeratoCementizio ;
+  cterm:hasObject cterm:ImpastoPreconfezionato ;
+  cterm:hasGeometry cterm:Sfuso ;
+  cterm:hasUse cterm:Strutture ;
+  # cterm:hasSupply cterm:Autobetoniera ;
+  # cterm:hasPerformance cterm:Consistenza_S4 ;
+  # cterm:hasPerformance cterm:Resistenza_C16_20 ;
+  # cterm:hasPerformance cterm:Esposizione_X0 ;
+.
+
+<http://example.org/casestudy/costitems#ImpastoPreconfezionato_RM.00.10.40.J0001.0005.f_CAM>
+  rdf:type cr:MaterialResource ;
+  rdfs:label "ImpastoPreconfezionato_RM.00.10.40.J0001.0005.f_CAM" ;
+  cr:cam "true"^^xsd:boolean ;
+  cr:code "RM.00.10.40.J0001.0005.f_CAM" ;
+  cr:descriptionGeneral """Impasto preconfezionato di conglomerato cementizio; geometria: sfuso; impiego: strutture; fornitura: autobetoniera; classe di consistenza [classe] = S4 | classe di resistenza [classe] = C28/35 | classe di esposizione [classe] = XC1/XC2. Componenti: legante generico, aggregato generico, legante riciclato.
+SPECIFICHE TECNICHE: confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32.""" ;
+  cr:descriptionDetail """RM1 Legante generico di materiale generico.
+RM1 Aggregato generico di materiale generico; diametro massimo (Dmax) [mm] = 32.
+RM1 Legante riciclato di cemento generico.""" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cr:hasSubComponent <http://example.org/casestudy/costitems#RisorsaMateriale_RM.00.10.10.Za000.0500.-> ;
+  cr:hasSubComponent <http://example.org/casestudy/costitems#RisorsaMateriale_RM.00.10.10.G0000.0750.-> ;
+  cr:hasSubComponent <http://example.org/casestudy/costitems#RisorsaMateriale_RM.00.10.05.Za000.0000.a> ;
+  cr:techSpecs "confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32" ;
+  cterm:hasCategory cterm:Prodotti ;
+  cterm:hasFamily cterm:Impasti ;
+  cterm:hasMaterial cterm:ConglomeratoCementizio ;
+  cterm:hasObject cterm:ImpastoPreconfezionato ;
+  cterm:hasGeometry cterm:Sfuso ;
+  cterm:hasUse cterm:Strutture ;
+  # cterm:hasSupply cterm:Autobetoniera ;
+  # cterm:hasPerformance cterm:Consistenza_S4 ;
+  # cterm:hasPerformance cterm:Resistenza_C28_35 ;
+  # cterm:hasPerformance cterm:Esposizione_XC1_XC2 ;
+.
+
+<http://example.org/casestudy/costitems#ImpastoPreconfezionato_RM.00.10.40.J0001.0005.g_CAM>
+  rdf:type cr:MaterialResource ;
+  rdfs:label "ImpastoPreconfezionato_RM.00.10.40.J0001.0005.g_CAM" ;
+  cr:cam "true"^^xsd:boolean ;
+  cr:code "RM.00.10.40.J0001.0005.g_CAM" ;
+  cr:descriptionGeneral """Impasto preconfezionato di conglomerato cementizio; geometria: sfuso; impiego: strutture; fornitura: autobetoniera; classe di consistenza [classe] = S4 | classe di resistenza [classe] = C30/37 | classe di esposizione [classe] = XC1/XC2. Componenti: legante generico, aggregato generico, legante riciclato.
+SPECIFICHE TECNICHE: confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32.""" ;
+  cr:descriptionDetail """RM1 Legante generico di materiale generico.
+RM1 Aggregato generico di materiale generico; diametro massimo (Dmax) [mm] = 32.
+RM1 Legante riciclato di cemento generico.""" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cr:hasSubComponent <http://example.org/casestudy/costitems#RisorsaMateriale_RM.00.10.10.Za000.0500.-> ;
+  cr:hasSubComponent <http://example.org/casestudy/costitems#RisorsaMateriale_RM.00.10.10.G0000.0750.-> ;
+  cr:hasSubComponent <http://example.org/casestudy/costitems#RisorsaMateriale_RM.00.10.05.Za000.0000.a> ;
+  cr:techSpecs "confezionato in impianto di betonaggio; diametro massimo aggregati [mm] = 32" ;
+  cterm:hasCategory cterm:Prodotti ;
+  cterm:hasFamily cterm:Impasti ;
+  cterm:hasMaterial cterm:ConglomeratoCementizio ;
+  cterm:hasObject cterm:ImpastoPreconfezionato ;
+  cterm:hasGeometry cterm:Sfuso ;
+  cterm:hasUse cterm:Strutture ;
+  # cterm:hasSupply cterm:Autobetoniera ;
+  # cterm:hasPerformance cterm:Consistenza_S4 ;
+  # cterm:hasPerformance cterm:Resistenza_C30_37 ;
+  # cterm:hasPerformance cterm:Esposizione_XC1_XC2 ;
+.
+<http://example.org/casestudy/costitems#Pompa_RP.00.30.05.0010.b>
+  rdf:type cr:EquipmentResource ;
+  cr:code "RP.00.30.05.0010.b" ;
+  cr:descriptionGeneral """Pompa autocarrata
+  SPECIFICHE TECNICHE: per quantità di calcestruzzo [m³] > 30; criterio di misurazione: per metro cubo pompato di calcestruzzo""" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/M3> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cr:techSpecs "per quantità di calcestruzzo [m³] > 30" ;
+  cterm:hasCategory cterm:MovimentazioneMeccanizzata ;
+  cterm:hasFamily cterm:Movimentazioni ;
+  cterm:hasObject cterm:PompaAutocarrata ;
+.
+<http://example.org/casestudy/costitems#Vibratoree_RP.01.00.00.0040.a>
+  rdf:type cr:EquipmentResource ;
+  cr:accessory "false"^^xsd:boolean ;
+  cr:code "RP.01.00.00.0040.a" ;
+  cr:descriptionGeneral "Vibratore per calcestruzzo; diametro testa [mm] = 45; potenza [kW] = 1; peso [kg] = 14" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/HR> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cterm:hasCategory cterm:Miscelazione ;
+  cterm:hasDimensionParameter casestudy:DimensionParameter_2 ;
+  cterm:hasFamily cterm:Semi-Lavorati ;
+  cterm:hasObject cterm:VibratorePerCalcestruzzo ;
+  # cterm:hasPerformanceParameter casestudy:PerformanceParameter_6 ;
+  # cterm:hasPhysicalParameter casestudy:PhysicalParameter_1 ;
+.
+<http://example.org/casestudy/costitems#Cassaforma_RT.00.00.30.0020.b>
+  rdf:type cr:EquipmentResource ;
+  cr:code "RT.00.00.30.0020.b" ;
+  cr:descriptionGeneral """Cassaforma componibile di lega ferrosa acciaio generico; impiego: fondazioni continue. Incluso: ogni elemento necessario al suo completamento (es.: accessori di collegamento, di sollevamento, disarmande, chiodi), componenti a perdere
+SPECIFICHE TECNICHE: criteri di misurazione valutato a superficie effettiva bagnata dal getto.""" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/M2> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cr:techSpecs "criteri di misurazione valutato a superficie effettiva bagnata dal getto." ;
+  cterm:hasCategory cterm:ElementiProvvisionali ;
+  cterm:hasFamily cterm:Apprestamenti ;
+  cterm:hasObject cterm:Cassaforma ;
+.
+<http://example.org/casestudy/costitems#Cassaforma_RT.00.00.30.0020.d>
+  rdf:type cr:EquipmentResource ;
+  cr:code "RT.00.00.30.0020.d" ;
+  cr:descriptionGeneral """Cassaforma componibile di lega ferrosa acciaio generico; impiego: pareti per vani scala | pareti per vani ascensori; altezza [m] ≤ 3,50; pressione [kN/m²] ≤ 80. Incluso: puntelli di stabilizzazione, ogni elemento necessario al suo completamento (es.: accessori di collegamento, di sollevamento, disarmande, chiodi), componenti a perdere 
+  SPECIFICHE TECNICHE: criteri di misurazione valutato a superficie effettiva bagnata dal getto.""" ;
+  cr:hasUnit <http://qudt.org/vocab/unit/M2> ;
+  cr:quantityUnitOfMeasure 1 ;
+  cr:techSpecs "criteri di misurazione valutato a superficie effettiva bagnata dal getto." ;
+  cterm:hasCategory cterm:ElementiProvvisionali ;
+  cterm:hasFamily cterm:Apprestamenti ;
+  cterm:hasObject cterm:Cassaforma ;
+.

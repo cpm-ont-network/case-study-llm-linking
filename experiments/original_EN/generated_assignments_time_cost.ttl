@@ -1,0 +1,516 @@
+@prefix cr: <https://w3id.org/cr#> .
+@prefix min: <http://example.org/min-linking#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org/assignment/fb3664e5-8218-466e-bb56-38f7ca1a1861> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(FONDAZIONI)_E49450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+    min:confidence "0.5349"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[118 119   4]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T13:51:17.143059"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"armatura\" (reinforcement) matches Cost Item activity \"posa\" (installation) of reinforcement bars in concrete structures. Both refer to the same building element \"fondazioni\" (foundations) and the execution context is coherent.  \nMissing Information: None" .
+
+<http://example.org/assignment/526e534a-b327-4a87-8045-79acb9344961> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(FONDAZIONI)_E49450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-> ;
+    min:confidence "0.5242"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[118   4   8]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T13:51:18.423762"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"armatura\" (reinforcement) matches the Cost Item activity derived from OPERA (\"armatura, rete elettrosaldata di lega ferrosa acciaio B450C\") + LAVORO (\"posa\" - placement), and both refer to the same building element \"fondazioni\" (foundations).  \nMissing Information: None" .
+
+<http://example.org/assignment/e9f00306-da4f-44fe-a188-ef942e45a05c> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_3245170D-BF0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+    min:confidence "0.597"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[123   4   8]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T13:57:50.150227"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"armatura\" (reinforcement) matches the Cost Item activity derived from OPERA (\"armatura, barre nervate di lega ferrosa acciaio B450C\") + LAVORO (\"posa\" including cutting, splicing, and ties). Both refer to reinforcement work on structural elements (walls and columns).  \nMissing Information: None" .
+
+<http://example.org/assignment/d7d92d5e-4416-4dbf-926d-d96a2274846f> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_3245170D-BF0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-> ;
+    min:confidence "0.5869"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[  4 123   8]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T13:57:51.884387"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"armatura\" (reinforcement) matches the Cost Item activity derived from OPERA (\"armatura, rete elettrosaldata di lega ferrosa acciaio B450C\") + LAVORO (\"posa\" including cutting, splicing, and stirrups). Both refer to reinforcement work on structural concrete elements (walls and columns).  \nMissing Information: None" .
+
+<http://example.org/assignment/219b9d2f-dc28-462a-9341-6854af4173b1> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+    min:confidence "0.5948"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[  4   8 123]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:04:27.346922"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"armatura\" (reinforcement) matches Cost Item activity \"posa\" (installation) of reinforcement bars in concrete structures, and both refer to the same building element \"pareti, pilastri\" (walls, columns).  \nMissing Information: None" .
+
+<http://example.org/assignment/98a3e589-59ca-4365-8e41-53b1fee0c1e2> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_E99450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-> ;
+    min:confidence "0.594"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[  4   8 123]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:04:28.206659"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity is \"armatura\" (reinforcement) and Cost Item activity derived from OPERA + LAVORO is \"posa di armatura\" (installation of reinforcement), both describe the same construction activity on the same building element (pareti, pilastri / strutture in conglomerato cementizio armato).  \nMissing Information: None" .
+
+<http://example.org/assignment/ef3dd6dd-95f2-4d3c-9a80-2e029ab89401> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+    min:confidence "0.6081"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[123   4   8]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:10:41.198865"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity is \"armatura\" (reinforcement) for \"pareti, pilastri\" (walls, columns); Cost Item activity derived from OPERA + LAVORO is \"posa di armatura\" (installation of reinforcement) for \"strutture in conglomerato cementizio armato\" (reinforced concrete structures), which is consistent. Both refer to the same building element type and compatible reinforcement activity.  \nMissing Information: None" .
+
+<http://example.org/assignment/5a4cdee9-74a1-4321-b479-6699f2d1c28d> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_F19450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-> ;
+    min:confidence "0.6044"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[  4 123   8]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:10:42.546521"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"armatura\" (reinforcement) matches the Cost Item activity derived from OPERA (\"armatura, rete elettrosaldata di lega ferrosa acciaio B450C\") + LAVORO (\"posa\" including cutting, splicing, and ties). Both refer to reinforcement work on structural concrete elements (walls and columns), with consistent building element context.  \nMissing Information: None" .
+
+<http://example.org/assignment/9ee1cb39-5490-4025-9a0c-3b6460122124> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+    min:confidence "0.6088"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[123   4   8]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:16:13.632469"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity is \"armatura\" (reinforcement) for \"pareti, pilastri\" (walls, columns); Cost Item activity derived from OPERA + LAVORO is \"posa di armatura\" (installation of reinforcement) for \"strutture in conglomerato cementizio armato\" (reinforced concrete structures), which is consistent. Both refer to the same building element type and the same construction activity.  \nMissing Information: None" .
+
+<http://example.org/assignment/0adf256b-0185-4e6c-99b6-f4c3177086c9> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_FB9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-> ;
+    min:confidence "0.6055"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[  4 123   8]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:16:14.339661"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"armatura\" (reinforcement) matches the Cost Item activity derived from OPERA (\"armatura, rete elettrosaldata di lega ferrosa acciaio B450C\") + LAVORO (\"posa\" including cutting, splicing, and stirrups). Both refer to reinforcement work on structural concrete elements (walls and columns).  \nMissing Information: None" .
+
+<http://example.org/assignment/0e51b1f7-22ca-417f-b40e-4ebe6cdf0a54> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_019550C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+    min:confidence "0.5788"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[123 120   4]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:21:53.912156"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity is \"armatura\" (reinforcement) and Cost Item activity derived from OPERA + LAVORO is \"posa di armatura\" (installation of reinforcement), both describe the same construction activity on the same building element \"solette\" (slabs).  \nMissing Information: None" .
+
+<http://example.org/assignment/3683adba-0263-4311-abef-ce296c0e4fee> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_019550C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-> ;
+    min:confidence "0.5731"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[  4   8 123]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:21:54.811258"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"armatura\" (reinforcement) matches the Cost Item activity derived from OPERA (\"armatura, rete elettrosaldata di lega ferrosa acciaio B450C\") + LAVORO (\"posa\" including cutting, splicing, and ties). Both refer to reinforcement work on slabs (solette).  \nMissing Information: None" .
+
+<http://example.org/assignment/600ed9a4-c73c-4ff3-abe6-1d70a518710c> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_E910231D-BF0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+    min:confidence "0.5633"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[123 120   4]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:25:56.685106"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity is \"armatura\" (reinforcement) and Cost Item activity derived from OPERA + LAVORO is \"posa di armatura\" (installation of reinforcement), both describe the same construction activity on the same building element \"solette\" (slabs).  \nMissing Information: None" .
+
+<http://example.org/assignment/e87b6394-a19a-4503-8573-477f89441cfe> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_E910231D-BF0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-> ;
+    min:confidence "0.5517"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[  4   8 123]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:25:57.126194"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"armatura\" (reinforcement) matches the Cost Item activity derived from OPERA (\"armatura, rete elettrosaldata di lega ferrosa acciaio B450C\") + LAVORO (\"posa\" including cutting, splicing, and tying). Both refer to the same building element \"solette\" (slabs).  \nMissing Information: None" .
+
+<http://example.org/assignment/864cb820-fff8-48d2-b6d3-7b154a24d18b> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_F79450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+    min:confidence "0.5832"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[123 120   4]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:29:09.850825"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"armatura\" (reinforcement) matches the Cost Item activity derived from OPERA (\"armatura, barre nervate di lega ferrosa acciaio B450C\") + LAVORO (\"posa\" - placement), and both refer to the same building element \"solette\" (slabs).  \nMissing Information: None" .
+
+<http://example.org/assignment/d24173fd-6e57-4388-b4b3-e4d8b02eb0b1> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_F79450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-> ;
+    min:confidence "0.5775"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[  4   8 123]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:29:10.463793"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity is \"armatura\" (reinforcement) and Cost Item activity derived from OPERA + LAVORO is \"posa di armatura\" (installation of reinforcement), both describe the same construction activity on the same building element \"solette\" (slabs).  \nMissing Information: None" .
+
+<http://example.org/assignment/494c2d00-b953-49c9-8e78-51c02587d671> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE,TRAVI)_EE9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0000.-> ;
+    min:confidence "0.5652"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[  4   8 123]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:32:16.074073"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity is \"armatura\" (reinforcement) and Cost Item activity derived from OPERA + LAVORO is \"posa di armatura\" (installation of reinforcement), both describe the same construction activity. Both refer to the same building element \"solette, travi\" (slabs, beams) and the context is coherent.  \nMissing Information: None" .
+
+<http://example.org/assignment/a2b9bd9f-afa8-45ae-a5dd-1feed8ce7575> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE,TRAVI)_EE9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Armatura_LOM252.OC.EEA.Pa02.E9700.Sb017.0250.-> ;
+    min:confidence "0.5616"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[  4   8 123]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:32:16.630253"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"armatura\" (reinforcement) matches the Cost Item activity derived from OPERA (\"armatura, rete elettrosaldata di lega ferrosa acciaio B450C\") and LAVORO (\"posa\" including installation, cutting, and binding). Both refer to the same building element \"solette, travi\" (slabs, beams) in the context of reinforced concrete structures.  \nMissing Information: None" .
+
+<http://example.org/assignment/be835657-6e66-4bfd-8019-71db151e7442> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(FONDAZIONI)_E59450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0000.-> ;
+    min:confidence "0.608"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[118 119 109]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:35:46.934187"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"casseratura\" (formwork assembly) matches the Cost Item activity derived from OPERA (\"cassaforma, componibile di lega ferrosa acciaio generico\") + LAVORO (\"assemblaggio\"). Both refer to the same building element \"fondazioni\" (foundations).  \nMissing Information: None" .
+
+<http://example.org/assignment/490c5975-7167-40cd-a1a6-fd06867c69aa> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_3445170D-BF0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0020.-> ;
+    min:confidence "0.648"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[123 122 120]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:38:49.467675"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"casseratura\" (formwork) matches the Cost Item activity derived from OPERA (\"cassaforma\") + LAVORO (\"assemblaggio\"). Both refer to the same building element \"pareti\" (walls).  \nMissing Information: None" .
+
+<http://example.org/assignment/f2921cd9-eb64-487d-ae4f-799c02b428a0> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_3445170D-BF0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0015.-> ;
+    min:confidence "0.6451"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[123 120 121]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:38:49.959419"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"casseratura\" (formwork assembly) matches the Cost Item activity derived from OPERA (\"cassaforma, componibile di lega ferrosa acciaio generico\") + LAVORO (\"assemblaggio\"). Both refer to the same building element \"pareti\" (walls).  \nMissing Information: None" .
+
+<http://example.org/assignment/03da67da-7c3f-417d-840a-244601f063c6> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_3445170D-BF0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0025.-> ;
+    min:confidence "0.6397"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[123 120 121]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:38:50.347260"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"casseratura\" (formwork) matches the Cost Item activity derived from OPERA (\"cassaforma\") + LAVORO (\"assemblaggio\"). Both refer to the same building element \"pilastri\" (columns).  \nMissing Information: None" .
+
+<http://example.org/assignment/812c80db-369d-4286-bbb5-de1163edca01> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0015.-> ;
+    min:confidence "0.6479"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[123 120 121]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:41:39.839733"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"casseratura\" (formwork) matches the Cost Item activity derived from OPERA (\"cassaforma\") + LAVORO (\"assemblaggio\"). Both refer to the same building element \"pareti\" (walls).  \nMissing Information: None" .
+
+<http://example.org/assignment/e79b770f-3d3a-4158-b5ad-9707279a646d> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0020.-> ;
+    min:confidence "0.6451"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[123 120 122]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:41:40.332209"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"casseratura\" (formwork) matches the Cost Item activity derived from OPERA (\"cassaforma\") + LAVORO (\"assemblaggio\"). Both refer to the same building element type \"pareti\" (walls).  \nMissing Information: None" .
+
+<http://example.org/assignment/2ef0110a-1100-402b-9feb-f101742dd127> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_E89450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0025.-> ;
+    min:confidence "0.644"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[123 115 120]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:41:40.714901"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"casseratura\" (formwork) matches the Cost Item activity \"assemblaggio\" (assembly) of formwork components for columns (pilastri). Both refer to the same building element type (columns) and the execution context is coherent.  \nMissing Information: None" .
+
+<http://example.org/assignment/5236a4c6-e078-4c5f-ad81-08b663ad1e46> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0015.-> ;
+    min:confidence "0.6589"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[123 120 121]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:44:33.832079"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"casseratura\" (formwork) matches the Cost Item activity derived from OPERA (\"cassaforma\") + LAVORO (\"assemblaggio\"). Both refer to the same building element \"pareti\" (walls) in the context of vertical elevations.  \nMissing Information: None" .
+
+<http://example.org/assignment/cf19b00d-1287-41b7-9935-23e31437c6c5> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0020.-> ;
+    min:confidence "0.6558"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[123 120 122]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:44:34.333971"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"casseratura\" (formwork) matches the Cost Item activity derived from OPERA (\"cassaforma\") + LAVORO (\"assemblaggio\"). Both refer to the same building element \"pareti\" (walls) and the execution context is coherent.  \nMissing Information: None" .
+
+<http://example.org/assignment/c1392bdd-54d7-4187-9353-da74481f2624> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_F29450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0025.-> ;
+    min:confidence "0.6523"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[123 120 115]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:44:34.666947"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"casseratura\" (formwork) matches the Cost Item activity derived from OPERA (\"cassaforma\") + LAVORO (\"assemblaggio\"). Both refer to the same building element \"pilastri\" (columns).  \nMissing Information: None" .
+
+<http://example.org/assignment/beb922b4-be56-4647-99f5-9f07bfdcc746> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0015.-> ;
+    min:confidence "0.6592"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[123 120 121]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:47:24.159826"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"casseratura\" (formwork) matches the Cost Item activity derived from OPERA (\"cassaforma\") + LAVORO (\"assemblaggio\"). Both refer to the same building element \"pareti\" (walls) and the execution context is coherent.  \nMissing Information: None" .
+
+<http://example.org/assignment/6a906e7d-96cd-431a-9aab-e36fd5e4cfcf> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0020.-> ;
+    min:confidence "0.6562"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[123 120 122]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:47:24.695028"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"casseratura\" (formwork) matches the Cost Item activity derived from OPERA (\"cassaforma\") + LAVORO (\"assemblaggio\"). Both refer to the same building element \"pareti\" (walls) and the execution context is coherent.  \nMissing Information: None" .
+
+<http://example.org/assignment/24bbccec-66e4-4d2f-b40f-e7f67cdbafa3> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_FC9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0025.-> ;
+    min:confidence "0.6533"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[123 115 120]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:47:25.011827"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"casseratura\" (formwork) matches the Cost Item activity derived from OPERA (\"cassaforma\") + LAVORO (\"assemblaggio\"). Both refer to the same building element \"pilastri\" (columns).  \nMissing Information: None" .
+
+<http://example.org/assignment/3c6e52a6-5e92-4ea2-8e87-66c93f83052c> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_009550C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0050.-> ;
+    min:confidence "0.6451"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[128 129 112]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:50:25.246467"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"casseratura\" (formwork) matches the Cost Item activity derived from OPERA (\"cassaforma\") + LAVORO (\"assemblaggio\"). Both refer to the same building element \"solette\" (slabs).  \nMissing Information: None" .
+
+<http://example.org/assignment/254901c3-f955-49b6-9407-7046b9599c14> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_E710231D-BF0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0050.-> ;
+    min:confidence "0.6351"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[128 129 112]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:53:42.078539"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"casseratura\" (formwork) matches the Cost Item activity derived from OPERA (\"cassaforma di lega ferrosa acciaio generico\") + LAVORO (\"assemblaggio\"). Both refer to the same building element \"solette\" (slabs).  \nMissing Information: None" .
+
+<http://example.org/assignment/79165f31-2c31-4444-9c9d-4547be081b96> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_F69450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0050.-> ;
+    min:confidence "0.647"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[128 129 112]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T14:57:02.854718"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"casseratura\" (formwork) matches the Cost Item activity derived from OPERA (\"cassaforma\") + LAVORO (\"assemblaggio\"). Both refer to the same building element \"solette\" (slabs).  \nMissing Information: None" .
+
+<http://example.org/assignment/7c2ed738-9162-4339-b685-5be9431e038f> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE,TRAVI)_EF9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Cassaforma_LOM252.LP.EEA.Pa03.A1015.Sb001.0050.-> ;
+    min:confidence "0.6346"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[128 129 112]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:00:31.428979"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"casseratura\" (formwork) matches the Cost Item activity derived from OPERA (\"cassaforma\") + LAVORO (\"assemblaggio\"). Both refer to the same building element \"solette\" (slabs) as indicated in the TaskLabel and IMPiego section of the Cost Item.  \nMissing Information: None" .
+
+<http://example.org/assignment/eaa5f8c1-6e18-418a-b568-8b056bf67a4e> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(FONDAZIONI)_EB9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+    min:confidence "0.477"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[ 9 11 12]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:03:31.593576"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting) matches the Cost Item activity derived from OPERA (\"Fondazione di conglomerato cementizio\") + LAVORO (\"Getto con pompa\"). Both refer to concrete pouring on foundation elements.  \nMissing Information: None" .
+
+<http://example.org/assignment/b55207b0-f0f2-401e-a613-2a2f908960fd> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(MAGRONE)_DC9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.i> ;
+    min:confidence "0.461"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[51 49 50]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:06:21.237412"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting) matches the Cost Item activity derived from OPERA (\"struttura di conglomerato cementizio\" - concrete structure) and LAVORO (\"getto con pompa\" - pumping casting). Both refer to the same building element \"pilastri\" (columns) as indicated in the SuperTask and IMPiego section.  \nMissing Information: None" .
+
+<http://example.org/assignment/093f985f-5b17-4566-9a85-ab39bfb6a28e> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(MAGRONE)_DC9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+    min:confidence "0.4608"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[ 9 11 12]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:06:21.674289"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting) matches the Cost Item activity \"getto con pompa\" (casting with pump), and both refer to the same building element \"magrone\" (foundation). The context of foundation work (Fondazioni) is consistent.  \nMissing Information: None" .
+
+<http://example.org/assignment/9860457b-f666-4564-9689-39415a0de5bc> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(MAGRONE)_DC9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.f> ;
+    min:confidence "0.4594"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[51 49 50]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:06:21.965348"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting) matches the Cost Item activity derived from OPERA (\"struttura di conglomerato cementizio\" - concrete structure) and LAVORO (\"getto con pompa\" - pumping casting). Both refer to the same building element \"pilastri\" (columns) as indicated in the SuperTask and the IMPiego section.  \nMissing Information: None" .
+
+<http://example.org/assignment/c6be54f1-180a-41d9-af4d-7434ac0a5e08> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_3645170D-BF0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.i> ;
+    min:confidence "0.5383"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[51 50 49]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:09:47.359040"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting/pouring) matches the Cost Item activity derived from OPERA (\"struttura di conglomerato cementizio\" - concrete structure) and LAVORO (\"getto con pompa\" - pouring with pump). Both refer to the same building element \"pilastri\" (columns) and the execution context is coherent.  \nMissing Information: None" .
+
+<http://example.org/assignment/ac2d11ae-d564-4fc1-b3db-7c4b022bbc90> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_3645170D-BF0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.f> ;
+    min:confidence "0.5357"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[51 50 49]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:09:47.807614"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting/pouring) matches the Cost Item activity derived from OPERA (\"struttura di conglomerato cementizio portante\" - concrete structure) and LAVORO (\"getto con pompa\" - pouring with pump). Both refer to the same building element \"pilastri\" (columns) and the execution context is coherent.  \nMissing Information: None" .
+
+<http://example.org/assignment/2a73bf0f-fb10-4584-b33b-65f11d539cd3> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_3645170D-BF0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+    min:confidence "0.4986"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[ 9 11 12]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:09:48.115644"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting) matches the Cost Item activity derived from OPERA + LAVORO (\"getto con pompa\" including vibration, excluding rebar and formwork). Both refer to the same building element \"pareti, pilastri\" (walls, columns) and the execution context is coherent for concrete casting work.  \nMissing Information: None" .
+
+<http://example.org/assignment/2e64e506-fbaf-49e0-bf3d-806d60d24054> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.i> ;
+    min:confidence "0.5457"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[51 50 49]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:13:27.009020"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting) matches the Cost Item activity derived from OPERA (\"struttura di conglomerato cementizio portante\" - concrete structure) and LAVORO (\"getto con pompa\" - casting with pump). Both refer to the same building element \"pilastri\" (columns) and the execution context is coherent.  \nMissing Information: None" .
+
+<http://example.org/assignment/0cc2e03c-74d1-443a-9310-a81a6c23b01d> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.f> ;
+    min:confidence "0.544"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[51 49 50]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:13:27.392884"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting) matches the Cost Item activity derived from OPERA (\"struttura di conglomerato cementizio portante\") and LAVORO (\"getto con pompa\"). Both refer to the same building element \"pilastri\" (columns) and the execution context is coherent.  \nMissing Information: None" .
+
+<http://example.org/assignment/57cb18d7-acff-4711-ae86-18131a8cbcd6> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_EA9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+    min:confidence "0.5118"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[ 9 11 12]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:13:27.821527"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting) matches the Cost Item activity derived from OPERA + LAVORO (\"getto con pompa\" - casting with pump). Both refer to the same building element \"pareti, pilastri\" (walls, columns) and the execution context is coherent.  \nMissing Information: None" .
+
+<http://example.org/assignment/45263cba-4fa3-4170-a5f4-bc7ac97fe393> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.i> ;
+    min:confidence "0.5458"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[51 50 49]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:17:56.433669"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting/pouring) matches the Cost Item activity derived from OPERA (\"struttura di conglomerato cementizio portante\" - concrete structure) and LAVORO (\"getto con pompa\" - pouring with pump). Both refer to the same building element \"pilastri\" (columns) as indicated in the TaskLabel and IMPONGO section.  \nMissing Information: None" .
+
+<http://example.org/assignment/bcb2e9a0-2d61-4394-94ba-f12ae64b69db> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.f> ;
+    min:confidence "0.5438"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[51 50 49]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:17:57.020896"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting) matches the Cost Item activity derived from OPERA (\"struttura di conglomerato cementizio portante\" - concrete structure) and LAVORO (\"getto con pompa\" - casting with pump). Both refer to the same building element \"pilastri\" (columns) as indicated in the TaskLabel and IMPiego section.  \nMissing Information: None" .
+
+<http://example.org/assignment/ff4e3cff-5bf3-4658-a83c-3287d78a47bc> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_F39450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+    min:confidence "0.5165"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[ 9 11 12]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:17:57.471473"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting) matches the Cost Item activity derived from OPERA + LAVORO (\"getto con pompa\" including vibration, excluding rebar and formwork). Both refer to the same building element \"pareti, pilastri\" (walls, columns) and the execution context is coherent for concrete casting work.  \nMissing Information: None" .
+
+<http://example.org/assignment/3b2cb451-f919-441b-9903-e98c3dba84f7> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.i> ;
+    min:confidence "0.5448"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[51 50 49]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:21:42.181734"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting/pouring) matches the Cost Item activity derived from OPERA (\"struttura di conglomerato cementizio portante\" - concrete structure) and LAVORO (\"getto con pompa\" - pouring with pump). Both refer to the same building element \"pilastri\" (columns) as indicated in TaskLabel and IMPiego.  \nMissing Information: None" .
+
+<http://example.org/assignment/2e074200-6b8c-4dca-a6ae-87aeabd72e85> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.f> ;
+    min:confidence "0.5432"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[51 50 49]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:21:42.597047"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting/pouring) matches the Cost Item activity derived from OPERA (\"struttura di conglomerato cementizio portante\" - concrete structure) and LAVORO (\"getto con pompa\" - pouring with pump). Both refer to the same building element \"pilastri\" (columns) and the execution context is coherent.  \nMissing Information: None" .
+
+<http://example.org/assignment/353c23ef-cfaf-41b3-a5c0-5809f5c275a9> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_FD9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+    min:confidence "0.5124"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[ 9 11 12]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:21:43.045887"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting) matches the Cost Item activity \"getto con pompa\" (pump casting) for the same building element \"pareti, pilastri\" (walls, columns) with consistent context of vertical construction elevation.  \nMissing Information: None" .
+
+<http://example.org/assignment/cfc97747-c094-462d-9524-ac6dcd395dc4> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_029550C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Fondazione_LOM252.OC.EEA.Pa10.E5100.J0001.0250.b> ;
+    min:confidence "0.5038"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[ 9 11 12]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:24:48.420519"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting) matches the Cost Item activity \"getto con pompa\" (pump casting) for the element \"solette\" (slabs), with consistent execution context and technical specifications.  \nMissing Information: None" .
+
+<http://example.org/assignment/04397a1d-50c9-419b-98e0-adf4adde3617> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_EB10231D-BF0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.i> ;
+    min:confidence "0.5259"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[51 50 49]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:27:59.618594"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting) matches the Cost Item activity derived from OPERA (\"struttura di conglomerato cementizio\" - reinforced concrete structure) and LAVORO (\"getto con pompa\" - pumping casting). Both refer to the same building element \"solette\" (slabs) and the execution context is coherent.  \nMissing Information: None" .
+
+<http://example.org/assignment/a4f7a2a0-5484-4f22-8cfe-97169bedccc4> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_EB10231D-BF0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.f> ;
+    min:confidence "0.5238"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[51 50 49]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:28:00.080624"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting) matches the Cost Item activity derived from OPERA (\"struttura di conglomerato cementizio portante\" with \"impiego: solette\") and LAVORO (\"getto con pompa\"). Both refer to the same building element (solette) and the same construction activity (concrete casting).  \nMissing Information: None" .
+
+<http://example.org/assignment/e93c25c3-a94f-4bef-af74-3de3902a6f99> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_F89450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.i> ;
+    min:confidence "0.5335"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[51 50 75]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:31:10.935924"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting/pouring) matches the Cost Item activity derived from OPERA (\"struttura di conglomerato cementizio portante\" - concrete structure) and LAVORO (\"getto con pompa\" - pouring with pump). Both refer to the same building element \"solette\" (slabs).  \nMissing Information: None" .
+
+<http://example.org/assignment/5489c5e8-aa6d-41e2-af50-bc0bbab947e4> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE,TRAVI)_ED9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.i> ;
+    min:confidence "0.5324"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[51 50 49]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:34:23.477444"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting) matches the Cost Item activity derived from OPERA (\"struttura di conglomerato cementizio portante\") and LAVORO (\"getto con pompa\"). Both refer to the same building elements: \"solette, travi\" (slabs, beams) which aligns with the impiego (usage) section \"pilastri | travi | corree | solette | murature vani scala-ascensori\".  \nMissing Information: None" .
+
+<http://example.org/assignment/1e26d5a5-3683-488f-b479-6fa6751f056a> a cr:TaskToCostItemAssignment ;
+    cr:refTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE,TRAVI)_ED9450C1-BE0C-F111-A345-A059508B7099> ;
+    cr:refCostItem <http://example.org/casestudy/costitems#Struttura_LOM252.OC.EEA.Pa10.E0000.J0001.0265.f> ;
+    min:confidence "0.5317"^^xsd:decimal ;
+    min:evidenceRef "jsonl_chunks=[51 49 50]" ;
+    min:methodId "qwen3-coder-lightrag-all-MiniLM-L6-v2-sim0.1-topk3" ;
+    min:createdAt "2026-06-04T15:34:23.894805"^^xsd:dateTime ;
+    min:explanation "Reason: Task activity \"getto\" (casting) matches the Cost Item activity derived from OPERA (\"struttura di conglomerato cementizio portante\") and LAVORO (\"getto con pompa\"). Both refer to the same building elements: slabs (solette) and beams (travi).  \nMissing Information: None" .

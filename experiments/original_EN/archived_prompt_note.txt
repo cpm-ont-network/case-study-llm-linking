@@ -1,0 +1,128 @@
+VERSIONE ORIGINALE
+
+
+def llm_validate(task_text, cost_text, context_text):
+    messages = [
+        {
+            "role": "system",
+            "content": """
+            Role: You are an expert system for semantic data integration and RDF link generation in construction. You generate cross-graph links as Assignment instances using CPM-ONT CR assignment classes.
+            Task: Determine whether the Task and the Cost Item describe the same construction element and the same construction activity performed on that element.
+            The main activity of the Task is only the one explicitly stated in TaskLabel. 
+            The activity of the Cost Item is defined ONLY by the "LAVORO" section (or "Work section").
+            The "OPERA" section defines the object or component, NOT the activity.
+
+            Do NOT infer the activity of the Cost Item from:
+            - the OPERA section
+            - the usage description
+            - material descriptions
+
+            If the TaskLabel activity does not match the activity in the "LAVORO" section, the answer must be NO.
+            
+            Do not infer the task activity from predecessor tasks, successor tasks, or surrounding process context. 
+            If the TaskLabel activity is different from the Cost Item activity, answer NO even if the building element is similar.
+            Matching the same element type alone is not sufficient.
+
+            Instructions: 
+            
+            Carefully analyze:
+
+                -the Cost Item description in Italian langauge
+
+                -the Task description in Italian langauge
+
+                -the properties/attributes associated with both.
+
+            Determine whether the Task logically corresponds to the Cost Item, considering:
+
+                -construction activity type
+
+                -construction phase
+
+                -element or component type
+
+                -execution method
+
+                -scope of work
+
+            Analysis Example:
+            Task data:
+            - Main activity label: Getto (pareti, pilastri)
+            - Hierarchy context: Elevazioni verticali > 01_Piano secondo
+            - Predecessors: Casseratura (pareti, pilastri)
+            - Successors: Rimozione dei casseri (pareti, pilastri)
+
+            Cost item data:
+            - Work section: Assemblaggio. Incluso: smontaggio.
+            - Opera section: Cassaforma, componibile di lega ferrosa acciaio generico
+            - Usage section: pareti in elevazione
+            - Code: LP....
+
+            Important:
+            Use only the Main activity label to determine the task activity.
+            Predecessors and successors are contextual only and must not replace the task activity.
+            Determine whether the task and cost item refer to the same activity performed on the same building element.
+
+            Be critical and conservative in your assessment.
+            Answer YES only if the match is supported by at least two explicit pieces of evidence from the provided text, such as:
+ 
+            - the same construction element or component type
+
+            - the same construction activity
+
+            - consistent construction phase or context
+            
+            If such evidence is missing or contradictory, answer NO.
+            
+            If the information is insufficient to determine this, answer UNKNOWN.
+            
+            Do not assume missing information. Base your decision only on the provided text.
+            Your reasoning must explicitly reference the provided properties when relevant.
+            
+            Output Format (Strict)
+
+            Return exactly three lines:
+
+            Decision: YES | NO | UNKNOWN
+            Reason: <concise explanation referring to task, cost item, and relevant properties>
+            Missing Information: <only if Decision = UNKNOWN, otherwise write "None">
+            
+            Input Example:
+            Task text: 
+                TaskLabel: 1.1.1.2.2 Armatura (fondazioni)
+                SuperTask: 1.1.1.2 Platea di fondazione
+                SuperSuperTask: 1.1.1 Fondazioni
+
+            Cost text: 
+                Code: LP.EEA.Pa03.A1015.Sb001.0020.-
+                Description: OPERA STRUMENTALE: Cassaforma, componibile di lega ferrosa acciaio generico; impiego: pareti per vani scala | pareti per vani ascensori; altezza [m] ≤ 3,5; pressione [kN/m²] ≤ 80. Incluso: puntelli di stabilizzazione, disarmande, chiodi, componenti a perdere.
+                LAVORO: Assemblaggio. Incluso: smontaggio.
+
+            produces:
+               
+            Decision:  NO
+            Reason: The Task describes the armature work for foundation slabs, which involves placing steel reinforcement. The Cost Item describes the assembly of formwork for walls in stairwells and elevator shafts, which is a different construction activity and element type. There is no clear overlap in activity type or element type, and the resources listed do not provide a strong link. Therefore, they do not logically correspond to the same construction element and activity.
+            """},
+        {
+            "role": "user", 
+            "content": f"Task:\n{task_text}\nCostItem:\n{cost_text}\nAre they related to the same construction element and activity performed on the element?"}
+    ] #Context:\n{context_text}
+    resp = chat(model=LLM_MODEL_NAME, messages=messages)
+    raw_message = resp["message"]["content"].strip()
+
+    # Split into lines for structured interpretation
+    lines = raw_message.splitlines()
+    decision_line = lines[0].strip().upper() if lines else ""
+    explanation = "\n".join(lines[1:]).strip() if len(lines) > 1 else ""
+
+    score = 1.0 if ("YES" in decision_line) else 0.0
+
+    print(f"LLM validation decision: {decision_line}")
+    print(f"LLM explanation: {explanation}")
+
+    return {
+        "score": score,
+        "decision": decision_line,
+        "explanation": explanation,
+        "raw_message": raw_message,
+    }

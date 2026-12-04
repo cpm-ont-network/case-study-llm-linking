@@ -1,0 +1,10 @@
+PREFIX cr: <https://w3id.org/cr#>
+PREFIX min: <http://example.org/min-linking#>
+SELECT (COUNT(*) AS ?candidateRecords) (COUNT(DISTINCT ?task) AS ?sharedTasks)
+WHERE {
+  ?taskgeom a cr:TaskToGeometryAssignment ;
+      cr:refTask ?task ; cr:refGeometry ?geometry .
+  ?taskcost a cr:TaskToCostItemAssignment ;
+      cr:refTask ?task ; cr:refCostItem ?costItem ;
+      min:confidence ?confidence .
+}

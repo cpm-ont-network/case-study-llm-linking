@@ -1,0 +1,9 @@
+# Dependency names extracted from the supplied scripts.
+# Exact versions from the historical environment still need to be recorded.
+requests
+numpy
+pandas
+sentence-transformers
+scikit-learn
+ollama
+networkx

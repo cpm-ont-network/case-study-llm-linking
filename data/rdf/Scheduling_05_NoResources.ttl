@@ -1,0 +1,868 @@
+@base <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst>.
+
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+@prefix msproj: <http://schemas.microsoft.com/project#>.
+@prefix prov: <http://www.w3.org/ns/prov#>.
+@prefix cto: <https://w3id.org/cto#>.
+@prefix dtc: <https://dtc-ontology.cms.ed.tum.de/ontology#>.
+@prefix cr: <https://w3id.org/cr#>.
+@prefix owl: <http://www.w3.org/2002/07/owl#>.
+@prefix inst: <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#>.
+
+inst:LagPrecondition_118a8a51-23a4-451f-9cd1-36c874214efd a dtc:LagPrecondition;
+                                                          dtc:lag 134400 .
+inst:LagPrecondition_2a8183bc-9203-42e8-9c7f-4823ba9df724 a dtc:LagPrecondition;
+                                                          dtc:lag 9600 .
+inst:LagPrecondition_434b6268-6620-4779-a61d-7f7f3fb9ff28 a dtc:LagPrecondition;
+                                                          dtc:lag 134400 .
+inst:LagPrecondition_44d51744-2480-4d2c-8f17-a30e0725f00f a dtc:LagPrecondition;
+                                                          dtc:lag 134400 .
+inst:LagPrecondition_4ffa7117-5f2e-4e07-b723-913a2bc9bc53 a dtc:LagPrecondition;
+                                                          dtc:lag 9600 .
+inst:LagPrecondition_5f8d6b96-8e59-4ca8-b85c-ff79bbc6da7a a dtc:LagPrecondition;
+                                                          dtc:lag 9600 .
+inst:LagPrecondition_70889d9f-d0dc-42d4-8ae0-307232a42cae a dtc:LagPrecondition;
+                                                          dtc:lag 9600 .
+inst:LagPrecondition_79bd2d4b-087b-488c-b4bd-f0a52f0130bb a dtc:LagPrecondition;
+                                                          dtc:lag 9600 .
+inst:LagPrecondition_79efb41f-7050-4957-baab-b7fc487086a8 a dtc:LagPrecondition;
+                                                          dtc:lag 9600 .
+inst:LagPrecondition_8cf39526-3a5d-47a7-8b41-25e680a41e23 a dtc:LagPrecondition;
+                                                          dtc:lag 9600 .
+inst:LagPrecondition_8f0e8cc4-7522-47a3-a358-a772d9755df6 a dtc:LagPrecondition;
+                                                          dtc:lag 9600 .
+inst:LagPrecondition_a2fe6236-3fc3-4d20-be9b-fb958ca78e67 a dtc:LagPrecondition;
+                                                          dtc:lag 134400 .
+inst:LagPrecondition_a5893087-56ba-43a3-a3c7-42e1f5350777 a dtc:LagPrecondition;
+                                                          dtc:lag 9600 .
+inst:LagPrecondition_b37562e2-f1b6-4521-9d40-fac41012e029 a dtc:LagPrecondition;
+                                                          dtc:lag 9600 .
+inst:LagPrecondition_cb2738bb-3a74-4ad3-a72b-c75e7d94f116 a dtc:LagPrecondition;
+                                                          dtc:lag 9600 .
+inst:LagPrecondition_efa3bdf0-5bc7-4d02-941c-b53218c58d1a a dtc:LagPrecondition;
+                                                          dtc:lag 9600 .
+inst:ProcessPrecondition_03920b90-3978-4e50-835c-e048768c2478 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_2E0F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_0c3ca6b4-a4f0-4ad1-928a-dcfa4b4b987b a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(FONDAZIONI)_210F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_16b074aa-65cd-4e4e-a354-6476a554b189 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE,TRAVI)_2B0F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_1d231741-d766-416c-8ae7-5c0f240a9e02 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_4A0F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_21f2deaf-02c0-4ba5-976f-d7994803737b a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(FONDAZIONI)_1A0F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_240e6824-fe86-42fc-a891-d19ff2f94ce8 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_300F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_26493713-5a9f-46c5-a5bd-fa7a14b658f4 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_350F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_3a2a80a3-46f4-40f2-b32a-a0558c02ddcb a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_330F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_4148a7c9-8897-4150-b664-a44407133c4a a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(FONDAZIONI)_280F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_420f5a00-0d0c-43ba-9a3e-daa39c892176 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_3E0F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_424b6e6e-4d65-418e-955a-f0021e716e8b a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE,TRAVI)_2A0F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_47100bdd-f929-4900-b3e5-144d60e1a3db a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_450F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_495b5c42-a56e-48c2-98d7-41ae5a9ffe51 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_440F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_4eee2bee-0a36-4fef-8abe-3dd872952f55 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE,TRAVI)_2C0F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_501e0e06-04c5-4ada-9719-3530ae732fea a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_250F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_50f37ec1-229f-4a22-9bc5-1fd64e3a2649 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_270F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_5192aa2a-3c3d-4b8b-a6b8-e3b6ea355f63 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_300F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_5b64216a-fd03-4538-82aa-e951bb0e01d3 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_340F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_6fcc88b9-27a8-4364-bb69-1e81a72b9ce8 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_350F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_7111fd26-cffa-43c8-acc6-df3982cb1248 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(FONDAZIONI)_220F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_751f70e1-dbdf-48d7-8d55-f0920417e2fc a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_3F0F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_85e2a6de-ec69-4de1-87be-0c1868735340 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_3A0F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_899eda12-68b6-479e-aa5d-dbb15b350a6d a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_3A0F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_a6d37c68-63ec-44f8-b497-e788a5925548 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(MAGRONE)_190F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_aa0a3d9a-48f7-46e4-ac92-d33f37c5f59d a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_480F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_b2478559-3415-465a-ac28-322ff61ce603 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_490F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_b8ffeba2-333a-44d8-8627-065c25bbcc18 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_430F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_c996faba-ccd7-4e59-8813-a6b70e021784 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_390F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_d287f32f-87c1-4af0-b451-160bc75cc425 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_2F0F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_d29b4cfd-9299-4079-b3bc-cbd34723cb00 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_270F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_d3b51e65-cbd4-4b98-80cf-42d57bea8616 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE,TRAVI)_2A0F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_d5484a5e-6b8a-49ea-9205-7e2a9183f4f5 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_3F0F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_d6c9513b-eafc-4c3c-8368-08e6821a21c6 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_380F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_f39d7110-b1e8-4b0e-b991-d4087438bbce a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_3D0F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_fa57a94c-d601-43f9-b8bc-a7107146dbe3 a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_260F870B-E00C-F111-A345-A059508B7099>.
+inst:ProcessPrecondition_fcb6d55c-5fd9-4fae-966b-67e1a50e1ccb a dtc:ProcessPrecondition;
+                                                              dtc:requiresProcess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_450F870B-E00C-F111-A345-A059508B7099>.
+inst:Resource_A0CB8B7E-2A8C-436D-0000-0000000000FF msproj:UID "0";
+                                                   msproj:UUID "A0CB8B7E-2A8C-436D-0000-0000000000FF";
+                                                   a cr:Resource;
+                                                   rdfs:label "unlabeled".
+inst:Resource_POMPADICALCESTRUZZO_510F870B-E00C-F111-A345-A059508B7099 msproj:UID "4";
+                                                                msproj:UUID "510F870B-E00C-F111-A345-A059508B7099";
+                                                                a cr:EquipmentResource;
+                                                                rdfs:label "Pompa di clacestruzzo".
+inst:Resource_GRU_520F870B-E00C-F111-A345-A059508B7099 msproj:UID "5";
+                                                         msproj:UUID "520F870B-E00C-F111-A345-A059508B7099";
+                                                         a cr:EquipmentResource;
+                                                         rdfs:label "Gru".
+inst:Resource_AUTISTAPOMPA_500F870B-E00C-F111-A345-A059508B7099 msproj:UID "3";
+                                                              msproj:UUID "500F870B-E00C-F111-A345-A059508B7099";
+                                                              a cr:LabourResource;
+                                                              rdfs:label "Autista pompa".
+inst:LAVORATORE1_4E0F870B-E00C-F111-A345-A059508B7099 msproj:UID "1";
+                                                           msproj:UUID "4E0F870B-E00C-F111-A345-A059508B7099";
+                                                           a cr:LabourResource;
+                                                           rdfs:label "Lavoratore 1".
+inst:LAVORATORE2_4F0F870B-E00C-F111-A345-A059508B7099 msproj:UID "2";
+                                                           msproj:UUID "4F0F870B-E00C-F111-A345-A059508B7099";
+                                                           a cr:LabourResource;
+                                                           rdfs:label "Lavoratore 2".
+inst:LAVORATORE3_530F870B-E00C-F111-A345-A059508B7099 msproj:UID "6";
+                                                           msproj:UUID "530F870B-E00C-F111-A345-A059508B7099";
+                                                           a cr:LabourResource;
+                                                           rdfs:label "Lavoratore 3".
+inst:LAVORATORE4_540F870B-E00C-F111-A345-A059508B7099 msproj:UID "7";
+                                                           msproj:UUID "540F870B-E00C-F111-A345-A059508B7099";
+                                                           a cr:LabourResource;
+                                                           rdfs:label "Lavoratore 4".
+inst:LAVORATORE5_550F870B-E00C-F111-A345-A059508B7099 msproj:UID "8";
+                                                           msproj:UUID "550F870B-E00C-F111-A345-A059508B7099";
+                                                           a cr:LabourResource;
+                                                           rdfs:label "Lavoratore 5".
+inst:LAVORATORE6_560F870B-E00C-F111-A345-A059508B7099 msproj:UID "9";
+                                                           msproj:UUID "560F870B-E00C-F111-A345-A059508B7099";
+                                                           a cr:LabourResource;
+                                                           rdfs:label "Lavoratore 6".
+inst:LAVORATORE7_570F870B-E00C-F111-A345-A059508B7099 msproj:UID "10";
+                                                           msproj:UUID "570F870B-E00C-F111-A345-A059508B7099";
+                                                           a cr:LabourResource;
+                                                           rdfs:label "Lavoratore 7".
+inst:SCHEDULING_05_NORESOURCES.XML a cto:TaskContext,
+                                     msproj:Project,
+                                     dtc:ConstructionSchedule.
+inst:Task_00_PIANOTERRA_1B0F870B-E00C-F111-A345-A059508B7099 msproj:UID "7";
+                                                             msproj:WBS "1.1.2";
+                                                             msproj:duration "PT384H0M0S"^^xsd:duration;
+                                                             a dtc:Task;
+                                                             rdfs:label "1.1.2 00_Piano terra";
+                                                             dtc:endTime "2024-12-19T18:00:00.000000"^^xsd:dateTime;
+                                                             dtc:hasSubprocess inst:Task_ELEVAZIONIVERTICALI_1C0F870B-E00C-F111-A345-A059508B7099,
+                                                                               inst:Task_ELEVAZIONIORIZZONTALI_1D0F870B-E00C-F111-A345-A059508B7099;
+                                                             dtc:isSubprocessOf inst:Task_STRUTTURE_170F870B-E00C-F111-A345-A059508B7099;
+                                                             dtc:startTime "2024-10-15T09:00:00.000000"^^xsd:dateTime;
+                                                             cto:hasSimpleTaskMethodDescription "00_Piano terra";
+                                                             cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_01_PIANOPRIMO_1E0F870B-E00C-F111-A345-A059508B7099 msproj:UID "10";
+                                                             msproj:WBS "1.1.3";
+                                                             msproj:duration "PT384H0M0S"^^xsd:duration;
+                                                             a dtc:Task;
+                                                             rdfs:label "1.1.3 01_Piano primo";
+                                                             dtc:endTime "2025-01-16T18:00:00.000000"^^xsd:dateTime;
+                                                             dtc:hasSubprocess inst:Task_ELEVAZIONIVERTICALI_2D0F870B-E00C-F111-A345-A059508B7099,
+                                                                               inst:Task_ELEVAZIONIORIZZONTALI_320F870B-E00C-F111-A345-A059508B7099;
+                                                             dtc:isSubprocessOf inst:Task_STRUTTURE_170F870B-E00C-F111-A345-A059508B7099;
+                                                             dtc:startTime "2024-11-12T09:00:00.000000"^^xsd:dateTime;
+                                                             cto:hasSimpleTaskMethodDescription "01_Piano primo";
+                                                             cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_01_PIANOSECONDO_1F0F870B-E00C-F111-A345-A059508B7099 msproj:UID "13";
+                                                               msproj:WBS "1.1.4";
+                                                               msproj:duration "PT384H0M0S"^^xsd:duration;
+                                                               a dtc:Task;
+                                                               rdfs:label "1.1.4 01_Piano secondo";
+                                                               dtc:endTime "2025-02-14T18:00:00.000000"^^xsd:dateTime;
+                                                               dtc:hasSubprocess inst:Task_ELEVAZIONIVERTICALI_370F870B-E00C-F111-A345-A059508B7099,
+                                                                                 inst:Task_ELEVAZIONIORIZZONTALI_3C0F870B-E00C-F111-A345-A059508B7099;
+                                                               dtc:isSubprocessOf inst:Task_STRUTTURE_170F870B-E00C-F111-A345-A059508B7099;
+                                                               dtc:startTime "2024-12-11T09:00:00.000000"^^xsd:dateTime;
+                                                               cto:hasSimpleTaskMethodDescription "01_Piano secondo";
+                                                               cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_03_COPERTURA_410F870B-E00C-F111-A345-A059508B7099 msproj:UID "49";
+                                                            msproj:WBS "1.1.5";
+                                                            msproj:duration "PT312H0M0S"^^xsd:duration;
+                                                            a dtc:Task;
+                                                            rdfs:label "1.1.5 03_Copertura";
+                                                            dtc:endTime "2025-03-04T18:00:00.000000"^^xsd:dateTime;
+                                                            dtc:hasSubprocess inst:Task_ELEVAZIONIVERTICALI_420F870B-E00C-F111-A345-A059508B7099,
+                                                                              inst:Task_ELEVAZIONIORIZZONTALI_470F870B-E00C-F111-A345-A059508B7099;
+                                                            dtc:isSubprocessOf inst:Task_STRUTTURE_170F870B-E00C-F111-A345-A059508B7099;
+                                                            dtc:startTime "2025-01-09T09:00:00.000000"^^xsd:dateTime;
+                                                            cto:hasSimpleTaskMethodDescription "03_Copertura";
+                                                            cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_1 msproj:UID "1";
+            msproj:duration "PT8H0M0S"^^xsd:duration;
+            a dtc:Task;
+            dtc:endTime "2024-10-01T18:00:00.000000"^^xsd:dateTime;
+            dtc:startTime "2024-10-01T09:00:00.000000"^^xsd:dateTime;
+            cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_4C0F870B-E00C-F111-A345-A059508B7099 msproj:UID "60";
+                                               msproj:WBS "1.1.5.2.5";
+                                               msproj:duration "PT8H0M0S"^^xsd:duration;
+                                               a dtc:Task;
+                                               dtc:endTime "2025-01-20T18:00:00.000000"^^xsd:dateTime;
+                                               dtc:isSubprocessOf inst:Task_ELEVAZIONIORIZZONTALI_470F870B-E00C-F111-A345-A059508B7099;
+                                               dtc:startTime "2025-01-20T09:00:00.000000"^^xsd:dateTime;
+                                               cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(FONDAZIONI)_210F870B-E00C-F111-A345-A059508B7099> msproj:UID "17";
+                                                                                                                                                                                                msproj:WBS "1.1.1.2.2";
+                                                                                                                                                                                                msproj:duration "PT24H0M0S"^^xsd:duration;
+                                                                                                                                                                                                a dtc:Task;
+                                                                                                                                                                                                rdfs:label "1.1.1.2.2 Armatura (fondazioni)";
+                                                                                                                                                                                                dtc:endTime "2024-10-08T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                dtc:hasPrecondition inst:ProcessPrecondition_7111fd26-cffa-43c8-acc6-df3982cb1248;
+                                                                                                                                                                                                dtc:isSubprocessOf inst:Task_PLATEADIFONDAZIONE_230F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                dtc:startTime "2024-10-04T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(FONDAZIONI)_220F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                cto:hasSimpleTaskMethodDescription "Armatura (fondazioni)";
+                                                                                                                                                                                                cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_260F870B-E00C-F111-A345-A059508B7099> msproj:UID "22";
+                                                                                                                                                                                                     msproj:WBS "1.1.2.1.1";
+                                                                                                                                                                                                     msproj:duration "PT40H0M0S"^^xsd:duration;
+                                                                                                                                                                                                     a dtc:Task;
+                                                                                                                                                                                                     rdfs:label "1.1.2.1.1 Armatura (pareti, pilastri)";
+                                                                                                                                                                                                     dtc:endTime "2024-10-21T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                     dtc:hasPrecondition inst:ProcessPrecondition_21f2deaf-02c0-4ba5-976f-d7994803737b;
+                                                                                                                                                                                                     dtc:isSubprocessOf inst:Task_ELEVAZIONIVERTICALI_1C0F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                     dtc:startTime "2024-10-15T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                     cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(FONDAZIONI)_1A0F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                     cto:hasSimpleTaskMethodDescription "Armatura (pareti, pilastri)";
+                                                                                                                                                                                                     cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_2E0F870B-E00C-F111-A345-A059508B7099> msproj:UID "30";
+                                                                                                                                                                                                     msproj:WBS "1.1.3.1.1";
+                                                                                                                                                                                                     msproj:duration "PT40H0M0S"^^xsd:duration;
+                                                                                                                                                                                                     a dtc:Task;
+                                                                                                                                                                                                     rdfs:label "1.1.3.1.1 Armatura (pareti, pilastri)";
+                                                                                                                                                                                                     dtc:endTime "2024-11-18T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                     dtc:hasPrecondition inst:ProcessPrecondition_d3b51e65-cbd4-4b98-80cf-42d57bea8616,
+                                                                                                                                                                                                                         inst:LagPrecondition_8f0e8cc4-7522-47a3-a358-a772d9755df6;
+                                                                                                                                                                                                     dtc:isSubprocessOf inst:Task_ELEVAZIONIVERTICALI_2D0F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                     dtc:startTime "2024-11-12T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                     cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE,TRAVI)_2A0F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                     cto:hasSimpleTaskMethodDescription "Armatura (pareti, pilastri)";
+                                                                                                                                                                                                     cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_380F870B-E00C-F111-A345-A059508B7099> msproj:UID "40";
+                                                                                                                                                                                                     msproj:WBS "1.1.4.1.1";
+                                                                                                                                                                                                     msproj:duration "PT40H0M0S"^^xsd:duration;
+                                                                                                                                                                                                     a dtc:Task;
+                                                                                                                                                                                                     rdfs:label "1.1.4.1.1 Armatura (pareti, pilastri)";
+                                                                                                                                                                                                     dtc:endTime "2024-12-17T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                     dtc:hasPrecondition inst:ProcessPrecondition_6fcc88b9-27a8-4364-bb69-1e81a72b9ce8,
+                                                                                                                                                                                                                         inst:LagPrecondition_70889d9f-d0dc-42d4-8ae0-307232a42cae;
+                                                                                                                                                                                                     dtc:isSubprocessOf inst:Task_ELEVAZIONIVERTICALI_370F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                     dtc:startTime "2024-12-11T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                     cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_350F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                     cto:hasSimpleTaskMethodDescription "Armatura (pareti, pilastri)";
+                                                                                                                                                                                                     cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_430F870B-E00C-F111-A345-A059508B7099> msproj:UID "51";
+                                                                                                                                                                                                     msproj:WBS "1.1.5.1.1";
+                                                                                                                                                                                                     msproj:duration "PT16H0M0S"^^xsd:duration;
+                                                                                                                                                                                                     a dtc:Task;
+                                                                                                                                                                                                     rdfs:label "1.1.5.1.1 Armatura (pareti, pilastri)";
+                                                                                                                                                                                                     dtc:endTime "2025-01-10T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                     dtc:hasPrecondition inst:ProcessPrecondition_751f70e1-dbdf-48d7-8d55-f0920417e2fc,
+                                                                                                                                                                                                                         inst:LagPrecondition_a5893087-56ba-43a3-a3c7-42e1f5350777;
+                                                                                                                                                                                                     dtc:isSubprocessOf inst:Task_ELEVAZIONIVERTICALI_420F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                     dtc:startTime "2025-01-09T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                     cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_3F0F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                     cto:hasSimpleTaskMethodDescription "Armatura (pareti, pilastri)";
+                                                                                                                                                                                                     cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_340F870B-E00C-F111-A345-A059508B7099> msproj:UID "36";
+                                                                                                                                                                                             msproj:WBS "1.1.3.2.2";
+                                                                                                                                                                                             msproj:duration "PT32H0M0S"^^xsd:duration;
+                                                                                                                                                                                             a dtc:Task;
+                                                                                                                                                                                             rdfs:label "1.1.3.2.2 Armatura (solette)";
+                                                                                                                                                                                             dtc:endTime "2024-12-05T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                             dtc:hasPrecondition inst:ProcessPrecondition_3a2a80a3-46f4-40f2-b32a-a0558c02ddcb;
+                                                                                                                                                                                             dtc:isSubprocessOf inst:Task_ELEVAZIONIORIZZONTALI_320F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                             dtc:startTime "2024-12-02T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                             cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_330F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                             cto:hasSimpleTaskMethodDescription "Armatura (solette)";
+                                                                                                                                                                                             cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_3E0F870B-E00C-F111-A345-A059508B7099> msproj:UID "46";
+                                                                                                                                                                                             msproj:WBS "1.1.4.2.2";
+                                                                                                                                                                                             msproj:duration "PT32H0M0S"^^xsd:duration;
+                                                                                                                                                                                             a dtc:Task;
+                                                                                                                                                                                             rdfs:label "1.1.4.2.2 Armatura (solette)";
+                                                                                                                                                                                             dtc:endTime "2025-01-03T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                             dtc:hasPrecondition inst:ProcessPrecondition_f39d7110-b1e8-4b0e-b991-d4087438bbce;
+                                                                                                                                                                                             dtc:isSubprocessOf inst:Task_ELEVAZIONIORIZZONTALI_3C0F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                             dtc:startTime "2024-12-31T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                             cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_3D0F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                             cto:hasSimpleTaskMethodDescription "Armatura (solette)";
+                                                                                                                                                                                             cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_490F870B-E00C-F111-A345-A059508B7099> msproj:UID "57";
+                                                                                                                                                                                             msproj:WBS "1.1.5.2.2";
+                                                                                                                                                                                             msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                             a dtc:Task;
+                                                                                                                                                                                             rdfs:label "1.1.5.2.2 Armatura (solette)";
+                                                                                                                                                                                             dtc:endTime "2025-01-21T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                             dtc:hasPrecondition inst:ProcessPrecondition_aa0a3d9a-48f7-46e4-ac92-d33f37c5f59d;
+                                                                                                                                                                                             dtc:isSubprocessOf inst:Task_ELEVAZIONIORIZZONTALI_470F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                             dtc:startTime "2025-01-21T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                             cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_480F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                             cto:hasSimpleTaskMethodDescription "Armatura (solette)";
+                                                                                                                                                                                             cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE,TRAVI)_2B0F870B-E00C-F111-A345-A059508B7099> msproj:UID "27";
+                                                                                                                                                                                                   msproj:WBS "1.1.2.2.2";
+                                                                                                                                                                                                   msproj:duration "PT24H0M0S"^^xsd:duration;
+                                                                                                                                                                                                   a dtc:Task;
+                                                                                                                                                                                                   rdfs:label "1.1.2.2.2 Armatura (solette, travi)";
+                                                                                                                                                                                                   dtc:endTime "2024-11-06T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                   dtc:hasPrecondition inst:ProcessPrecondition_4eee2bee-0a36-4fef-8abe-3dd872952f55;
+                                                                                                                                                                                                   dtc:isSubprocessOf inst:Task_ELEVAZIONIORIZZONTALI_1D0F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                   dtc:startTime "2024-11-04T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                   cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE,TRAVI)_2C0F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                   cto:hasSimpleTaskMethodDescription "Armatura (solette, travi)";
+                                                                                                                                                                                                   cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(FONDAZIONI)_220F870B-E00C-F111-A345-A059508B7099> msproj:UID "18";
+                                                                                                                                                                                                   msproj:WBS "1.1.1.2.1";
+                                                                                                                                                                                                   msproj:duration "PT16H0M0S"^^xsd:duration;
+                                                                                                                                                                                                   a dtc:Task;
+                                                                                                                                                                                                   rdfs:label "1.1.1.2.1 Casseratura (fondazioni)";
+                                                                                                                                                                                                   dtc:endTime "2024-10-03T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                   dtc:hasPrecondition inst:ProcessPrecondition_a6d37c68-63ec-44f8-b497-e788a5925548;
+                                                                                                                                                                                                   dtc:isSubprocessOf inst:Task_PLATEADIFONDAZIONE_230F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                   dtc:startTime "2024-10-02T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                   cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(MAGRONE)_190F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                   cto:hasSimpleTaskMethodDescription "Casseratura (fondazioni)";
+                                                                                                                                                                                                   cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_250F870B-E00C-F111-A345-A059508B7099> msproj:UID "21";
+                                                                                                                                                                                                        msproj:WBS "1.1.2.1.2";
+                                                                                                                                                                                                        msproj:duration "PT24H0M0S"^^xsd:duration;
+                                                                                                                                                                                                        a dtc:Task;
+                                                                                                                                                                                                        rdfs:label "1.1.2.1.2 Casseratura (pareti, pilastri)";
+                                                                                                                                                                                                        dtc:endTime "2024-10-24T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                        dtc:hasPrecondition inst:ProcessPrecondition_fa57a94c-d601-43f9-b8bc-a7107146dbe3;
+                                                                                                                                                                                                        dtc:isSubprocessOf inst:Task_ELEVAZIONIVERTICALI_1C0F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                        dtc:startTime "2024-10-22T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                        cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_260F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                        cto:hasSimpleTaskMethodDescription "Casseratura (pareti, pilastri)";
+                                                                                                                                                                                                        cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_2F0F870B-E00C-F111-A345-A059508B7099> msproj:UID "31";
+                                                                                                                                                                                                        msproj:WBS "1.1.3.1.2";
+                                                                                                                                                                                                        msproj:duration "PT24H0M0S"^^xsd:duration;
+                                                                                                                                                                                                        a dtc:Task;
+                                                                                                                                                                                                        rdfs:label "1.1.3.1.2 Casseratura (pareti, pilastri)";
+                                                                                                                                                                                                        dtc:endTime "2024-11-21T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                        dtc:hasPrecondition inst:ProcessPrecondition_03920b90-3978-4e50-835c-e048768c2478;
+                                                                                                                                                                                                        dtc:isSubprocessOf inst:Task_ELEVAZIONIVERTICALI_2D0F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                        dtc:startTime "2024-11-19T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                        cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_2E0F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                        cto:hasSimpleTaskMethodDescription "Casseratura (pareti, pilastri)";
+                                                                                                                                                                                                        cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_390F870B-E00C-F111-A345-A059508B7099> msproj:UID "41";
+                                                                                                                                                                                                        msproj:WBS "1.1.4.1.2";
+                                                                                                                                                                                                        msproj:duration "PT32H0M0S"^^xsd:duration;
+                                                                                                                                                                                                        a dtc:Task;
+                                                                                                                                                                                                        rdfs:label "1.1.4.1.2 Casseratura (pareti, pilastri)";
+                                                                                                                                                                                                        dtc:endTime "2024-12-23T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                        dtc:hasPrecondition inst:ProcessPrecondition_d6c9513b-eafc-4c3c-8368-08e6821a21c6;
+                                                                                                                                                                                                        dtc:isSubprocessOf inst:Task_ELEVAZIONIVERTICALI_370F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                        dtc:startTime "2024-12-18T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                        cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_380F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                        cto:hasSimpleTaskMethodDescription "Casseratura (pareti, pilastri)";
+                                                                                                                                                                                                        cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_440F870B-E00C-F111-A345-A059508B7099> msproj:UID "52";
+                                                                                                                                                                                                        msproj:WBS "1.1.5.1.2";
+                                                                                                                                                                                                        msproj:duration "PT16H0M0S"^^xsd:duration;
+                                                                                                                                                                                                        a dtc:Task;
+                                                                                                                                                                                                        rdfs:label "1.1.5.1.2 Casseratura (pareti, pilastri)";
+                                                                                                                                                                                                        dtc:endTime "2025-01-14T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                        dtc:hasPrecondition inst:ProcessPrecondition_b8ffeba2-333a-44d8-8627-065c25bbcc18;
+                                                                                                                                                                                                        dtc:isSubprocessOf inst:Task_ELEVAZIONIVERTICALI_420F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                        dtc:startTime "2025-01-13T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                        cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_430F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                        cto:hasSimpleTaskMethodDescription "Casseratura (pareti, pilastri)";
+                                                                                                                                                                                                        cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_330F870B-E00C-F111-A345-A059508B7099> msproj:UID "35";
+                                                                                                                                                                                                msproj:WBS "1.1.3.2.1";
+                                                                                                                                                                                                msproj:duration "PT24H0M0S"^^xsd:duration;
+                                                                                                                                                                                                a dtc:Task;
+                                                                                                                                                                                                rdfs:label "1.1.3.2.1 Casseratura (solette)";
+                                                                                                                                                                                                dtc:endTime "2024-11-29T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                dtc:hasPrecondition inst:ProcessPrecondition_5192aa2a-3c3d-4b8b-a6b8-e3b6ea355f63,
+                                                                                                                                                                                                                    inst:LagPrecondition_efa3bdf0-5bc7-4d02-941c-b53218c58d1a;
+                                                                                                                                                                                                dtc:isSubprocessOf inst:Task_ELEVAZIONIORIZZONTALI_320F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                dtc:startTime "2024-11-27T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_300F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                cto:hasSimpleTaskMethodDescription "Casseratura (solette)";
+                                                                                                                                                                                                cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_3D0F870B-E00C-F111-A345-A059508B7099> msproj:UID "45";
+                                                                                                                                                                                                msproj:WBS "1.1.4.2.1";
+                                                                                                                                                                                                msproj:duration "PT16H0M0S"^^xsd:duration;
+                                                                                                                                                                                                a dtc:Task;
+                                                                                                                                                                                                rdfs:label "1.1.4.2.1 Casseratura (solette)";
+                                                                                                                                                                                                dtc:endTime "2024-12-30T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                dtc:hasPrecondition inst:ProcessPrecondition_899eda12-68b6-479e-aa5d-dbb15b350a6d,
+                                                                                                                                                                                                                    inst:LagPrecondition_79bd2d4b-087b-488c-b4bd-f0a52f0130bb;
+                                                                                                                                                                                                dtc:isSubprocessOf inst:Task_ELEVAZIONIORIZZONTALI_3C0F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                dtc:startTime "2024-12-27T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_3A0F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                cto:hasSimpleTaskMethodDescription "Casseratura (solette)";
+                                                                                                                                                                                                cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_480F870B-E00C-F111-A345-A059508B7099> msproj:UID "56";
+                                                                                                                                                                                                msproj:WBS "1.1.5.2.1";
+                                                                                                                                                                                                msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                                a dtc:Task;
+                                                                                                                                                                                                rdfs:label "1.1.5.2.1 Casseratura (solette)";
+                                                                                                                                                                                                dtc:endTime "2025-01-20T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                dtc:hasPrecondition inst:ProcessPrecondition_47100bdd-f929-4900-b3e5-144d60e1a3db,
+                                                                                                                                                                                                                    inst:LagPrecondition_2a8183bc-9203-42e8-9c7f-4823ba9df724;
+                                                                                                                                                                                                dtc:isSubprocessOf inst:Task_ELEVAZIONIORIZZONTALI_470F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                dtc:startTime "2025-01-20T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_450F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                cto:hasSimpleTaskMethodDescription "Casseratura (solette)";
+                                                                                                                                                                                                cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE,TRAVI)_2C0F870B-E00C-F111-A345-A059508B7099> msproj:UID "28";
+                                                                                                                                                                                                      msproj:WBS "1.1.2.2.1";
+                                                                                                                                                                                                      msproj:duration "PT24H0M0S"^^xsd:duration;
+                                                                                                                                                                                                      a dtc:Task;
+                                                                                                                                                                                                      rdfs:label "1.1.2.2.1 Casseratura (solette, travi)";
+                                                                                                                                                                                                      dtc:endTime "2024-11-01T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                      dtc:hasPrecondition inst:ProcessPrecondition_50f37ec1-229f-4a22-9bc5-1fd64e3a2649,
+                                                                                                                                                                                                                          inst:LagPrecondition_5f8d6b96-8e59-4ca8-b85c-ff79bbc6da7a;
+                                                                                                                                                                                                      dtc:isSubprocessOf inst:Task_ELEVAZIONIORIZZONTALI_1D0F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                      dtc:startTime "2024-10-30T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                      cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_270F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                      cto:hasSimpleTaskMethodDescription "Casseratura (solette, travi)";
+                                                                                                                                                                                                      cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_ELEVAZIONIORIZZONTALI_1D0F870B-E00C-F111-A345-A059508B7099 msproj:UID "9";
+                                                                     msproj:WBS "1.1.2.2";
+                                                                     msproj:duration "PT296H0M0S"^^xsd:duration;
+                                                                     a dtc:Task;
+                                                                     rdfs:label "1.1.2.2 Elevazioni orizzontali";
+                                                                     dtc:endTime "2024-12-19T18:00:00.000000"^^xsd:dateTime;
+                                                                     dtc:hasSubprocess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE,TRAVI)_2C0F870B-E00C-F111-A345-A059508B7099>,
+                                                                                       <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE,TRAVI)_2B0F870B-E00C-F111-A345-A059508B7099>,
+                                                                                       <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE,TRAVI)_2A0F870B-E00C-F111-A345-A059508B7099>,
+                                                                                       <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(SOLETTE,TRAVI)_290F870B-E00C-F111-A345-A059508B7099>;
+                                                                     dtc:isSubprocessOf inst:Task_00_PIANOTERRA_1B0F870B-E00C-F111-A345-A059508B7099;
+                                                                     dtc:startTime "2024-10-30T09:00:00.000000"^^xsd:dateTime;
+                                                                     cto:hasSimpleTaskMethodDescription "Elevazioni orizzontali";
+                                                                     cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_ELEVAZIONIORIZZONTALI_320F870B-E00C-F111-A345-A059508B7099 msproj:UID "34";
+                                                                     msproj:WBS "1.1.3.2";
+                                                                     msproj:duration "PT296H0M0S"^^xsd:duration;
+                                                                     a dtc:Task;
+                                                                     rdfs:label "1.1.3.2 Elevazioni orizzontali";
+                                                                     dtc:endTime "2025-01-16T18:00:00.000000"^^xsd:dateTime;
+                                                                     dtc:hasSubprocess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_330F870B-E00C-F111-A345-A059508B7099>,
+                                                                                       <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_340F870B-E00C-F111-A345-A059508B7099>,
+                                                                                       <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_350F870B-E00C-F111-A345-A059508B7099>,
+                                                                                       <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(SOLETTE)_360F870B-E00C-F111-A345-A059508B7099>;
+                                                                     dtc:isSubprocessOf inst:Task_01_PIANOPRIMO_1E0F870B-E00C-F111-A345-A059508B7099;
+                                                                     dtc:startTime "2024-11-27T09:00:00.000000"^^xsd:dateTime;
+                                                                     cto:hasSimpleTaskMethodDescription "Elevazioni orizzontali";
+                                                                     cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_ELEVAZIONIORIZZONTALI_3C0F870B-E00C-F111-A345-A059508B7099 msproj:UID "44";
+                                                                     msproj:WBS "1.1.4.2";
+                                                                     msproj:duration "PT288H0M0S"^^xsd:duration;
+                                                                     a dtc:Task;
+                                                                     rdfs:label "1.1.4.2 Elevazioni orizzontali";
+                                                                     dtc:endTime "2025-02-14T18:00:00.000000"^^xsd:dateTime;
+                                                                     dtc:hasSubprocess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_3D0F870B-E00C-F111-A345-A059508B7099>,
+                                                                                       <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_3E0F870B-E00C-F111-A345-A059508B7099>,
+                                                                                       <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_3F0F870B-E00C-F111-A345-A059508B7099>,
+                                                                                       <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(SOLETTE)_400F870B-E00C-F111-A345-A059508B7099>;
+                                                                     dtc:isSubprocessOf inst:Task_01_PIANOSECONDO_1F0F870B-E00C-F111-A345-A059508B7099;
+                                                                     dtc:startTime "2024-12-27T09:00:00.000000"^^xsd:dateTime;
+                                                                     cto:hasSimpleTaskMethodDescription "Elevazioni orizzontali";
+                                                                     cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_ELEVAZIONIORIZZONTALI_470F870B-E00C-F111-A345-A059508B7099 msproj:UID "55";
+                                                                     msproj:WBS "1.1.5.2";
+                                                                     msproj:duration "PT256H0M0S"^^xsd:duration;
+                                                                     a dtc:Task;
+                                                                     rdfs:label "1.1.5.2 Elevazioni orizzontali";
+                                                                     dtc:endTime "2025-03-04T18:00:00.000000"^^xsd:dateTime;
+                                                                     dtc:hasSubprocess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(SOLETTE)_480F870B-E00C-F111-A345-A059508B7099>,
+                                                                                       <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_490F870B-E00C-F111-A345-A059508B7099>,
+                                                                                       <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_4A0F870B-E00C-F111-A345-A059508B7099>,
+                                                                                       <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(SOLETTE)_4B0F870B-E00C-F111-A345-A059508B7099>,
+                                                                                       inst:Task_4C0F870B-E00C-F111-A345-A059508B7099;
+                                                                     dtc:isSubprocessOf inst:Task_03_COPERTURA_410F870B-E00C-F111-A345-A059508B7099;
+                                                                     dtc:startTime "2025-01-20T09:00:00.000000"^^xsd:dateTime;
+                                                                     cto:hasSimpleTaskMethodDescription "Elevazioni orizzontali";
+                                                                     cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_ELEVAZIONIVERTICALI_1C0F870B-E00C-F111-A345-A059508B7099 msproj:UID "8";
+                                                                   msproj:WBS "1.1.2.1";
+                                                                   msproj:duration "PT96H0M0S"^^xsd:duration;
+                                                                   a dtc:Task;
+                                                                   rdfs:label "1.1.2.1 Elevazioni verticali";
+                                                                   dtc:endTime "2024-10-30T18:00:00.000000"^^xsd:dateTime;
+                                                                   dtc:hasSubprocess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_260F870B-E00C-F111-A345-A059508B7099>,
+                                                                                     <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_250F870B-E00C-F111-A345-A059508B7099>,
+                                                                                     <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_270F870B-E00C-F111-A345-A059508B7099>,
+                                                                                     <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_240F870B-E00C-F111-A345-A059508B7099>;
+                                                                   dtc:isSubprocessOf inst:Task_00_PIANOTERRA_1B0F870B-E00C-F111-A345-A059508B7099;
+                                                                   dtc:startTime "2024-10-15T09:00:00.000000"^^xsd:dateTime;
+                                                                   cto:hasSimpleTaskMethodDescription "Elevazioni verticali";
+                                                                   cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_ELEVAZIONIVERTICALI_2D0F870B-E00C-F111-A345-A059508B7099 msproj:UID "29";
+                                                                   msproj:WBS "1.1.3.1";
+                                                                   msproj:duration "PT96H0M0S"^^xsd:duration;
+                                                                   a dtc:Task;
+                                                                   rdfs:label "1.1.3.1 Elevazioni verticali";
+                                                                   dtc:endTime "2024-11-27T18:00:00.000000"^^xsd:dateTime;
+                                                                   dtc:hasSubprocess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_2E0F870B-E00C-F111-A345-A059508B7099>,
+                                                                                     <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_2F0F870B-E00C-F111-A345-A059508B7099>,
+                                                                                     <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_300F870B-E00C-F111-A345-A059508B7099>,
+                                                                                     <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_310F870B-E00C-F111-A345-A059508B7099>;
+                                                                   dtc:isSubprocessOf inst:Task_01_PIANOPRIMO_1E0F870B-E00C-F111-A345-A059508B7099;
+                                                                   dtc:startTime "2024-11-12T09:00:00.000000"^^xsd:dateTime;
+                                                                   cto:hasSimpleTaskMethodDescription "Elevazioni verticali";
+                                                                   cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_ELEVAZIONIVERTICALI_370F870B-E00C-F111-A345-A059508B7099 msproj:UID "39";
+                                                                   msproj:WBS "1.1.4.1";
+                                                                   msproj:duration "PT104H0M0S"^^xsd:duration;
+                                                                   a dtc:Task;
+                                                                   rdfs:label "1.1.4.1 Elevazioni verticali";
+                                                                   dtc:endTime "2024-12-27T18:00:00.000000"^^xsd:dateTime;
+                                                                   dtc:hasSubprocess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_380F870B-E00C-F111-A345-A059508B7099>,
+                                                                                     <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_390F870B-E00C-F111-A345-A059508B7099>,
+                                                                                     <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_3A0F870B-E00C-F111-A345-A059508B7099>,
+                                                                                     <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_3B0F870B-E00C-F111-A345-A059508B7099>;
+                                                                   dtc:isSubprocessOf inst:Task_01_PIANOSECONDO_1F0F870B-E00C-F111-A345-A059508B7099;
+                                                                   dtc:startTime "2024-12-11T09:00:00.000000"^^xsd:dateTime;
+                                                                   cto:hasSimpleTaskMethodDescription "Elevazioni verticali";
+                                                                   cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_ELEVAZIONIVERTICALI_420F870B-E00C-F111-A345-A059508B7099 msproj:UID "50";
+                                                                   msproj:WBS "1.1.5.1";
+                                                                   msproj:duration "PT64H0M0S"^^xsd:duration;
+                                                                   a dtc:Task;
+                                                                   rdfs:label "1.1.5.1 Elevazioni verticali";
+                                                                   dtc:endTime "2025-01-20T18:00:00.000000"^^xsd:dateTime;
+                                                                   dtc:hasSubprocess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(PARETI,PILASTRI)_430F870B-E00C-F111-A345-A059508B7099>,
+                                                                                     <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_440F870B-E00C-F111-A345-A059508B7099>,
+                                                                                     <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_450F870B-E00C-F111-A345-A059508B7099>,
+                                                                                     <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_460F870B-E00C-F111-A345-A059508B7099>;
+                                                                   dtc:isSubprocessOf inst:Task_03_COPERTURA_410F870B-E00C-F111-A345-A059508B7099;
+                                                                   dtc:startTime "2025-01-09T09:00:00.000000"^^xsd:dateTime;
+                                                                   cto:hasSimpleTaskMethodDescription "Elevazioni verticali";
+                                                                   cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_FONDAZIONI_180F870B-E00C-F111-A345-A059508B7099 msproj:UID "4";
+                                                          msproj:WBS "1.1.1";
+                                                          msproj:duration "PT80H0M0S"^^xsd:duration;
+                                                          a dtc:Task;
+                                                          rdfs:label "1.1.1 Fondazioni";
+                                                          dtc:endTime "2024-10-14T18:00:00.000000"^^xsd:dateTime;
+                                                          dtc:hasSubprocess inst:Task_MAGRONE_200F870B-E00C-F111-A345-A059508B7099,
+                                                                            inst:Task_PLATEADIFONDAZIONE_230F870B-E00C-F111-A345-A059508B7099;
+                                                          dtc:isSubprocessOf inst:Task_STRUTTURE_170F870B-E00C-F111-A345-A059508B7099;
+                                                          dtc:startTime "2024-10-01T09:00:00.000000"^^xsd:dateTime;
+                                                          cto:hasSimpleTaskMethodDescription "Fondazioni";
+                                                          cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(FONDAZIONI)_280F870B-E00C-F111-A345-A059508B7099> msproj:UID "24";
+                                                                                                                                                                                             msproj:WBS "1.1.1.2.3";
+                                                                                                                                                                                             msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                             a dtc:Task;
+                                                                                                                                                                                             rdfs:label "1.1.1.2.3 Getto (fondazioni)";
+                                                                                                                                                                                             dtc:endTime "2024-10-09T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                             dtc:hasPrecondition inst:ProcessPrecondition_0c3ca6b4-a4f0-4ad1-928a-dcfa4b4b987b;
+                                                                                                                                                                                             dtc:isSubprocessOf inst:Task_PLATEADIFONDAZIONE_230F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                             dtc:startTime "2024-10-09T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                             cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(FONDAZIONI)_210F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                             cto:hasSimpleTaskMethodDescription "Getto (fondazioni)";
+                                                                                                                                                                                             cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(MAGRONE)_190F870B-E00C-F111-A345-A059508B7099> msproj:UID "5";
+                                                                                                                                                                                          msproj:WBS "1.1.1.1.1";
+                                                                                                                                                                                          msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                          a dtc:Task;
+                                                                                                                                                                                          rdfs:label "1.1.1.1.1 Getto (magrone)";
+                                                                                                                                                                                          dtc:endTime "2024-10-01T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                          dtc:isSubprocessOf inst:Task_MAGRONE_200F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                          dtc:startTime "2024-10-01T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                          cto:hasSimpleTaskMethodDescription "Getto (magrone)";
+                                                                                                                                                                                          cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_270F870B-E00C-F111-A345-A059508B7099> msproj:UID "23";
+                                                                                                                                                                                                  msproj:WBS "1.1.2.1.3";
+                                                                                                                                                                                                  msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                                  a dtc:Task;
+                                                                                                                                                                                                  rdfs:label "1.1.2.1.3 Getto (pareti, pilastri)";
+                                                                                                                                                                                                  dtc:endTime "2024-10-25T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                  dtc:hasPrecondition inst:ProcessPrecondition_501e0e06-04c5-4ada-9719-3530ae732fea;
+                                                                                                                                                                                                  dtc:isSubprocessOf inst:Task_ELEVAZIONIVERTICALI_1C0F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                  dtc:startTime "2024-10-25T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                  cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_250F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                  cto:hasSimpleTaskMethodDescription "Getto (pareti, pilastri)";
+                                                                                                                                                                                                  cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_300F870B-E00C-F111-A345-A059508B7099> msproj:UID "32";
+                                                                                                                                                                                                  msproj:WBS "1.1.3.1.3";
+                                                                                                                                                                                                  msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                                  a dtc:Task;
+                                                                                                                                                                                                  rdfs:label "1.1.3.1.3 Getto (pareti, pilastri)";
+                                                                                                                                                                                                  dtc:endTime "2024-11-22T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                  dtc:hasPrecondition inst:ProcessPrecondition_d287f32f-87c1-4af0-b451-160bc75cc425;
+                                                                                                                                                                                                  dtc:isSubprocessOf inst:Task_ELEVAZIONIVERTICALI_2D0F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                  dtc:startTime "2024-11-22T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                  cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_2F0F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                  cto:hasSimpleTaskMethodDescription "Getto (pareti, pilastri)";
+                                                                                                                                                                                                  cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_3A0F870B-E00C-F111-A345-A059508B7099> msproj:UID "42";
+                                                                                                                                                                                                  msproj:WBS "1.1.4.1.3";
+                                                                                                                                                                                                  msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                                  a dtc:Task;
+                                                                                                                                                                                                  rdfs:label "1.1.4.1.3 Getto (pareti, pilastri)";
+                                                                                                                                                                                                  dtc:endTime "2024-12-24T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                  dtc:hasPrecondition inst:ProcessPrecondition_c996faba-ccd7-4e59-8813-a6b70e021784;
+                                                                                                                                                                                                  dtc:isSubprocessOf inst:Task_ELEVAZIONIVERTICALI_370F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                  dtc:startTime "2024-12-24T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                  cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_390F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                  cto:hasSimpleTaskMethodDescription "Getto (pareti, pilastri)";
+                                                                                                                                                                                                  cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_450F870B-E00C-F111-A345-A059508B7099> msproj:UID "53";
+                                                                                                                                                                                                  msproj:WBS "1.1.5.1.3";
+                                                                                                                                                                                                  msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                                  a dtc:Task;
+                                                                                                                                                                                                  rdfs:label "1.1.5.1.3 Getto (pareti, pilastri)";
+                                                                                                                                                                                                  dtc:endTime "2025-01-15T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                  dtc:hasPrecondition inst:ProcessPrecondition_495b5c42-a56e-48c2-98d7-41ae5a9ffe51;
+                                                                                                                                                                                                  dtc:isSubprocessOf inst:Task_ELEVAZIONIVERTICALI_420F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                  dtc:startTime "2025-01-15T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                  cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(PARETI,PILASTRI)_440F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                  cto:hasSimpleTaskMethodDescription "Getto (pareti, pilastri)";
+                                                                                                                                                                                                  cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_350F870B-E00C-F111-A345-A059508B7099> msproj:UID "37";
+                                                                                                                                                                                          msproj:WBS "1.1.3.2.3";
+                                                                                                                                                                                          msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                          a dtc:Task;
+                                                                                                                                                                                          rdfs:label "1.1.3.2.3 Getto (solette)";
+                                                                                                                                                                                          dtc:endTime "2024-12-06T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                          dtc:hasPrecondition inst:ProcessPrecondition_5b64216a-fd03-4538-82aa-e951bb0e01d3;
+                                                                                                                                                                                          dtc:isSubprocessOf inst:Task_ELEVAZIONIORIZZONTALI_320F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                          dtc:startTime "2024-12-06T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                          cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_340F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                          cto:hasSimpleTaskMethodDescription "Getto (solette)";
+                                                                                                                                                                                          cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_3F0F870B-E00C-F111-A345-A059508B7099> msproj:UID "47";
+                                                                                                                                                                                          msproj:WBS "1.1.4.2.3";
+                                                                                                                                                                                          msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                          a dtc:Task;
+                                                                                                                                                                                          rdfs:label "1.1.4.2.3 Getto (solette)";
+                                                                                                                                                                                          dtc:endTime "2025-01-06T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                          dtc:hasPrecondition inst:ProcessPrecondition_420f5a00-0d0c-43ba-9a3e-daa39c892176;
+                                                                                                                                                                                          dtc:isSubprocessOf inst:Task_ELEVAZIONIORIZZONTALI_3C0F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                          dtc:startTime "2025-01-06T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                          cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_3E0F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                          cto:hasSimpleTaskMethodDescription "Getto (solette)";
+                                                                                                                                                                                          cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_4A0F870B-E00C-F111-A345-A059508B7099> msproj:UID "58";
+                                                                                                                                                                                          msproj:WBS "1.1.5.2.3";
+                                                                                                                                                                                          msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                          a dtc:Task;
+                                                                                                                                                                                          rdfs:label "1.1.5.2.3 Getto (solette)";
+                                                                                                                                                                                          dtc:endTime "2025-01-22T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                          dtc:hasPrecondition inst:ProcessPrecondition_b2478559-3415-465a-ac28-322ff61ce603;
+                                                                                                                                                                                          dtc:isSubprocessOf inst:Task_ELEVAZIONIORIZZONTALI_470F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                          dtc:startTime "2025-01-22T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                          cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE)_490F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                          cto:hasSimpleTaskMethodDescription "Getto (solette)";
+                                                                                                                                                                                          cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE,TRAVI)_2A0F870B-E00C-F111-A345-A059508B7099> msproj:UID "26";
+                                                                                                                                                                                                msproj:WBS "1.1.2.2.3";
+                                                                                                                                                                                                msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                                a dtc:Task;
+                                                                                                                                                                                                rdfs:label "1.1.2.2.3 Getto (solette, travi)";
+                                                                                                                                                                                                dtc:endTime "2024-11-07T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                dtc:hasPrecondition inst:ProcessPrecondition_16b074aa-65cd-4e4e-a354-6476a554b189;
+                                                                                                                                                                                                dtc:isSubprocessOf inst:Task_ELEVAZIONIORIZZONTALI_1D0F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                dtc:startTime "2024-11-07T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(SOLETTE,TRAVI)_2B0F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                cto:hasSimpleTaskMethodDescription "Getto (solette, travi)";
+                                                                                                                                                                                                cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_MAGRONE_200F870B-E00C-F111-A345-A059508B7099 msproj:UID "16";
+                                                       msproj:WBS "1.1.1.1";
+                                                       msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                       a dtc:Task;
+                                                       rdfs:label "1.1.1.1 Magrone";
+                                                       dtc:endTime "2024-10-01T18:00:00.000000"^^xsd:dateTime;
+                                                       dtc:hasSubprocess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(MAGRONE)_190F870B-E00C-F111-A345-A059508B7099>;
+                                                       dtc:isSubprocessOf inst:Task_FONDAZIONI_180F870B-E00C-F111-A345-A059508B7099;
+                                                       dtc:startTime "2024-10-01T09:00:00.000000"^^xsd:dateTime;
+                                                       cto:hasSimpleTaskMethodDescription "Magrone";
+                                                       cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_PLATEADIFONDAZIONE_230F870B-E00C-F111-A345-A059508B7099 msproj:UID "19";
+                                                                  msproj:WBS "1.1.1.2";
+                                                                  msproj:duration "PT72H0M0S"^^xsd:duration;
+                                                                  a dtc:Task;
+                                                                  rdfs:label "1.1.1.2 Platea di fondazione";
+                                                                  dtc:endTime "2024-10-14T18:00:00.000000"^^xsd:dateTime;
+                                                                  dtc:hasSubprocess <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_CASSERATURA(FONDAZIONI)_220F870B-E00C-F111-A345-A059508B7099>,
+                                                                                    <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_ARMATURA(FONDAZIONI)_210F870B-E00C-F111-A345-A059508B7099>,
+                                                                                    <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(FONDAZIONI)_280F870B-E00C-F111-A345-A059508B7099>,
+                                                                                    <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(FONDAZIONI)_1A0F870B-E00C-F111-A345-A059508B7099>;
+                                                                  dtc:isSubprocessOf inst:Task_FONDAZIONI_180F870B-E00C-F111-A345-A059508B7099;
+                                                                  dtc:startTime "2024-10-02T09:00:00.000000"^^xsd:dateTime;
+                                                                  cto:hasSimpleTaskMethodDescription "Platea di fondazione";
+                                                                  cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_PROGETTONUOVOEDIFICIO_160F870B-E00C-F111-A345-A059508B7099 msproj:UID "2";
+                                                                     msproj:WBS "1";
+                                                                     msproj:duration "PT888H0M0S"^^xsd:duration;
+                                                                     a dtc:Task;
+                                                                     rdfs:label "1 Progetto nuovo edificio";
+                                                                     dtc:endTime "2025-03-04T18:00:00.000000"^^xsd:dateTime;
+                                                                     dtc:hasSubprocess inst:Task_STRUTTURE_170F870B-E00C-F111-A345-A059508B7099;
+                                                                     dtc:startTime "2024-10-01T09:00:00.000000"^^xsd:dateTime;
+                                                                     cto:hasSimpleTaskMethodDescription "Progetto nuovo edificio";
+                                                                     cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(FONDAZIONI)_1A0F870B-E00C-F111-A345-A059508B7099> msproj:UID "6";
+                                                                                                                                                                                                           msproj:WBS "1.1.1.2.4";
+                                                                                                                                                                                                           msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                                           a dtc:Task;
+                                                                                                                                                                                                           rdfs:label "1.1.1.2.4 Rimozione dei casseri (fondazioni)";
+                                                                                                                                                                                                           dtc:endTime "2024-10-14T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                           dtc:hasPrecondition inst:ProcessPrecondition_4148a7c9-8897-4150-b664-a44407133c4a,
+                                                                                                                                                                                                                               inst:LagPrecondition_8cf39526-3a5d-47a7-8b41-25e680a41e23;
+                                                                                                                                                                                                           dtc:isSubprocessOf inst:Task_PLATEADIFONDAZIONE_230F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                           dtc:startTime "2024-10-14T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                           cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(FONDAZIONI)_280F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                           cto:hasSimpleTaskMethodDescription "Rimozione dei casseri (fondazioni)";
+                                                                                                                                                                                                           cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_240F870B-E00C-F111-A345-A059508B7099> msproj:UID "20";
+                                                                                                                                                                                                                msproj:WBS "1.1.2.1.4";
+                                                                                                                                                                                                                msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                                                a dtc:Task;
+                                                                                                                                                                                                                rdfs:label "1.1.2.1.4 Rimozione dei casseri (pareti, pilastri)";
+                                                                                                                                                                                                                dtc:endTime "2024-10-30T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                                dtc:hasPrecondition inst:ProcessPrecondition_d29b4cfd-9299-4079-b3bc-cbd34723cb00,
+                                                                                                                                                                                                                                    inst:LagPrecondition_79efb41f-7050-4957-baab-b7fc487086a8;
+                                                                                                                                                                                                                dtc:isSubprocessOf inst:Task_ELEVAZIONIVERTICALI_1C0F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                                dtc:startTime "2024-10-30T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                                cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_270F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                                cto:hasSimpleTaskMethodDescription "Rimozione dei casseri (pareti, pilastri)";
+                                                                                                                                                                                                                cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_310F870B-E00C-F111-A345-A059508B7099> msproj:UID "33";
+                                                                                                                                                                                                                msproj:WBS "1.1.3.1.4";
+                                                                                                                                                                                                                msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                                                a dtc:Task;
+                                                                                                                                                                                                                rdfs:label "1.1.3.1.4 Rimozione dei casseri (pareti, pilastri)";
+                                                                                                                                                                                                                dtc:endTime "2024-11-27T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                                dtc:hasPrecondition inst:ProcessPrecondition_240e6824-fe86-42fc-a891-d19ff2f94ce8,
+                                                                                                                                                                                                                                    inst:LagPrecondition_cb2738bb-3a74-4ad3-a72b-c75e7d94f116;
+                                                                                                                                                                                                                dtc:isSubprocessOf inst:Task_ELEVAZIONIVERTICALI_2D0F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                                dtc:startTime "2024-11-27T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                                cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_300F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                                cto:hasSimpleTaskMethodDescription "Rimozione dei casseri (pareti, pilastri)";
+                                                                                                                                                                                                                cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_3B0F870B-E00C-F111-A345-A059508B7099> msproj:UID "43";
+                                                                                                                                                                                                                msproj:WBS "1.1.4.1.4";
+                                                                                                                                                                                                                msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                                                a dtc:Task;
+                                                                                                                                                                                                                rdfs:label "1.1.4.1.4 Rimozione dei casseri (pareti, pilastri)";
+                                                                                                                                                                                                                dtc:endTime "2024-12-27T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                                dtc:hasPrecondition inst:ProcessPrecondition_85e2a6de-ec69-4de1-87be-0c1868735340,
+                                                                                                                                                                                                                                    inst:LagPrecondition_b37562e2-f1b6-4521-9d40-fac41012e029;
+                                                                                                                                                                                                                dtc:isSubprocessOf inst:Task_ELEVAZIONIVERTICALI_370F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                                dtc:startTime "2024-12-27T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                                cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_3A0F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                                cto:hasSimpleTaskMethodDescription "Rimozione dei casseri (pareti, pilastri)";
+                                                                                                                                                                                                                cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(PARETI,PILASTRI)_460F870B-E00C-F111-A345-A059508B7099> msproj:UID "54";
+                                                                                                                                                                                                                msproj:WBS "1.1.5.1.4";
+                                                                                                                                                                                                                msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                                                a dtc:Task;
+                                                                                                                                                                                                                rdfs:label "1.1.5.1.4 Rimozione dei casseri (pareti, pilastri)";
+                                                                                                                                                                                                                dtc:endTime "2025-01-20T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                                dtc:hasPrecondition inst:ProcessPrecondition_fcb6d55c-5fd9-4fae-966b-67e1a50e1ccb,
+                                                                                                                                                                                                                                    inst:LagPrecondition_4ffa7117-5f2e-4e07-b723-913a2bc9bc53;
+                                                                                                                                                                                                                dtc:isSubprocessOf inst:Task_ELEVAZIONIVERTICALI_420F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                                dtc:startTime "2025-01-20T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                                cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(PARETI,PILASTRI)_450F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                                cto:hasSimpleTaskMethodDescription "Rimozione dei casseri (pareti, pilastri)";
+                                                                                                                                                                                                                cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(SOLETTE)_360F870B-E00C-F111-A345-A059508B7099> msproj:UID "38";
+                                                                                                                                                                                                        msproj:WBS "1.1.3.2.4";
+                                                                                                                                                                                                        msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                                        a dtc:Task;
+                                                                                                                                                                                                        rdfs:label "1.1.3.2.4 Rimozione dei casseri (solette)";
+                                                                                                                                                                                                        dtc:endTime "2025-01-16T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                        dtc:hasPrecondition inst:ProcessPrecondition_26493713-5a9f-46c5-a5bd-fa7a14b658f4,
+                                                                                                                                                                                                                            inst:LagPrecondition_118a8a51-23a4-451f-9cd1-36c874214efd;
+                                                                                                                                                                                                        dtc:isSubprocessOf inst:Task_ELEVAZIONIORIZZONTALI_320F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                        dtc:startTime "2025-01-16T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                        cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_350F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                        cto:hasSimpleTaskMethodDescription "Rimozione dei casseri (solette)";
+                                                                                                                                                                                                        cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(SOLETTE)_400F870B-E00C-F111-A345-A059508B7099> msproj:UID "48";
+                                                                                                                                                                                                        msproj:WBS "1.1.4.2.4";
+                                                                                                                                                                                                        msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                                        a dtc:Task;
+                                                                                                                                                                                                        rdfs:label "1.1.4.2.4 Rimozione dei casseri (solette)";
+                                                                                                                                                                                                        dtc:endTime "2025-02-14T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                        dtc:hasPrecondition inst:ProcessPrecondition_d5484a5e-6b8a-49ea-9205-7e2a9183f4f5,
+                                                                                                                                                                                                                            inst:LagPrecondition_44d51744-2480-4d2c-8f17-a30e0725f00f;
+                                                                                                                                                                                                        dtc:isSubprocessOf inst:Task_ELEVAZIONIORIZZONTALI_3C0F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                        dtc:startTime "2025-02-14T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                        cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_3F0F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                        cto:hasSimpleTaskMethodDescription "Rimozione dei casseri (solette)";
+                                                                                                                                                                                                        cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(SOLETTE)_4B0F870B-E00C-F111-A345-A059508B7099> msproj:UID "59";
+                                                                                                                                                                                                        msproj:WBS "1.1.5.2.4";
+                                                                                                                                                                                                        msproj:duration "PT8H0M0S"^^xsd:duration;
+                                                                                                                                                                                                        a dtc:Task;
+                                                                                                                                                                                                        rdfs:label "1.1.5.2.4 Rimozione dei casseri (solette)";
+                                                                                                                                                                                                        dtc:endTime "2025-03-04T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                        dtc:hasPrecondition inst:ProcessPrecondition_1d231741-d766-416c-8ae7-5c0f240a9e02,
+                                                                                                                                                                                                                            inst:LagPrecondition_434b6268-6620-4779-a61d-7f7f3fb9ff28;
+                                                                                                                                                                                                        dtc:isSubprocessOf inst:Task_ELEVAZIONIORIZZONTALI_470F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                        dtc:startTime "2025-03-04T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                        cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE)_4A0F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                        cto:hasSimpleTaskMethodDescription "Rimozione dei casseri (solette)";
+                                                                                                                                                                                                        cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+<https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_RIMOZIONEDEICASSERI(SOLETTE,TRAVI)_290F870B-E00C-F111-A345-A059508B7099> msproj:UID "25";
+                                                                                                                                                                                                              msproj:WBS "1.1.2.2.4";
+                                                                                                                                                                                                              msproj:duration "PT16H0M0S"^^xsd:duration;
+                                                                                                                                                                                                              a dtc:Task;
+                                                                                                                                                                                                              rdfs:label "1.1.2.2.4 Rimozione dei casseri (solette, travi)";
+                                                                                                                                                                                                              dtc:endTime "2024-12-19T18:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                              dtc:hasPrecondition inst:ProcessPrecondition_424b6e6e-4d65-418e-955a-f0021e716e8b,
+                                                                                                                                                                                                                                  inst:LagPrecondition_a2fe6236-3fc3-4d20-be9b-fb958ca78e67;
+                                                                                                                                                                                                              dtc:isSubprocessOf inst:Task_ELEVAZIONIORIZZONTALI_1D0F870B-E00C-F111-A345-A059508B7099;
+                                                                                                                                                                                                              dtc:startTime "2024-12-18T09:00:00.000000"^^xsd:dateTime;
+                                                                                                                                                                                                              cto:afterFinishedTask <https://icdd.vm.rub.de/nest/api/v1/projects/7ZKTG6XReEmukAcexIhqeQ/containerTypes/1/containers/rAABLYW4HUyAXDholhxbww/cto/inst#Task_GETTO(SOLETTE,TRAVI)_2A0F870B-E00C-F111-A345-A059508B7099>;
+                                                                                                                                                                                                              cto:hasSimpleTaskMethodDescription "Rimozione dei casseri (solette, travi)";
+                                                                                                                                                                                                              cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_SCHEDULING_02_140F870B-E00C-F111-A345-A059508B7099 msproj:UID "0";
+                                                             msproj:WBS "0";
+                                                             msproj:duration "PT888H0M0S"^^xsd:duration;
+                                                             a dtc:Task;
+                                                             rdfs:label "0 Scheduling_02";
+                                                             dtc:endTime "2025-03-04T18:00:00.000000"^^xsd:dateTime;
+                                                             dtc:startTime "2024-10-01T09:00:00.000000"^^xsd:dateTime;
+                                                             cto:hasSimpleTaskMethodDescription "Scheduling_02";
+                                                             cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.
+inst:Task_STRUTTURE_170F870B-E00C-F111-A345-A059508B7099 msproj:UID "3";
+                                                         msproj:WBS "1.1";
+                                                         msproj:duration "PT888H0M0S"^^xsd:duration;
+                                                         a dtc:Task;
+                                                         rdfs:label "1.1 Strutture";
+                                                         dtc:endTime "2025-03-04T18:00:00.000000"^^xsd:dateTime;
+                                                         dtc:hasSubprocess inst:Task_FONDAZIONI_180F870B-E00C-F111-A345-A059508B7099,
+                                                                           inst:Task_00_PIANOTERRA_1B0F870B-E00C-F111-A345-A059508B7099,
+                                                                           inst:Task_01_PIANOPRIMO_1E0F870B-E00C-F111-A345-A059508B7099,
+                                                                           inst:Task_01_PIANOSECONDO_1F0F870B-E00C-F111-A345-A059508B7099,
+                                                                           inst:Task_03_COPERTURA_410F870B-E00C-F111-A345-A059508B7099;
+                                                         dtc:isSubprocessOf inst:Task_PROGETTONUOVOEDIFICIO_160F870B-E00C-F111-A345-A059508B7099;
+                                                         dtc:startTime "2024-10-01T09:00:00.000000"^^xsd:dateTime;
+                                                         cto:hasSimpleTaskMethodDescription "Strutture";
+                                                         cto:hasTaskContext inst:SCHEDULING_05_NORESOURCES.XML.

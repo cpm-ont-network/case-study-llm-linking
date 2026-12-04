@@ -1,0 +1,75 @@
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix cr:   <https://w3id.org/cr#> .
+
+<http://example.org/min-linking#>
+  a owl:Ontology ;
+  rdfs:label "Minimal Linking Ontology for CPM-ONT CR Assignments"@en ;
+  rdfs:comment "Minimal contract layer that reuses CPM-ONT CR Assignment classes and linking properties, and adds metadata for confidence, provenance, and reproducibility of automatically generated cross-graph links."@en ;
+  owl:imports <https://w3id.org/cr> ,
+              <http://www.w3.org/ns/prov#> .
+
+#################################################################
+# Reused CR classes (declared here only for referencing; not redefined)
+#################################################################
+
+cr:Assignment a owl:Class .
+
+cr:CostItemToGeometryAssignment a owl:Class ;
+  rdfs:subClassOf cr:Assignment .
+
+cr:TaskToGeometryAssignment a owl:Class ;
+  rdfs:subClassOf cr:Assignment .
+
+cr:TaskToCostItemAssignment a owl:Class ;
+  rdfs:subClassOf cr:Assignment .
+
+cr:ResourceToCostItemAssignment a owl:Class ;
+  rdfs:subClassOf cr:Assignment .
+
+cr:ResourceToTaskAssignment a owl:Class ;
+  rdfs:subClassOf cr:Assignment .
+
+#################################################################
+# Reused CR linking properties (declared here only for referencing; not redefined)
+#################################################################
+
+cr:refCostItem a owl:ObjectProperty .
+cr:refGeometry a owl:ObjectProperty .
+cr:refTask a owl:ObjectProperty .
+cr:refResource a owl:ObjectProperty .
+
+#################################################################
+# Metadata (DatatypeProperties) for assignment instances
+#################################################################
+
+<http://example.org/min-linking#confidence>
+  a owl:DatatypeProperty ;
+  rdfs:label "confidence"@en ;
+  rdfs:comment "Confidence score for the generated assignment in the range [0,1]."@en ;
+  rdfs:domain cr:Assignment ;
+  rdfs:range xsd:decimal .
+
+<http://example.org/min-linking#evidenceRef>
+  a owl:DatatypeProperty ;
+  rdfs:label "evidence reference"@en ;
+  rdfs:comment "Reference to the evidence used to generate or validate the assignment (e.g., text snippet id, document section id, embedding chunk id, or query result identifier)."@en ;
+  rdfs:domain cr:Assignment ;
+  rdfs:range xsd:string .
+
+<http://example.org/min-linking#methodId>
+  a owl:DatatypeProperty ;
+  rdfs:label "method identifier"@en ;
+  rdfs:comment "Identifier of the link-generation method or pipeline configuration used (e.g., model name, prompt version, retrieval strategy, threshold set)."@en ;
+  rdfs:domain cr:Assignment ;
+  rdfs:range xsd:string .
+
+<http://example.org/min-linking#createdAt>
+  a owl:DatatypeProperty ;
+  rdfs:label "created at"@en ;
+  rdfs:comment "Timestamp when the assignment instance was created."@en ;
+  rdfs:domain cr:Assignment ;
+  rdfs:range xsd:dateTime .
