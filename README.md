@@ -2,7 +2,6 @@
 
 **Reproducibility materials for the manuscript:** *A Knowledge Graph Framework for Consistency Checking across Cost, Scheduling, and Resource Domains in Construction Projects with LLM-Supported Semantic Linking* (submitted to the Journal of Information Technology in Construction, ITcon).
 
-> Repository preparation draft. Before public release, confirm dataset redistribution rights, exact historical corpus and software versions, and the final manuscript-specific SPARQL queries. No publication DOI or repository license has yet been assigned in this package.
 
 ## Overview
 
@@ -11,38 +10,6 @@ This repository documents a resource-centric knowledge graph (KG) framework inte
 The workflow retrieves structured RDF descriptions using SPARQL, generates sentence embeddings, evaluates candidate pairs using cosine similarity, and submits eligible pairs to a locally executed LLM. Positive decisions are represented as `cr:TaskToCostItemAssignment` instances. These are candidate assignments, not definitive expert-approved cost allocations. Combined with manually established task–geometry assignments, they support the retrieval of geometry–cost candidates. Illustrative quantity and resource analyses are documented separately.
 
 The underlying ontology network is available at [CPM Ontology Network](https://cpm-ont-network.github.io/), including the Cost Item (CI), Construction Resource (CR), and Construction Terminology (CTERM) ontologies. The case study also uses IFC/ifcOWL and the Digital Twin Construction (DTC) ontology. The supplied `MLO.ttl` describes linking metadata.
-
-## Repository structure
-
-```text
-.
-├── README.md
-├── requirements.txt
-├── code/
-│   ├── main_graphRAG_EN.py
-│   ├── main_graphRAG_IT.py
-│   └── data_in/                    # Script-relative contextual retrieval corpus
-├── data/
-│   ├── rdf/                        # Building, scheduling and cost RDF datasets
-│   ├── ontologies/MLO.ttl
-│   └── corpus_snapshot_178/        # Alternative corpus from Dataset.zip
-├── assignments/
-│   └── task_geometry_assignments.ttl
-├── experiments/
-│   ├── original_EN/                # 4 June 2026 run
-│   └── alternative_IT/             # 1 December 2026 run
-├── evaluation/
-│   ├── expert_reference_alignment.xlsx
-│   ├── model_comparison_407_pairs.csv
-│   └── evaluate_results.py
-├── examples/
-│   ├── casestudy.ttl
-│   ├── archived_fragments/
-│   └── syntax_repaired/
-├── queries/                       # Geometry–cost inference and count queries
-├── reports/                       # Standalone HTML comparison reports
-└── SHA256SUMS.txt
-```
 
 ## Case study and datasets
 
@@ -107,62 +74,8 @@ Each experiment directory contains:
 
 CSV files use semicolon delimiters and UTF-8 encoding. The field `status=validated` in the historical outputs means LLM-accepted, not expert-validated. The `evidence_id` field records retrieved corpus indices, not evidence supplied to the LLM. Explanations in the CSV are truncated to 500 characters by the scripts; complete raw LLM outputs are not included in the supplied materials.
 
-The expert workbook preserves the independent assessment and the final `FINAL_GOLD` labels. The consolidated CSV aligns the two runs with the same reference using task and cost-item URIs. The [expert-reference comparison report](reports/expert_reference_model_comparison.html) and [descriptive comparison report](reports/descriptive_model_comparison.html) provide additional interpretation.
+The expert workbook preserves the independent assessment labels. The consolidated CSV aligns the two runs with the same reference using task and cost-item URIs.
 
-## Reproducing the analyses
-
-### A. Recalculate metrics from archived outputs (no LLM or GraphDB required)
-
-Create a Python environment, install scikit-learn, and run from the repository root:
-
-```bash
-python -m pip install scikit-learn
-python evaluation/evaluate_results.py
-```
-
-This evaluation script checks pair identity and recorded scores against the two original candidate CSVs, then calculates binary linking metrics, task coverage, global AP, ROC-AUC, per-task MAP, Precision@1 and Recall@K from the consolidated reference-aligned dataset. It uses URI-based tie-breaking and excludes UNCERTAIN pairs from binary and ranking evaluation. It does not reconstruct the reference labels or the recovered decisions from raw model logs.
-
-### B. Rerun the linking workflow locally
-
-Requirements: Python, GraphDB, Ollama and sufficient local RAM/storage (GPU acceleration is optional, depending on model and environment). The historical manuscript reports Python 3.10.9; the supplied `requirements.txt` lists dependencies but is not a historical lockfile.
-
-1. Install the Python dependencies:
-
-   ```bash
-   python -m pip install -r requirements.txt
-   ```
-
-2. Start GraphDB and create a clean repository named `nest-example`, or adjust `GRAPHDB_QUERY_ENDPOINT` and `GRAPHDB_UPDATE_ENDPOINT` in the scripts. For the linking experiment, start with `data/rdf/Scheduling_05.ttl` and `data/rdf/cost_items.ttl`. Check ontology imports and repository inference settings against the original environment when available. Do not import both schedule variants or the illustrative case-study graph into this linking repository.
-
-3. Install/start Ollama and make the required model available locally:
-
-   ```bash
-   ollama pull qwen3-coder
-   ollama pull VitoF/llama-3.1-8b-italian
-   ```
-
-   Exact model tags, digests and historical inference settings should be recorded for the final release. Embedding model weights are loaded through Sentence Transformers.
-
-4. **Before running, set `WRITE_TO_GRAPH = False` in a working copy** if GraphDB updates are not desired. The supplied historical scripts have it set to `True`; they insert new assignment instances and write output files beside the script. Use separate working copies or archive each run's outputs before switching configurations to avoid overwriting them.
-
-5. Run the desired configuration:
-
-   ```bash
-   python code/main_graphRAG_EN.py
-   python code/main_graphRAG_IT.py
-   ```
-
-   These commands rerun the model-dependent pipeline. They are not required to reproduce the archived numerical evaluation. Exact decisions, UUIDs and timestamps are not guaranteed to match historical outputs, particularly because exact model revisions and random seeds are not pinned in the supplied scripts.
-
-### C. Reproduce geometry–cost candidate traversal
-
-For the original experiment, import only the manual `assignments/task_geometry_assignments.ttl` and `experiments/original_EN/generated_assignments_time_cost.ttl` into a clean GraphDB repository or isolated graph. Execute `queries/inferred_cost_geometry.rq` and `queries/count_inferred_cost_geometry.rq`.
-
-The supplied assignment files yield **618 joined candidate records across 25 shared tasks**. The count is of join records, not necessarily distinct geometry–cost pairs. The inferred candidates are not automatically materialized as final quantity-bearing cost assignments. Keep original and alternative generated assignment graphs separate.
-
-### D. Illustrative resource and duration analyses
-
-The `examples/` folder contains the supplied illustrative case-study graph and two historical duration fragments. The original fragments lack an `rdf:` prefix declaration; syntax-repaired copies are provided with only that declaration added. They are alternatives/archival examples, not additional files to load indiscriminately together. Their complete numerical use-case reproduction requires the final manuscript's SPARQL listings, the correct graph import/URI mapping and the selected scenario dataset. These have not yet been verified as a single runnable use-case package.
 
 ## Limitations and release information
 
